@@ -1,0 +1,485 @@
+{
+  "lesson": {
+    "questions": 5,
+    "yellowByStars": {
+      "3": 10,
+      "4": 12,
+      "5": 15
+    },
+    "replayXp": 5,
+    "dailyBonusYellow": 5,
+    "firstCompletionBlue": 1,
+    "firstPerfectBlue": 2,
+    "reviewIntervalsDays": [1, 3, 7, 15, 30]
+  },
+  "boss": {
+    "questions": 10,
+    "timeLimitSeconds": 180,
+    "firstVictoryChest": "rare"
+  },
+  "milestones": {
+    "levelUpBlue": 1,
+    "achievementGolden": 1,
+    "streakWeekChest": "rare"
+  },
+  "failure": {
+    "penaltyYellow": 5,
+    "cooldownMinutesByLevel": [0, 5, 15],
+    "cooldownExtraMinutesPerLevel": 5,
+    "cooldownMaxMinutes": 30,
+    "skipCooldownPrice": {
+      "yellow": 10
+    }
+  },
+  "hints": {
+    "perAttempt": 3,
+    "price": {
+      "yellow": 3
+    }
+  },
+  "missions": [
+    {
+      "id": "licoes",
+      "type": "lessons",
+      "goal": 2,
+      "title": "Conclua 2 lições"
+    },
+    {
+      "id": "perfeita",
+      "type": "perfects",
+      "goal": 1,
+      "title": "Faça 1 lição sem errar"
+    },
+    {
+      "id": "acertos",
+      "type": "correct",
+      "goal": 12,
+      "title": "Acerte 12 perguntas"
+    }
+  ],
+  "dailyChest": "common",
+  "chests": {
+    "common": {
+      "title": "Baú comum",
+      "loot": [
+        {
+          "weight": 40,
+          "prize": {
+            "yellow": 10
+          }
+        },
+        {
+          "weight": 30,
+          "prize": {
+            "yellow": 20
+          }
+        },
+        {
+          "weight": 12,
+          "prize": {
+            "yellow": 35
+          }
+        },
+        {
+          "weight": 13,
+          "prize": {
+            "blue": 1
+          }
+        },
+        {
+          "weight": 4,
+          "prize": {
+            "blue": 2
+          }
+        },
+        {
+          "weight": 1,
+          "prize": {
+            "golden": 1
+          }
+        }
+      ]
+    },
+    "rare": {
+      "title": "Baú raro",
+      "loot": [
+        {
+          "weight": 30,
+          "prize": {
+            "yellow": 50
+          }
+        },
+        {
+          "weight": 35,
+          "prize": {
+            "blue": 3
+          }
+        },
+        {
+          "weight": 15,
+          "prize": {
+            "blue": 5
+          }
+        },
+        {
+          "weight": 15,
+          "prize": {
+            "golden": 1
+          }
+        },
+        {
+          "weight": 5,
+          "prize": {
+            "golden": 2
+          }
+        }
+      ]
+    }
+  },
+  "lessonUnlocks": {
+    "mal-mau": {
+      "yellow": 20
+    },
+    "a-gente-agente": {
+      "yellow": 30
+    },
+    "tras-traz": {
+      "yellow": 40
+    },
+    "ha-a": {
+      "yellow": 50,
+      "blue": 2
+    },
+    "onde-aonde": {
+      "yellow": 60,
+      "blue": 3
+    },
+    "crase": {
+      "yellow": 80,
+      "blue": 5
+    },
+    "senao-se-nao": {
+      "yellow": 60,
+      "blue": 2
+    },
+    "afim-a-fim": {
+      "yellow": 60,
+      "blue": 2
+    },
+    "acerca-cerca": {
+      "yellow": 60,
+      "blue": 2
+    },
+    "ao-encontro-de-encontro": {
+      "yellow": 60,
+      "blue": 2
+    },
+    "demais-de-mais": {
+      "yellow": 60,
+      "blue": 2
+    },
+    "tampouco-tao-pouco": {
+      "yellow": 60,
+      "blue": 2
+    },
+    "em-vez-ao-inves": {
+      "yellow": 60,
+      "blue": 2
+    },
+    "a-par-ao-par": {
+      "yellow": 60,
+      "blue": 2
+    },
+    "sessao-secao-cessao": {
+      "yellow": 80,
+      "blue": 3
+    },
+    "conserto-concerto": {
+      "yellow": 80,
+      "blue": 3
+    },
+    "cumprimento-comprimento": {
+      "yellow": 80,
+      "blue": 3
+    },
+    "descricao-discricao": {
+      "yellow": 80,
+      "blue": 3
+    },
+    "trafego-trafico": {
+      "yellow": 80,
+      "blue": 3
+    },
+    "ratificar-retificar": {
+      "yellow": 80,
+      "blue": 3
+    },
+    "eminente-iminente": {
+      "yellow": 80,
+      "blue": 3
+    },
+    "mandado-mandato": {
+      "yellow": 80,
+      "blue": 3
+    },
+    "emigrar-imigrar": {
+      "yellow": 100,
+      "blue": 3
+    },
+    "censo-senso": {
+      "yellow": 100,
+      "blue": 3
+    },
+    "acento-assento": {
+      "yellow": 100,
+      "blue": 3
+    },
+    "cacar-cassar": {
+      "yellow": 100,
+      "blue": 3
+    },
+    "taxar-tachar": {
+      "yellow": 100,
+      "blue": 3
+    },
+    "x-ch": {
+      "yellow": 100,
+      "blue": 3
+    },
+    "s-z": {
+      "yellow": 100,
+      "blue": 3
+    },
+    "g-j": {
+      "yellow": 100,
+      "blue": 3
+    },
+    "c-cedilha-ss": {
+      "yellow": 120,
+      "blue": 4
+    },
+    "viagem-viajem": {
+      "yellow": 120,
+      "blue": 4
+    },
+    "hifen-prefixos": {
+      "yellow": 120,
+      "blue": 4
+    },
+    "oxitonas": {
+      "yellow": 120,
+      "blue": 4
+    },
+    "paroxitonas": {
+      "yellow": 120,
+      "blue": 4
+    },
+    "proparoxitonas": {
+      "yellow": 120,
+      "blue": 4
+    },
+    "acento-diferencial": {
+      "yellow": 120,
+      "blue": 4
+    },
+    "acordo-ortografico": {
+      "yellow": 120,
+      "blue": 4
+    },
+    "crase-casos": {
+      "yellow": 150,
+      "blue": 5
+    },
+    "am-ao": {
+      "yellow": 150,
+      "blue": 5
+    },
+    "ver-vir": {
+      "yellow": 150,
+      "blue": 5
+    },
+    "haver-fazer": {
+      "yellow": 150,
+      "blue": 5
+    },
+    "meio-meia-menos": {
+      "yellow": 150,
+      "blue": 5
+    },
+    "concordancia-nominal": {
+      "yellow": 150,
+      "blue": 5
+    },
+    "mim-eu": {
+      "yellow": 150,
+      "blue": 5
+    },
+    "este-esse-aquele": {
+      "yellow": 150,
+      "blue": 5
+    }
+  },
+  "starterAvatars": ["clarice", "graciliano"],
+  "maxShields": 2,
+  "maxExtraHearts": 3,
+  "shop": [
+    {
+      "id": "escudo",
+      "type": "shield",
+      "title": "Escudo de ofensiva",
+      "description": "Protege sua ofensiva em um dia sem lição. É usado sozinho quando você falta.",
+      "price": {
+        "yellow": 50
+      }
+    },
+    {
+      "id": "coracao",
+      "type": "extraHeart",
+      "title": "Coração extra",
+      "description": "Salva você uma vez quando os corações acabam. É usado sozinho, no meio da lição.",
+      "price": {
+        "yellow": 25
+      }
+    },
+    {
+      "id": "xp-dobro",
+      "type": "xpBoost",
+      "minutes": 15,
+      "title": "XP em dobro",
+      "description": "Todas as lições concluídas nos próximos 15 minutos rendem o dobro de XP.",
+      "price": {
+        "yellow": 60
+      }
+    },
+    {
+      "id": "avatar:cecilia",
+      "type": "avatar",
+      "avatar": "cecilia",
+      "title": "Personagem: Cecília",
+      "description": "Desbloqueia a Cecília para usar no seu perfil.",
+      "price": {
+        "blue": 12
+      }
+    },
+    {
+      "id": "avatar:verissimo",
+      "type": "avatar",
+      "avatar": "verissimo",
+      "title": "Personagem: Veríssimo",
+      "description": "Desbloqueia o Veríssimo para usar no seu perfil.",
+      "price": {
+        "blue": 12
+      }
+    },
+    {
+      "id": "moldura:bronze",
+      "type": "cosmetic",
+      "slot": "frame",
+      "value": "bronze",
+      "title": "Moldura de bronze",
+      "description": "Um aro de bronze em volta do seu personagem, no perfil e no ranking.",
+      "price": {
+        "blue": 10
+      }
+    },
+    {
+      "id": "moldura:prata",
+      "type": "cosmetic",
+      "slot": "frame",
+      "value": "prata",
+      "title": "Moldura de prata",
+      "description": "Um aro de prata em volta do seu personagem.",
+      "price": {
+        "blue": 25
+      }
+    },
+    {
+      "id": "moldura:ouro",
+      "type": "cosmetic",
+      "slot": "frame",
+      "value": "ouro",
+      "title": "Moldura de ouro",
+      "description": "O aro mais raro, para quem junta cristais dourados.",
+      "price": {
+        "golden": 10
+      }
+    },
+    {
+      "id": "titulo:fera-da-crase",
+      "type": "cosmetic",
+      "slot": "title",
+      "value": "Fera da Crase",
+      "title": "Título: Fera da Crase",
+      "description": "Aparece no lugar do título do seu nível.",
+      "price": {
+        "blue": 15
+      }
+    },
+    {
+      "id": "titulo:mente-brilhante",
+      "type": "cosmetic",
+      "slot": "title",
+      "value": "Mente Brilhante",
+      "title": "Título: Mente Brilhante",
+      "description": "Aparece no lugar do título do seu nível.",
+      "price": {
+        "blue": 30
+      }
+    },
+    {
+      "id": "titulo:lenda-viva",
+      "type": "cosmetic",
+      "slot": "title",
+      "value": "Lenda Viva",
+      "title": "Título: Lenda Viva",
+      "description": "O título mais raro do jogo.",
+      "price": {
+        "golden": 12
+      }
+    },
+    {
+      "id": "conquista:colecionador",
+      "type": "achievement",
+      "achievementId": "colecionador",
+      "title": "Conquista: Colecionador de cristais",
+      "description": "Conquista exclusiva da loja, com ilustração do seu personagem.",
+      "price": {
+        "golden": 8
+      }
+    },
+    {
+      "id": "conquista:lenda",
+      "type": "achievement",
+      "achievementId": "lenda",
+      "title": "Conquista: Lenda da Academia",
+      "description": "A conquista mais rara do jogo. Só existe na loja.",
+      "price": {
+        "golden": 15
+      }
+    },
+    {
+      "id": "forja:azul",
+      "type": "exchange",
+      "title": "Forja: cristal azul",
+      "description": "Funde cristais amarelos em 1 cristal azul.",
+      "price": {
+        "yellow": 100
+      },
+      "gives": {
+        "blue": 1
+      }
+    },
+    {
+      "id": "forja:dourado",
+      "type": "exchange",
+      "title": "Forja: cristal dourado",
+      "description": "Funde cristais azuis em 1 cristal dourado.",
+      "price": {
+        "blue": 15
+      },
+      "gives": {
+        "golden": 1
+      }
+    }
+  ]
+}

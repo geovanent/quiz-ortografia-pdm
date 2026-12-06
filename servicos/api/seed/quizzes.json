@@ -1,0 +1,6161 @@
+[
+  {
+    "topicId": "porques",
+    "questions": [
+      {
+        "id": "porques-1",
+        "statement": "___ você não respondeu à minha mensagem?",
+        "options": [
+          "Porque",
+          "Por que",
+          "Porquê",
+          "Por quê"
+        ],
+        "answerIndex": 1,
+        "explanation": "Em início de pergunta usa-se \"por que\", separado e sem acento."
+      },
+      {
+        "id": "porques-2",
+        "statement": "Não fui à aula ___ estava doente.",
+        "options": [
+          "por que",
+          "por quê",
+          "porque",
+          "porquê"
+        ],
+        "answerIndex": 2,
+        "explanation": "A frase apresenta uma causa e aceita a troca por \"pois\": \"porque\"."
+      },
+      {
+        "id": "porques-3",
+        "statement": "Você está chateado ___?",
+        "options": [
+          "por quê",
+          "porque",
+          "por que",
+          "porquê"
+        ],
+        "answerIndex": 0,
+        "explanation": "No fim da frase, antes da pontuação, usa-se \"por quê\", separado e com acento."
+      },
+      {
+        "id": "porques-4",
+        "statement": "Ninguém explicou o ___ de tanta demora.",
+        "options": [
+          "por que",
+          "porque",
+          "por quê",
+          "porquê"
+        ],
+        "answerIndex": 3,
+        "explanation": "Depois do artigo \"o\", a palavra é um substantivo que significa \"motivo\": \"porquê\"."
+      },
+      {
+        "id": "porques-5",
+        "statement": "Gostaria de saber ___ o pedido foi cancelado.",
+        "options": [
+          "porquê",
+          "por que",
+          "por quê",
+          "porque"
+        ],
+        "answerIndex": 1,
+        "explanation": "É uma pergunta indireta e equivale a \"por qual motivo\": \"por que\"."
+      },
+      {
+        "id": "porques-6",
+        "statement": "___ o céu é azul?",
+        "options": [
+          "Por que",
+          "Porque",
+          "Porquê",
+          "Por quê"
+        ],
+        "answerIndex": 0,
+        "explanation": "Início de pergunta: \"por que\", separado e sem acento."
+      },
+      {
+        "id": "porques-7",
+        "statement": "Ela chorou ___ estava com saudade.",
+        "options": [
+          "por que",
+          "porque",
+          "por quê",
+          "porquê"
+        ],
+        "answerIndex": 1,
+        "explanation": "Indica a causa e aceita \"pois\": \"porque\"."
+      },
+      {
+        "id": "porques-8",
+        "statement": "Você vai sair mais cedo? ___?",
+        "options": [
+          "Por quê",
+          "Porque",
+          "Por que",
+          "Porquê"
+        ],
+        "answerIndex": 0,
+        "explanation": "Sozinho, antes do ponto de interrogação: \"por quê\"."
+      },
+      {
+        "id": "porques-9",
+        "statement": "Quero entender o ___ dessa regra.",
+        "options": [
+          "por que",
+          "porquê",
+          "porque",
+          "por quê"
+        ],
+        "answerIndex": 1,
+        "explanation": "Depois de artigo, é o substantivo \"porquê\" (o motivo)."
+      },
+      {
+        "id": "porques-10",
+        "statement": "Não sei ___ ele ainda não chegou.",
+        "options": [
+          "porque",
+          "porquê",
+          "por que",
+          "por quê"
+        ],
+        "answerIndex": 2,
+        "explanation": "Pergunta indireta (por qual motivo): \"por que\"."
+      },
+      {
+        "id": "porques-11",
+        "statement": "Estou feliz ___ passei de ano.",
+        "options": [
+          "por que",
+          "porque",
+          "porquê",
+          "por quê"
+        ],
+        "answerIndex": 1,
+        "explanation": "Explica o motivo e aceita \"pois\": \"porque\"."
+      },
+      {
+        "id": "porques-12",
+        "statement": "Esse é o caminho ___ passamos ontem.",
+        "options": [
+          "porque",
+          "porquê",
+          "por que",
+          "por quê"
+        ],
+        "answerIndex": 2,
+        "explanation": "Equivale a \"pelo qual\": \"por que\", separado."
+      }
+    ]
+  },
+  {
+    "topicId": "mas-mais",
+    "questions": [
+      {
+        "id": "mas-mais-1",
+        "statement": "Queria viajar, ___ não tenho dinheiro.",
+        "options": [
+          "mais",
+          "mas"
+        ],
+        "answerIndex": 1,
+        "explanation": "Há oposição entre as duas ideias e cabe \"porém\": \"mas\"."
+      },
+      {
+        "id": "mas-mais-2",
+        "statement": "Coloque ___ açúcar no café, por favor.",
+        "options": [
+          "mais",
+          "mas"
+        ],
+        "answerIndex": 0,
+        "explanation": "Indica quantidade e é o contrário de \"menos\": \"mais\"."
+      },
+      {
+        "id": "mas-mais-3",
+        "statement": "Ele é o jogador ___ rápido do time, ___ ainda erra muitos passes.",
+        "options": [
+          "mas / mais",
+          "mais / mais",
+          "mais / mas",
+          "mas / mas"
+        ],
+        "answerIndex": 2,
+        "explanation": "Primeiro há intensidade (\"mais rápido\"); depois, oposição (\"mas ainda erra\")."
+      },
+      {
+        "id": "mas-mais-4",
+        "statement": "Não quero ___ falar sobre esse assunto.",
+        "options": [
+          "mas",
+          "mais"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Não... mais\" indica que algo deixa de acontecer; não há oposição entre ideias."
+      },
+      {
+        "id": "mas-mais-5",
+        "statement": "O filme é longo, ___ vale a pena.",
+        "options": [
+          "mas",
+          "mais"
+        ],
+        "answerIndex": 0,
+        "explanation": "A segunda oração contrasta com a primeira e aceita \"porém\": \"mas\"."
+      },
+      {
+        "id": "mas-mais-6",
+        "statement": "Tentei ligar, ___ ninguém atendeu.",
+        "options": [
+          "mas",
+          "mais"
+        ],
+        "answerIndex": 0,
+        "explanation": "Há oposição e cabe \"porém\": \"mas\"."
+      },
+      {
+        "id": "mas-mais-7",
+        "statement": "Preciso de ___ dois dias para terminar.",
+        "options": [
+          "mais",
+          "mas"
+        ],
+        "answerIndex": 0,
+        "explanation": "Indica quantidade, o contrário de \"menos\": \"mais\"."
+      },
+      {
+        "id": "mas-mais-8",
+        "statement": "Ela é ___ alta que o irmão.",
+        "options": [
+          "mais",
+          "mas"
+        ],
+        "answerIndex": 0,
+        "explanation": "Comparação de intensidade: \"mais\"."
+      },
+      {
+        "id": "mas-mais-9",
+        "statement": "Gosto de doce, ___ evito comer à noite.",
+        "options": [
+          "mais",
+          "mas"
+        ],
+        "answerIndex": 1,
+        "explanation": "As ideias se opõem e cabe \"porém\": \"mas\"."
+      },
+      {
+        "id": "mas-mais-10",
+        "statement": "Quanto ___ estudo, ___ aprendo.",
+        "options": [
+          "mas / mas",
+          "mais / mais",
+          "mais / mas",
+          "mas / mais"
+        ],
+        "answerIndex": 1,
+        "explanation": "As duas indicam quantidade: \"mais\" nas duas lacunas."
+      },
+      {
+        "id": "mas-mais-11",
+        "statement": "O time jogou bem, ___ perdeu.",
+        "options": [
+          "mas",
+          "mais"
+        ],
+        "answerIndex": 0,
+        "explanation": "Oposição entre jogar bem e perder: \"mas\"."
+      },
+      {
+        "id": "mas-mais-12",
+        "statement": "Cinco ___ cinco são dez.",
+        "options": [
+          "mais",
+          "mas"
+        ],
+        "answerIndex": 0,
+        "explanation": "Indica soma: \"mais\"."
+      }
+    ]
+  },
+  {
+    "topicId": "mal-mau",
+    "questions": [
+      {
+        "id": "mal-mau-1",
+        "statement": "Hoje acordei de ___ humor.",
+        "options": [
+          "mal",
+          "mau"
+        ],
+        "answerIndex": 1,
+        "explanation": "O oposto é \"bom humor\", então usa-se o adjetivo \"mau\"."
+      },
+      {
+        "id": "mal-mau-2",
+        "statement": "A equipe se saiu ___ na apresentação.",
+        "options": [
+          "mal",
+          "mau"
+        ],
+        "answerIndex": 0,
+        "explanation": "O oposto seria \"se saiu bem\": advérbio \"mal\"."
+      },
+      {
+        "id": "mal-mau-3",
+        "statement": "___ entrou em casa, começou a chover.",
+        "options": [
+          "Mau",
+          "Mal"
+        ],
+        "answerIndex": 1,
+        "explanation": "Com o sentido de \"assim que\", a conjunção é \"mal\"."
+      },
+      {
+        "id": "mal-mau-4",
+        "statement": "Ele não é um ___ aluno, só anda distraído.",
+        "options": [
+          "mau",
+          "mal"
+        ],
+        "answerIndex": 0,
+        "explanation": "Qualifica o substantivo \"aluno\" e opõe-se a \"bom aluno\": \"mau\"."
+      },
+      {
+        "id": "mal-mau-5",
+        "statement": "A carta estava muito ___ escrita.",
+        "options": [
+          "mau",
+          "mal"
+        ],
+        "answerIndex": 1,
+        "explanation": "Modifica o particípio \"escrita\" e opõe-se a \"bem escrita\": \"mal\"."
+      },
+      {
+        "id": "mal-mau-6",
+        "statement": "Ele é um ___ exemplo para os colegas.",
+        "options": [
+          "mau",
+          "mal"
+        ],
+        "answerIndex": 0,
+        "explanation": "Adjetivo, o contrário de \"bom\": \"mau\"."
+      },
+      {
+        "id": "mal-mau-7",
+        "statement": "Dormi ___ esta noite.",
+        "options": [
+          "mau",
+          "mal"
+        ],
+        "answerIndex": 1,
+        "explanation": "Advérbio, o contrário de \"bem\": \"mal\"."
+      },
+      {
+        "id": "mal-mau-8",
+        "statement": "O lobo ___ assustou os três porquinhos.",
+        "options": [
+          "mau",
+          "mal"
+        ],
+        "answerIndex": 0,
+        "explanation": "Qualifica o lobo, o contrário de \"bom\": \"mau\"."
+      },
+      {
+        "id": "mal-mau-9",
+        "statement": "Estou passando ___, preciso me sentar.",
+        "options": [
+          "mal",
+          "mau"
+        ],
+        "answerIndex": 0,
+        "explanation": "O contrário de \"passando bem\": \"mal\"."
+      },
+      {
+        "id": "mal-mau-10",
+        "statement": "___ cheguei e o telefone tocou.",
+        "options": [
+          "Mal",
+          "Mau"
+        ],
+        "answerIndex": 0,
+        "explanation": "Equivale a \"assim que\": \"mal\"."
+      },
+      {
+        "id": "mal-mau-11",
+        "statement": "Que ___ cheiro vem da cozinha!",
+        "options": [
+          "mal",
+          "mau"
+        ],
+        "answerIndex": 1,
+        "explanation": "Qualifica o cheiro, o contrário de \"bom\": \"mau\"."
+      },
+      {
+        "id": "mal-mau-12",
+        "statement": "Ele fala ___ dos outros pelas costas.",
+        "options": [
+          "mal",
+          "mau"
+        ],
+        "answerIndex": 0,
+        "explanation": "O contrário de \"falar bem\": \"mal\"."
+      }
+    ]
+  },
+  {
+    "topicId": "ha-a",
+    "questions": [
+      {
+        "id": "ha-a-1",
+        "statement": "Trabalho nesta empresa ___ cinco anos.",
+        "options": [
+          "a",
+          "há"
+        ],
+        "answerIndex": 1,
+        "explanation": "Tempo já decorrido, equivale a \"faz cinco anos\": \"há\"."
+      },
+      {
+        "id": "ha-a-2",
+        "statement": "O resultado sai daqui ___ três dias.",
+        "options": [
+          "a",
+          "há"
+        ],
+        "answerIndex": 0,
+        "explanation": "Indica tempo futuro e não aceita \"faz\": preposição \"a\"."
+      },
+      {
+        "id": "ha-a-3",
+        "statement": "O posto fica ___ dois quilômetros da saída.",
+        "options": [
+          "há",
+          "a"
+        ],
+        "answerIndex": 1,
+        "explanation": "Indica distância, não tempo decorrido: preposição \"a\"."
+      },
+      {
+        "id": "ha-a-4",
+        "statement": "___ muito tempo não vejo meus primos.",
+        "options": [
+          "A",
+          "Há"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"faz muito tempo\": verbo haver, \"há\"."
+      },
+      {
+        "id": "ha-a-5",
+        "statement": "Qual frase está escrita de forma adequada?",
+        "options": [
+          "Estamos há poucos dias do Natal.",
+          "Ela saiu a duas horas.",
+          "Ele se formou há dois anos.",
+          "Chego daqui há pouco."
+        ],
+        "answerIndex": 2,
+        "explanation": "Só em \"se formou há dois anos\" o tempo já passou. Nas demais, o correto seria \"a poucos dias\", \"há duas horas\" e \"daqui a pouco\"."
+      },
+      {
+        "id": "ha-a-6",
+        "statement": "Não nos falamos ___ meses.",
+        "options": [
+          "há",
+          "a"
+        ],
+        "answerIndex": 0,
+        "explanation": "Tempo passado, equivale a \"faz\": \"há\"."
+      },
+      {
+        "id": "ha-a-7",
+        "statement": "Daqui ___ uma hora começa o jogo.",
+        "options": [
+          "a",
+          "há"
+        ],
+        "answerIndex": 0,
+        "explanation": "Tempo futuro: \"a\", sem o verbo haver."
+      },
+      {
+        "id": "ha-a-8",
+        "statement": "A farmácia fica ___ três quadras daqui.",
+        "options": [
+          "há",
+          "a"
+        ],
+        "answerIndex": 1,
+        "explanation": "Indica distância: \"a\"."
+      },
+      {
+        "id": "ha-a-9",
+        "statement": "Ele chegou ___ dez minutos.",
+        "options": [
+          "a",
+          "há"
+        ],
+        "answerIndex": 1,
+        "explanation": "Tempo passado (faz dez minutos): \"há\"."
+      },
+      {
+        "id": "ha-a-10",
+        "statement": "Estamos ___ dois dias da prova.",
+        "options": [
+          "há",
+          "a"
+        ],
+        "answerIndex": 1,
+        "explanation": "Tempo que ainda falta, futuro: \"a\"."
+      },
+      {
+        "id": "ha-a-11",
+        "statement": "___ anos espero por esse momento.",
+        "options": [
+          "Há",
+          "A"
+        ],
+        "answerIndex": 0,
+        "explanation": "Tempo passado (faz anos): \"há\"."
+      },
+      {
+        "id": "ha-a-12",
+        "statement": "De hoje ___ uma semana, entrego o trabalho.",
+        "options": [
+          "a",
+          "há"
+        ],
+        "answerIndex": 0,
+        "explanation": "Indica o futuro: \"a\"."
+      }
+    ]
+  },
+  {
+    "topicId": "onde-aonde",
+    "questions": [
+      {
+        "id": "onde-aonde-1",
+        "statement": "___ você guardou os documentos?",
+        "options": [
+          "Aonde",
+          "Onde"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Guardar\" não indica deslocamento: guarda-se em algum lugar. Usa-se \"onde\"."
+      },
+      {
+        "id": "onde-aonde-2",
+        "statement": "___ vocês vão nas férias?",
+        "options": [
+          "Aonde",
+          "Onde"
+        ],
+        "answerIndex": 0,
+        "explanation": "O verbo \"ir\" pede a preposição \"a\" (ir a algum lugar): \"aonde\"."
+      },
+      {
+        "id": "onde-aonde-3",
+        "statement": "Esta é a rua ___ eu cresci.",
+        "options": [
+          "aonde",
+          "onde"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"em que\": cresce-se em um lugar. Usa-se \"onde\"."
+      },
+      {
+        "id": "onde-aonde-4",
+        "statement": "Ninguém sabe ___ ele quer chegar com essa conversa.",
+        "options": [
+          "onde",
+          "aonde"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Chegar\" indica movimento e pede a preposição \"a\": \"aonde\"."
+      },
+      {
+        "id": "onde-aonde-5",
+        "statement": "___ fica a biblioteca municipal?",
+        "options": [
+          "Onde",
+          "Aonde"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Ficar\" indica permanência, lugar fixo: \"onde\"."
+      },
+      {
+        "id": "onde-aonde-6",
+        "statement": "___ você quer ir depois da aula?",
+        "options": [
+          "Onde",
+          "Aonde"
+        ],
+        "answerIndex": 1,
+        "explanation": "O verbo ir indica movimento e pede \"a\": \"aonde\"."
+      },
+      {
+        "id": "onde-aonde-7",
+        "statement": "___ estão as minhas chaves?",
+        "options": [
+          "Onde",
+          "Aonde"
+        ],
+        "answerIndex": 0,
+        "explanation": "Indica o lugar em que algo está: \"onde\"."
+      },
+      {
+        "id": "onde-aonde-8",
+        "statement": "Não sei ___ ele mora.",
+        "options": [
+          "onde",
+          "aonde"
+        ],
+        "answerIndex": 0,
+        "explanation": "Morar em algum lugar, sem movimento: \"onde\"."
+      },
+      {
+        "id": "onde-aonde-9",
+        "statement": "___ você levou o cachorro?",
+        "options": [
+          "Onde",
+          "Aonde"
+        ],
+        "answerIndex": 1,
+        "explanation": "Levar a algum lugar indica destino: \"aonde\"."
+      },
+      {
+        "id": "onde-aonde-10",
+        "statement": "A cidade ___ nasci é pequena.",
+        "options": [
+          "aonde",
+          "onde"
+        ],
+        "answerIndex": 1,
+        "explanation": "Nascer em um lugar: \"onde\"."
+      },
+      {
+        "id": "onde-aonde-11",
+        "statement": "___ nós chegaremos com tanta pressa?",
+        "options": [
+          "Aonde",
+          "Onde"
+        ],
+        "answerIndex": 0,
+        "explanation": "Chegar a algum lugar: \"aonde\"."
+      },
+      {
+        "id": "onde-aonde-12",
+        "statement": "___ você comprou esse tênis?",
+        "options": [
+          "Aonde",
+          "Onde"
+        ],
+        "answerIndex": 1,
+        "explanation": "Comprar em algum lugar, sem movimento: \"onde\"."
+      }
+    ]
+  },
+  {
+    "topicId": "crase",
+    "questions": [
+      {
+        "id": "crase-1",
+        "statement": "Vou ___ praia no fim de semana.",
+        "options": [
+          "a",
+          "à"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Ir\" pede a preposição \"a\" e \"praia\" aceita o artigo \"a\". Compare: \"vou ao clube\"."
+      },
+      {
+        "id": "crase-2",
+        "statement": "Começou ___ estudar para o vestibular.",
+        "options": [
+          "a",
+          "à"
+        ],
+        "answerIndex": 0,
+        "explanation": "Não há crase antes de verbo, pois verbo não é precedido de artigo."
+      },
+      {
+        "id": "crase-3",
+        "statement": "A aula começa ___ oito horas.",
+        "options": [
+          "as",
+          "às"
+        ],
+        "answerIndex": 1,
+        "explanation": "Na indicação de horas há crase: \"às oito horas\"."
+      },
+      {
+        "id": "crase-4",
+        "statement": "Prefiro andar ___ pé.",
+        "options": [
+          "à",
+          "a"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Pé\" é palavra masculina; não há artigo feminino, logo não há crase."
+      },
+      {
+        "id": "crase-5",
+        "statement": "Entreguei o convite ___ ela ontem.",
+        "options": [
+          "a",
+          "à"
+        ],
+        "answerIndex": 0,
+        "explanation": "Não há crase antes de pronome pessoal, que não admite artigo."
+      },
+      {
+        "id": "crase-6",
+        "statement": "Fui ___ farmácia comprar remédio.",
+        "options": [
+          "a",
+          "à"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ir a + a farmácia (feminina): há crase."
+      },
+      {
+        "id": "crase-7",
+        "statement": "Ele voltou ___ pé para casa.",
+        "options": [
+          "a",
+          "à"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Pé\" é palavra masculina: sem crase."
+      },
+      {
+        "id": "crase-8",
+        "statement": "Assistimos ___ peça de teatro.",
+        "options": [
+          "à",
+          "a"
+        ],
+        "answerIndex": 0,
+        "explanation": "Assistir a + a peça: há crase."
+      },
+      {
+        "id": "crase-9",
+        "statement": "Não disse nada ___ ninguém.",
+        "options": [
+          "à",
+          "a"
+        ],
+        "answerIndex": 1,
+        "explanation": "Antes de pronome indefinido como \"ninguém\" não há crase."
+      },
+      {
+        "id": "crase-10",
+        "statement": "Chegamos ___ escola bem cedo.",
+        "options": [
+          "à",
+          "a"
+        ],
+        "answerIndex": 0,
+        "explanation": "Chegar a + a escola: há crase."
+      },
+      {
+        "id": "crase-11",
+        "statement": "O carro é movido ___ gasolina.",
+        "options": [
+          "à",
+          "a"
+        ],
+        "answerIndex": 1,
+        "explanation": "Não há artigo antes de \"gasolina\" aqui (movido a álcool): sem crase."
+      },
+      {
+        "id": "crase-12",
+        "statement": "Refiro-me ___ aluna nova.",
+        "options": [
+          "a",
+          "à"
+        ],
+        "answerIndex": 1,
+        "explanation": "Referir-se a + a aluna: há crase."
+      }
+    ]
+  },
+  {
+    "topicId": "a-gente-agente",
+    "questions": [
+      {
+        "id": "a-gente-agente-1",
+        "statement": "___ combinou de se encontrar às sete.",
+        "options": [
+          "Agente",
+          "A gente"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"nós combinamos\": locução \"a gente\", escrita separada."
+      },
+      {
+        "id": "a-gente-agente-2",
+        "statement": "O ___ de saúde visitou todas as casas do bairro.",
+        "options": [
+          "agente",
+          "a gente"
+        ],
+        "answerIndex": 0,
+        "explanation": "Refere-se a quem exerce uma função: substantivo \"agente\"."
+      },
+      {
+        "id": "a-gente-agente-3",
+        "statement": "Qual frase está de acordo com a norma-padrão?",
+        "options": [
+          "A gente vamos viajar amanhã.",
+          "Agente vai viajar amanhã.",
+          "A gente vai viajar amanhã.",
+          "Agente vamos viajar amanhã."
+        ],
+        "answerIndex": 2,
+        "explanation": "\"A gente\" é escrito separado e pede o verbo no singular: \"a gente vai\"."
+      },
+      {
+        "id": "a-gente-agente-4",
+        "statement": "Eles esqueceram de avisar ___ sobre a reunião.",
+        "options": [
+          "a gente",
+          "agente"
+        ],
+        "answerIndex": 0,
+        "explanation": "Equivale a \"nos avisar\": \"a gente\", separado."
+      },
+      {
+        "id": "a-gente-agente-5",
+        "statement": "O detergente é um ___ de limpeza muito eficaz.",
+        "options": [
+          "a gente",
+          "agente"
+        ],
+        "answerIndex": 1,
+        "explanation": "Indica aquilo que provoca um efeito: substantivo \"agente\"."
+      },
+      {
+        "id": "a-gente-agente-6",
+        "statement": "___ precisa conversar com calma.",
+        "options": [
+          "A gente",
+          "Agente"
+        ],
+        "answerIndex": 0,
+        "explanation": "Equivale a \"nós\": \"a gente\", separado."
+      },
+      {
+        "id": "a-gente-agente-7",
+        "statement": "O ___ de trânsito parou o motorista.",
+        "options": [
+          "agente",
+          "a gente"
+        ],
+        "answerIndex": 0,
+        "explanation": "É o profissional: \"agente\", junto."
+      },
+      {
+        "id": "a-gente-agente-8",
+        "statement": "Ontem ___ foi ao cinema.",
+        "options": [
+          "agente",
+          "a gente"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"nós fomos\": \"a gente\"."
+      },
+      {
+        "id": "a-gente-agente-9",
+        "statement": "Ele sonha em ser ___ secreto.",
+        "options": [
+          "a gente",
+          "agente"
+        ],
+        "answerIndex": 1,
+        "explanation": "É a profissão: \"agente\"."
+      },
+      {
+        "id": "a-gente-agente-10",
+        "statement": "Ninguém avisou ___ da mudança de horário.",
+        "options": [
+          "a gente",
+          "agente"
+        ],
+        "answerIndex": 0,
+        "explanation": "Equivale a \"nos avisou\": \"a gente\"."
+      },
+      {
+        "id": "a-gente-agente-11",
+        "statement": "O ___ de viagens reservou o hotel.",
+        "options": [
+          "a gente",
+          "agente"
+        ],
+        "answerIndex": 1,
+        "explanation": "É o profissional de viagens: \"agente\"."
+      },
+      {
+        "id": "a-gente-agente-12",
+        "statement": "Quando ___ se esforça, dá certo.",
+        "options": [
+          "agente",
+          "a gente"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"nós\": \"a gente\"."
+      }
+    ]
+  },
+  {
+    "topicId": "tras-traz",
+    "questions": [
+      {
+        "id": "tras-traz-1",
+        "statement": "Minha avó sempre ___ doces quando vem nos visitar.",
+        "options": [
+          "trás",
+          "traz"
+        ],
+        "answerIndex": 1,
+        "explanation": "É o verbo trazer (ela traz), escrito com \"z\"."
+      },
+      {
+        "id": "tras-traz-2",
+        "statement": "Dê dois passos para ___.",
+        "options": [
+          "trás",
+          "traz"
+        ],
+        "answerIndex": 0,
+        "explanation": "Indica lugar e vem depois de preposição: \"para trás\", com \"s\" e acento."
+      },
+      {
+        "id": "tras-traz-3",
+        "statement": "O carteiro deixou a encomenda ___ do portão.",
+        "options": [
+          "atraz",
+          "atrás",
+          "a trás",
+          "a traz"
+        ],
+        "answerIndex": 1,
+        "explanation": "O advérbio é \"atrás\": escrito junto, com \"s\" e acento agudo."
+      },
+      {
+        "id": "tras-traz-4",
+        "statement": "Esse aplicativo ___ muitas novidades.",
+        "options": [
+          "traz",
+          "trás"
+        ],
+        "answerIndex": 0,
+        "explanation": "É verbo e pode ser trocado por \"leva\"/\"apresenta\": \"traz\"."
+      },
+      {
+        "id": "tras-traz-5",
+        "statement": "Havia alguém por ___ daquela decisão.",
+        "options": [
+          "traz",
+          "trás"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Por trás\" é locução de lugar: preposição + \"trás\"."
+      },
+      {
+        "id": "tras-traz-6",
+        "statement": "Essa notícia me ___ muita alegria.",
+        "options": [
+          "traz",
+          "trás"
+        ],
+        "answerIndex": 0,
+        "explanation": "É o verbo trazer: \"traz\", com Z."
+      },
+      {
+        "id": "tras-traz-7",
+        "statement": "Olhe para ___ antes de dar ré.",
+        "options": [
+          "trás",
+          "traz"
+        ],
+        "answerIndex": 0,
+        "explanation": "Indica posição: \"trás\", com S e acento."
+      },
+      {
+        "id": "tras-traz-8",
+        "statement": "O gato se escondeu ___ do sofá.",
+        "options": [
+          "atraz",
+          "atrás",
+          "a trás"
+        ],
+        "answerIndex": 1,
+        "explanation": "Indica lugar: \"atrás\", junto, com S e acento."
+      },
+      {
+        "id": "tras-traz-9",
+        "statement": "Quem ___ o bolo amanhã?",
+        "options": [
+          "traz",
+          "trás"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo trazer: \"traz\"."
+      },
+      {
+        "id": "tras-traz-10",
+        "statement": "Ele deixou tudo para ___ e recomeçou.",
+        "options": [
+          "traz",
+          "trás"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Para trás\" indica posição: com S."
+      },
+      {
+        "id": "tras-traz-11",
+        "statement": "O vento ___ o cheiro da chuva.",
+        "options": [
+          "traz",
+          "trás"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo trazer: \"traz\"."
+      },
+      {
+        "id": "tras-traz-12",
+        "statement": "Dois anos ___, eu morava em outra cidade.",
+        "options": [
+          "atraz",
+          "atrás",
+          "a traz"
+        ],
+        "answerIndex": 1,
+        "explanation": "Tempo passado: \"atrás\"."
+      }
+    ]
+  },
+  {
+    "topicId": "senao-se-nao",
+    "questions": [
+      {
+        "id": "senao-se-nao-1",
+        "statement": "Corra, ___ você perde o ônibus.",
+        "options": [
+          "senão",
+          "se não"
+        ],
+        "answerIndex": 0,
+        "explanation": "Equivale a \"caso contrário\": \"senão\", junto."
+      },
+      {
+        "id": "senao-se-nao-2",
+        "statement": "___ chover amanhã, vamos à praia.",
+        "options": [
+          "Senão",
+          "Se não"
+        ],
+        "answerIndex": 1,
+        "explanation": "É uma condição e aceita \"caso não\": \"se não\", separado."
+      },
+      {
+        "id": "senao-se-nao-3",
+        "statement": "Ele não fez outra coisa ___ reclamar.",
+        "options": [
+          "se não",
+          "senão"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"a não ser\": \"senão\", junto."
+      },
+      {
+        "id": "senao-se-nao-4",
+        "statement": "Avise-me ___ puder vir à reunião.",
+        "options": [
+          "se não",
+          "senão"
+        ],
+        "answerIndex": 0,
+        "explanation": "Aceita \"caso não\" (caso não possa vir): \"se não\", separado."
+      },
+      {
+        "id": "senao-se-nao-5",
+        "statement": "Não era tristeza, ___ cansaço.",
+        "options": [
+          "senão",
+          "se não"
+        ],
+        "answerIndex": 0,
+        "explanation": "Equivale a \"mas sim\": \"senão\", junto."
+      },
+      {
+        "id": "senao-se-nao-6",
+        "statement": "Fale baixo, ___ o bebê acorda.",
+        "options": [
+          "se não",
+          "senão"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"caso contrário\": \"senão\"."
+      },
+      {
+        "id": "senao-se-nao-7",
+        "statement": "___ houver aula, eu aviso.",
+        "options": [
+          "Se não",
+          "Senão"
+        ],
+        "answerIndex": 0,
+        "explanation": "Condição (caso não haja): \"se não\"."
+      },
+      {
+        "id": "senao-se-nao-8",
+        "statement": "Ninguém, ___ você, sabe a resposta.",
+        "options": [
+          "se não",
+          "senão"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"a não ser\": \"senão\"."
+      },
+      {
+        "id": "senao-se-nao-9",
+        "statement": "Leve o guarda-chuva, ___ vai se molhar.",
+        "options": [
+          "se não",
+          "senão"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"caso contrário\": \"senão\"."
+      },
+      {
+        "id": "senao-se-nao-10",
+        "statement": "___ gostar do prato, peça outro.",
+        "options": [
+          "Senão",
+          "Se não"
+        ],
+        "answerIndex": 1,
+        "explanation": "Condição (caso não goste): \"se não\"."
+      },
+      {
+        "id": "senao-se-nao-11",
+        "statement": "Ele não queria fama, ___ sossego.",
+        "options": [
+          "se não",
+          "senão"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"mas sim\": \"senão\"."
+      },
+      {
+        "id": "senao-se-nao-12",
+        "statement": "Vou ao jogo ___ estiver chovendo.",
+        "options": [
+          "se não",
+          "senão"
+        ],
+        "answerIndex": 0,
+        "explanation": "Condição (caso não esteja): \"se não\"."
+      }
+    ]
+  },
+  {
+    "topicId": "afim-a-fim",
+    "questions": [
+      {
+        "id": "afim-a-fim-1",
+        "statement": "Estudei muito ___ de passar no vestibular.",
+        "options": [
+          "afim",
+          "a fim"
+        ],
+        "answerIndex": 1,
+        "explanation": "Indica finalidade (para passar): \"a fim de\", separado."
+      },
+      {
+        "id": "afim-a-fim-2",
+        "statement": "Português e espanhol são línguas ___.",
+        "options": [
+          "a fins",
+          "afins"
+        ],
+        "answerIndex": 1,
+        "explanation": "Significa \"semelhantes\": é o adjetivo \"afins\", junto."
+      },
+      {
+        "id": "afim-a-fim-3",
+        "statement": "Ela saiu cedo ___ de evitar o trânsito.",
+        "options": [
+          "a fim",
+          "afim"
+        ],
+        "answerIndex": 0,
+        "explanation": "Indica finalidade (para evitar): \"a fim de\"."
+      },
+      {
+        "id": "afim-a-fim-4",
+        "statement": "Nós dois temos gostos ___.",
+        "options": [
+          "a fins",
+          "afins"
+        ],
+        "answerIndex": 1,
+        "explanation": "Gostos parecidos, com afinidade: \"afins\"."
+      },
+      {
+        "id": "afim-a-fim-5",
+        "statement": "Você está ___ de ir ao cinema?",
+        "options": [
+          "afim",
+          "a fim"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Estar a fim de\" (ter vontade) escreve-se separado."
+      },
+      {
+        "id": "afim-a-fim-6",
+        "statement": "Acordei cedo ___ de estudar.",
+        "options": [
+          "afim",
+          "a fim"
+        ],
+        "answerIndex": 1,
+        "explanation": "Finalidade (para estudar): \"a fim de\"."
+      },
+      {
+        "id": "afim-a-fim-7",
+        "statement": "Química e física são matérias ___.",
+        "options": [
+          "a fins",
+          "afins"
+        ],
+        "answerIndex": 1,
+        "explanation": "Matérias com afinidade: \"afins\"."
+      },
+      {
+        "id": "afim-a-fim-8",
+        "statement": "Hoje não estou ___ de sair.",
+        "options": [
+          "afim",
+          "a fim"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Estar a fim de\" (ter vontade): separado."
+      },
+      {
+        "id": "afim-a-fim-9",
+        "statement": "Ele economiza ___ de comprar uma bicicleta.",
+        "options": [
+          "a fim",
+          "afim"
+        ],
+        "answerIndex": 0,
+        "explanation": "Finalidade (para comprar): \"a fim de\"."
+      },
+      {
+        "id": "afim-a-fim-10",
+        "statement": "Os dois têm objetivos ___.",
+        "options": [
+          "afins",
+          "a fins"
+        ],
+        "answerIndex": 0,
+        "explanation": "Objetivos semelhantes: \"afins\"."
+      },
+      {
+        "id": "afim-a-fim-11",
+        "statement": "Revisei o texto ___ de evitar erros.",
+        "options": [
+          "a fim",
+          "afim"
+        ],
+        "answerIndex": 0,
+        "explanation": "Finalidade: \"a fim de\"."
+      },
+      {
+        "id": "afim-a-fim-12",
+        "statement": "Padaria, confeitaria e ramos ___ estão contratando.",
+        "options": [
+          "afins",
+          "a fins"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ramos parecidos, do mesmo tipo: \"afins\"."
+      }
+    ]
+  },
+  {
+    "topicId": "acerca-cerca",
+    "questions": [
+      {
+        "id": "acerca-cerca-1",
+        "statement": "Conversamos ___ do trabalho de história.",
+        "options": [
+          "a cerca",
+          "acerca",
+          "há cerca"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"sobre o trabalho\": \"acerca de\"."
+      },
+      {
+        "id": "acerca-cerca-2",
+        "statement": "A escola fica ___ de dois quilômetros daqui.",
+        "options": [
+          "acerca",
+          "há cerca",
+          "a cerca"
+        ],
+        "answerIndex": 2,
+        "explanation": "Indica distância aproximada: \"a cerca de\"."
+      },
+      {
+        "id": "acerca-cerca-3",
+        "statement": "Moro nesta cidade ___ de dez anos.",
+        "options": [
+          "a cerca",
+          "há cerca",
+          "acerca"
+        ],
+        "answerIndex": 1,
+        "explanation": "Tempo passado (faz aproximadamente dez anos): \"há cerca de\"."
+      },
+      {
+        "id": "acerca-cerca-4",
+        "statement": "___ de trinta alunos na sala neste momento.",
+        "options": [
+          "Há cerca",
+          "A cerca",
+          "Acerca"
+        ],
+        "answerIndex": 0,
+        "explanation": "Equivale a \"existem aproximadamente\": \"há cerca de\"."
+      },
+      {
+        "id": "acerca-cerca-5",
+        "statement": "O palestrante falou ___ das mudanças climáticas.",
+        "options": [
+          "há cerca",
+          "acerca",
+          "a cerca"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"sobre\": \"acerca de\"."
+      },
+      {
+        "id": "acerca-cerca-6",
+        "statement": "O livro trata ___ da história do Brasil.",
+        "options": [
+          "a cerca",
+          "acerca",
+          "há cerca"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"sobre\": \"acerca de\"."
+      },
+      {
+        "id": "acerca-cerca-7",
+        "statement": "O show começou ___ de meia hora.",
+        "options": [
+          "a cerca",
+          "acerca",
+          "há cerca"
+        ],
+        "answerIndex": 2,
+        "explanation": "Tempo passado (faz aproximadamente): \"há cerca de\"."
+      },
+      {
+        "id": "acerca-cerca-8",
+        "statement": "O posto fica ___ de cem metros daqui.",
+        "options": [
+          "acerca",
+          "a cerca",
+          "há cerca"
+        ],
+        "answerIndex": 1,
+        "explanation": "Distância aproximada: \"a cerca de\"."
+      },
+      {
+        "id": "acerca-cerca-9",
+        "statement": "Nada sei ___ desse assunto.",
+        "options": [
+          "há cerca",
+          "a cerca",
+          "acerca"
+        ],
+        "answerIndex": 2,
+        "explanation": "Equivale a \"sobre\": \"acerca de\"."
+      },
+      {
+        "id": "acerca-cerca-10",
+        "statement": "___ de vinte pessoas na fila agora.",
+        "options": [
+          "A cerca",
+          "Há cerca",
+          "Acerca"
+        ],
+        "answerIndex": 1,
+        "explanation": "Existem aproximadamente: \"há cerca de\"."
+      },
+      {
+        "id": "acerca-cerca-11",
+        "statement": "Estamos ___ de dez dias das férias.",
+        "options": [
+          "há cerca",
+          "acerca",
+          "a cerca"
+        ],
+        "answerIndex": 2,
+        "explanation": "Tempo futuro aproximado: \"a cerca de\"."
+      },
+      {
+        "id": "acerca-cerca-12",
+        "statement": "Ele se mudou ___ de dois anos.",
+        "options": [
+          "a cerca",
+          "há cerca",
+          "acerca"
+        ],
+        "answerIndex": 1,
+        "explanation": "Tempo passado: \"há cerca de\"."
+      }
+    ]
+  },
+  {
+    "topicId": "ao-encontro-de-encontro",
+    "questions": [
+      {
+        "id": "ao-encontro-de-encontro-1",
+        "statement": "A proposta veio ___ nossos desejos: todos adoraram.",
+        "options": [
+          "de encontro a",
+          "ao encontro de"
+        ],
+        "answerIndex": 1,
+        "explanation": "Está de acordo com os desejos: \"ao encontro de\"."
+      },
+      {
+        "id": "ao-encontro-de-encontro-2",
+        "statement": "O carro perdeu o freio e foi ___ muro.",
+        "options": [
+          "de encontro ao",
+          "ao encontro do"
+        ],
+        "answerIndex": 0,
+        "explanation": "Houve choque, batida: \"de encontro a\"."
+      },
+      {
+        "id": "ao-encontro-de-encontro-3",
+        "statement": "A criança correu ___ mãe para abraçá-la.",
+        "options": [
+          "ao encontro da",
+          "de encontro à"
+        ],
+        "answerIndex": 0,
+        "explanation": "Foi em direção à mãe, de forma favorável: \"ao encontro de\"."
+      },
+      {
+        "id": "ao-encontro-de-encontro-4",
+        "statement": "Somos contra: essa decisão vai ___ tudo o que defendemos.",
+        "options": [
+          "ao encontro de",
+          "de encontro a"
+        ],
+        "answerIndex": 1,
+        "explanation": "Há oposição: \"de encontro a\"."
+      },
+      {
+        "id": "ao-encontro-de-encontro-5",
+        "statement": "Sua opinião vem ___ minha: pensamos igual.",
+        "options": [
+          "ao encontro da",
+          "de encontro à"
+        ],
+        "answerIndex": 0,
+        "explanation": "As opiniões concordam: \"ao encontro de\"."
+      },
+      {
+        "id": "ao-encontro-de-encontro-6",
+        "statement": "O ônibus foi ___ poste e amassou a frente.",
+        "options": [
+          "ao encontro do",
+          "de encontro ao"
+        ],
+        "answerIndex": 1,
+        "explanation": "Houve choque: \"de encontro a\"."
+      },
+      {
+        "id": "ao-encontro-de-encontro-7",
+        "statement": "Fui ___ meus amigos na praça.",
+        "options": [
+          "de encontro a",
+          "ao encontro de"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ir em direção aos amigos: \"ao encontro de\"."
+      },
+      {
+        "id": "ao-encontro-de-encontro-8",
+        "statement": "Essa lei vai ___ que a população pediu: todos aprovam.",
+        "options": [
+          "de encontro ao",
+          "ao encontro do"
+        ],
+        "answerIndex": 1,
+        "explanation": "Está de acordo com o pedido: \"ao encontro de\"."
+      },
+      {
+        "id": "ao-encontro-de-encontro-9",
+        "statement": "Suas atitudes vão ___ regras da escola: você será advertido.",
+        "options": [
+          "de encontro às",
+          "ao encontro das"
+        ],
+        "answerIndex": 0,
+        "explanation": "São contrárias às regras: \"de encontro a\"."
+      },
+      {
+        "id": "ao-encontro-de-encontro-10",
+        "statement": "O cachorro correu ___ dono, abanando o rabo.",
+        "options": [
+          "ao encontro do",
+          "de encontro ao"
+        ],
+        "answerIndex": 0,
+        "explanation": "Foi em direção ao dono, de forma favorável: \"ao encontro de\"."
+      },
+      {
+        "id": "ao-encontro-de-encontro-11",
+        "statement": "A bola foi ___ vidraça e a quebrou.",
+        "options": [
+          "ao encontro da",
+          "de encontro à"
+        ],
+        "answerIndex": 1,
+        "explanation": "Bateu contra a vidraça: \"de encontro a\"."
+      },
+      {
+        "id": "ao-encontro-de-encontro-12",
+        "statement": "O novo horário vem ___ nossas necessidades: ficou perfeito.",
+        "options": [
+          "de encontro a",
+          "ao encontro de"
+        ],
+        "answerIndex": 1,
+        "explanation": "Atende às necessidades: \"ao encontro de\"."
+      }
+    ]
+  },
+  {
+    "topicId": "demais-de-mais",
+    "questions": [
+      {
+        "id": "demais-de-mais-1",
+        "statement": "Você fala ___!",
+        "options": [
+          "demais",
+          "de mais"
+        ],
+        "answerIndex": 0,
+        "explanation": "Indica intensidade (fala muito): \"demais\", junto."
+      },
+      {
+        "id": "demais-de-mais-2",
+        "statement": "Os ___ alunos podem sair.",
+        "options": [
+          "demais",
+          "de mais"
+        ],
+        "answerIndex": 0,
+        "explanation": "Significa \"os outros\": \"demais\", junto."
+      },
+      {
+        "id": "demais-de-mais-3",
+        "statement": "Não vejo nada ___ nessa roupa.",
+        "options": [
+          "demais",
+          "de mais"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Nada de mais\" opõe-se a \"de menos\": separado."
+      },
+      {
+        "id": "demais-de-mais-4",
+        "statement": "Comi ___ no almoço e passei mal.",
+        "options": [
+          "demais",
+          "de mais"
+        ],
+        "answerIndex": 0,
+        "explanation": "Comeu em excesso: advérbio \"demais\", junto."
+      },
+      {
+        "id": "demais-de-mais-5",
+        "statement": "O caixa me deu troco ___ e eu devolvi a diferença.",
+        "options": [
+          "de mais",
+          "demais"
+        ],
+        "answerIndex": 0,
+        "explanation": "Troco a mais, o contrário de \"de menos\": \"de mais\"."
+      },
+      {
+        "id": "demais-de-mais-6",
+        "statement": "Esse filme é bom ___!",
+        "options": [
+          "de mais",
+          "demais"
+        ],
+        "answerIndex": 1,
+        "explanation": "Intensidade (muito bom): \"demais\"."
+      },
+      {
+        "id": "demais-de-mais-7",
+        "statement": "Avise os ___ colegas da turma.",
+        "options": [
+          "demais",
+          "de mais"
+        ],
+        "answerIndex": 0,
+        "explanation": "Os outros colegas: \"demais\"."
+      },
+      {
+        "id": "demais-de-mais-8",
+        "statement": "Coloquei sal ___ na comida e não de menos.",
+        "options": [
+          "demais",
+          "de mais"
+        ],
+        "answerIndex": 1,
+        "explanation": "Opõe-se a \"de menos\": \"de mais\", separado."
+      },
+      {
+        "id": "demais-de-mais-9",
+        "statement": "Ele trabalha ___ e descansa pouco.",
+        "options": [
+          "de mais",
+          "demais"
+        ],
+        "answerIndex": 1,
+        "explanation": "Em excesso: \"demais\"."
+      },
+      {
+        "id": "demais-de-mais-10",
+        "statement": "Não houve nada ___ na festa.",
+        "options": [
+          "de mais",
+          "demais"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Nada de mais\" (nada de extraordinário): separado."
+      },
+      {
+        "id": "demais-de-mais-11",
+        "statement": "Estava quente ___ para caminhar.",
+        "options": [
+          "de mais",
+          "demais"
+        ],
+        "answerIndex": 1,
+        "explanation": "Muito quente: \"demais\"."
+      },
+      {
+        "id": "demais-de-mais-12",
+        "statement": "Dois ficaram; os ___ foram embora.",
+        "options": [
+          "demais",
+          "de mais"
+        ],
+        "answerIndex": 0,
+        "explanation": "Os restantes: \"demais\"."
+      }
+    ]
+  },
+  {
+    "topicId": "tampouco-tao-pouco",
+    "questions": [
+      {
+        "id": "tampouco-tao-pouco-1",
+        "statement": "Não estudou, ___ fez a lição de casa.",
+        "options": [
+          "tão pouco",
+          "tampouco"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivale a \"também não\": \"tampouco\"."
+      },
+      {
+        "id": "tampouco-tao-pouco-2",
+        "statement": "Dormi ___ que mal consigo abrir os olhos.",
+        "options": [
+          "tampouco",
+          "tão pouco"
+        ],
+        "answerIndex": 1,
+        "explanation": "Indica pequena quantidade (muito pouco): \"tão pouco\"."
+      },
+      {
+        "id": "tampouco-tao-pouco-3",
+        "statement": "Ele não ligou, ___ mandou mensagem.",
+        "options": [
+          "tampouco",
+          "tão pouco"
+        ],
+        "answerIndex": 0,
+        "explanation": "Reforça a negação (nem mandou): \"tampouco\"."
+      },
+      {
+        "id": "tampouco-tao-pouco-4",
+        "statement": "Havia ___ tempo que desistimos de ir.",
+        "options": [
+          "tampouco",
+          "tão pouco"
+        ],
+        "answerIndex": 1,
+        "explanation": "Pouca quantidade de tempo: \"tão pouco\"."
+      },
+      {
+        "id": "tampouco-tao-pouco-5",
+        "statement": "Não gosto de jiló, ___ de quiabo.",
+        "options": [
+          "tampouco",
+          "tão pouco"
+        ],
+        "answerIndex": 0,
+        "explanation": "Equivale a \"nem\", \"também não\": \"tampouco\"."
+      },
+      {
+        "id": "tampouco-tao-pouco-6",
+        "statement": "Não vi o filme, ___ li o livro.",
+        "options": [
+          "tampouco",
+          "tão pouco"
+        ],
+        "answerIndex": 0,
+        "explanation": "Também não: \"tampouco\"."
+      },
+      {
+        "id": "tampouco-tao-pouco-7",
+        "statement": "Comi ___ que já estou com fome.",
+        "options": [
+          "tampouco",
+          "tão pouco"
+        ],
+        "answerIndex": 1,
+        "explanation": "Muito pouco: \"tão pouco\"."
+      },
+      {
+        "id": "tampouco-tao-pouco-8",
+        "statement": "Ele não sabe dançar, ___ cantar.",
+        "options": [
+          "tampouco",
+          "tão pouco"
+        ],
+        "answerIndex": 0,
+        "explanation": "Nem cantar: \"tampouco\"."
+      },
+      {
+        "id": "tampouco-tao-pouco-9",
+        "statement": "Ganhamos ___ dinheiro que mal pagou a viagem.",
+        "options": [
+          "tampouco",
+          "tão pouco"
+        ],
+        "answerIndex": 1,
+        "explanation": "Pouca quantidade: \"tão pouco\"."
+      },
+      {
+        "id": "tampouco-tao-pouco-10",
+        "statement": "Não concordo, ___ discordo: ainda estou pensando.",
+        "options": [
+          "tão pouco",
+          "tampouco"
+        ],
+        "answerIndex": 1,
+        "explanation": "Também não discordo: \"tampouco\"."
+      },
+      {
+        "id": "tampouco-tao-pouco-11",
+        "statement": "Nunca estudei ___ para uma prova.",
+        "options": [
+          "tampouco",
+          "tão pouco"
+        ],
+        "answerIndex": 1,
+        "explanation": "Muito pouco: \"tão pouco\"."
+      },
+      {
+        "id": "tampouco-tao-pouco-12",
+        "statement": "Ela não veio, ___ avisou.",
+        "options": [
+          "tão pouco",
+          "tampouco"
+        ],
+        "answerIndex": 1,
+        "explanation": "Nem avisou: \"tampouco\"."
+      }
+    ]
+  },
+  {
+    "topicId": "em-vez-ao-inves",
+    "questions": [
+      {
+        "id": "em-vez-ao-inves-1",
+        "statement": "___ suco, pedi água.",
+        "options": [
+          "Ao invés de",
+          "Em vez de"
+        ],
+        "answerIndex": 1,
+        "explanation": "Suco e água não são opostos; é uma simples troca: \"em vez de\"."
+      },
+      {
+        "id": "em-vez-ao-inves-2",
+        "statement": "Fui de ônibus ___ ir de bicicleta.",
+        "options": [
+          "ao invés de",
+          "em vez de"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ônibus e bicicleta não são contrários: \"em vez de\"."
+      },
+      {
+        "id": "em-vez-ao-inves-3",
+        "statement": "Em qual frase \"ao invés de\" está bem empregado?",
+        "options": [
+          "Ao invés de arroz, comi macarrão.",
+          "Ao invés de subir, o elevador desceu.",
+          "Ao invés de sábado, viajo no domingo."
+        ],
+        "answerIndex": 1,
+        "explanation": "Subir e descer são opostos; nas outras frases há apenas uma troca."
+      },
+      {
+        "id": "em-vez-ao-inves-4",
+        "statement": "Qual expressão pode ser usada em qualquer situação de troca?",
+        "options": [
+          "ao invés de",
+          "em vez de",
+          "em vés de",
+          "ao envés de"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Em vez de\" (no lugar de) serve para qualquer substituição."
+      },
+      {
+        "id": "em-vez-ao-inves-5",
+        "statement": "Qual é a grafia correta?",
+        "options": [
+          "ao envés de",
+          "ao invés de",
+          "ao invéz de",
+          "ao em vez de"
+        ],
+        "answerIndex": 1,
+        "explanation": "Escreve-se \"ao invés de\", com \"i\", \"s\" e acento agudo."
+      },
+      {
+        "id": "em-vez-ao-inves-6",
+        "statement": "___ carne, escolhi peixe.",
+        "options": [
+          "Ao invés de",
+          "Em vez de"
+        ],
+        "answerIndex": 1,
+        "explanation": "Carne e peixe não são opostos: \"em vez de\"."
+      },
+      {
+        "id": "em-vez-ao-inves-7",
+        "statement": "Qual frase usa \"ao invés de\" de acordo com a norma-padrão?",
+        "options": [
+          "Ao invés de entrar, ele saiu.",
+          "Ao invés de azul, pintei de verde.",
+          "Ao invés de café, tomei chá."
+        ],
+        "answerIndex": 0,
+        "explanation": "Entrar e sair são opostos; nas outras há apenas troca."
+      },
+      {
+        "id": "em-vez-ao-inves-8",
+        "statement": "Vou estudar ___ assistir à TV.",
+        "options": [
+          "em vez de",
+          "ao invés de"
+        ],
+        "answerIndex": 0,
+        "explanation": "Não são ideias contrárias: \"em vez de\"."
+      },
+      {
+        "id": "em-vez-ao-inves-9",
+        "statement": "\"Ao invés de\" significa:",
+        "options": [
+          "ao contrário de",
+          "no lugar de",
+          "além de",
+          "por causa de"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Ao invés de\" quer dizer \"ao contrário de\"."
+      },
+      {
+        "id": "em-vez-ao-inves-10",
+        "statement": "\"Em vez de\" significa:",
+        "options": [
+          "ao contrário de",
+          "no lugar de",
+          "apesar de",
+          "antes de"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Em vez de\" quer dizer \"no lugar de\"."
+      },
+      {
+        "id": "em-vez-ao-inves-11",
+        "statement": "___ segunda, a prova será na quarta.",
+        "options": [
+          "Ao invés de",
+          "Em vez de"
+        ],
+        "answerIndex": 1,
+        "explanation": "Segunda e quarta não são opostos: \"em vez de\"."
+      },
+      {
+        "id": "em-vez-ao-inves-12",
+        "statement": "Marque a frase em que \"ao invés de\" liga ideias opostas.",
+        "options": [
+          "Ao invés de ônibus, fui de metrô.",
+          "Ao invés de rir, ele chorou.",
+          "Ao invés de pizza, pedimos lanche."
+        ],
+        "answerIndex": 1,
+        "explanation": "Rir e chorar são opostos."
+      }
+    ]
+  },
+  {
+    "topicId": "a-par-ao-par",
+    "questions": [
+      {
+        "id": "a-par-ao-par-1",
+        "statement": "Estou ___ de tudo o que aconteceu.",
+        "options": [
+          "a par",
+          "ao par"
+        ],
+        "answerIndex": 0,
+        "explanation": "Estar informado: \"a par\"."
+      },
+      {
+        "id": "a-par-ao-par-2",
+        "statement": "Mantenha-me ___ das novidades.",
+        "options": [
+          "a par",
+          "ao par"
+        ],
+        "answerIndex": 0,
+        "explanation": "Manter informado: \"a par\"."
+      },
+      {
+        "id": "a-par-ao-par-3",
+        "statement": "Naquele ano, o real esteve ___ do dólar: um valia o outro.",
+        "options": [
+          "ao par",
+          "a par"
+        ],
+        "answerIndex": 0,
+        "explanation": "Equivalência entre moedas: \"ao par\"."
+      },
+      {
+        "id": "a-par-ao-par-4",
+        "statement": "A diretora ficou ___ do problema na mesma hora.",
+        "options": [
+          "ao par",
+          "a par"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ficou ciente, informada: \"a par\"."
+      },
+      {
+        "id": "a-par-ao-par-5",
+        "statement": "As duas moedas estão ___: têm exatamente o mesmo valor.",
+        "options": [
+          "a par",
+          "ao par"
+        ],
+        "answerIndex": 1,
+        "explanation": "Valores equivalentes no câmbio: \"ao par\"."
+      },
+      {
+        "id": "a-par-ao-par-6",
+        "statement": "Você está ___ das novas regras?",
+        "options": [
+          "a par",
+          "ao par"
+        ],
+        "answerIndex": 0,
+        "explanation": "Estar informado: \"a par\"."
+      },
+      {
+        "id": "a-par-ao-par-7",
+        "statement": "O professor nos deixou ___ das mudanças.",
+        "options": [
+          "a par",
+          "ao par"
+        ],
+        "answerIndex": 0,
+        "explanation": "Deixar informado: \"a par\"."
+      },
+      {
+        "id": "a-par-ao-par-8",
+        "statement": "O euro e o dólar chegaram a ficar ___.",
+        "options": [
+          "ao par",
+          "a par"
+        ],
+        "answerIndex": 0,
+        "explanation": "Moedas com o mesmo valor: \"ao par\"."
+      },
+      {
+        "id": "a-par-ao-par-9",
+        "statement": "Fique ___ de tudo lendo o mural.",
+        "options": [
+          "ao par",
+          "a par"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ficar informado: \"a par\"."
+      },
+      {
+        "id": "a-par-ao-par-10",
+        "statement": "Ninguém estava ___ do que aconteceu.",
+        "options": [
+          "a par",
+          "ao par"
+        ],
+        "answerIndex": 0,
+        "explanation": "Estar ciente: \"a par\"."
+      },
+      {
+        "id": "a-par-ao-par-11",
+        "statement": "No câmbio, as moedas não estão ___: uma vale mais.",
+        "options": [
+          "a par",
+          "ao par"
+        ],
+        "answerIndex": 1,
+        "explanation": "Equivalência de valor: \"ao par\"."
+      },
+      {
+        "id": "a-par-ao-par-12",
+        "statement": "Ponha-me ___ da situação, por favor.",
+        "options": [
+          "ao par",
+          "a par"
+        ],
+        "answerIndex": 1,
+        "explanation": "Pôr alguém informado: \"a par\"."
+      }
+    ]
+  },
+  {
+    "topicId": "sessao-secao-cessao",
+    "questions": [
+      {
+        "id": "sessao-secao-cessao-1",
+        "statement": "A ___ das 20h do cinema está lotada.",
+        "options": [
+          "seção",
+          "cessão",
+          "sessão"
+        ],
+        "answerIndex": 2,
+        "explanation": "Período de exibição de um filme: \"sessão\"."
+      },
+      {
+        "id": "sessao-secao-cessao-2",
+        "statement": "Procure o livro na ___ de literatura.",
+        "options": [
+          "sessão",
+          "seção",
+          "cessão"
+        ],
+        "answerIndex": 1,
+        "explanation": "Parte ou setor da livraria: \"seção\"."
+      },
+      {
+        "id": "sessao-secao-cessao-3",
+        "statement": "O escritor assinou a ___ dos direitos autorais.",
+        "options": [
+          "sessão",
+          "seção",
+          "cessão"
+        ],
+        "answerIndex": 2,
+        "explanation": "Ato de ceder os direitos: \"cessão\"."
+      },
+      {
+        "id": "sessao-secao-cessao-4",
+        "statement": "A ___ da Câmara foi adiada para amanhã.",
+        "options": [
+          "sessão",
+          "seção",
+          "cessão"
+        ],
+        "answerIndex": 0,
+        "explanation": "Reunião com duração definida: \"sessão\"."
+      },
+      {
+        "id": "sessao-secao-cessao-5",
+        "statement": "Trabalho na ___ de esportes do jornal.",
+        "options": [
+          "cessão",
+          "sessão",
+          "seção"
+        ],
+        "answerIndex": 2,
+        "explanation": "Divisão, setor do jornal: \"seção\"."
+      },
+      {
+        "id": "sessao-secao-cessao-6",
+        "statement": "Perdemos a primeira ___ do filme.",
+        "options": [
+          "sessão",
+          "seção",
+          "cessão"
+        ],
+        "answerIndex": 0,
+        "explanation": "Período de exibição: \"sessão\"."
+      },
+      {
+        "id": "sessao-secao-cessao-7",
+        "statement": "A ___ de brinquedos fica no segundo andar.",
+        "options": [
+          "seção",
+          "sessão",
+          "cessão"
+        ],
+        "answerIndex": 0,
+        "explanation": "Setor da loja: \"seção\"."
+      },
+      {
+        "id": "sessao-secao-cessao-8",
+        "statement": "A ___ do terreno à prefeitura foi assinada.",
+        "options": [
+          "cessão",
+          "sessão",
+          "seção"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ato de ceder: \"cessão\"."
+      },
+      {
+        "id": "sessao-secao-cessao-9",
+        "statement": "A ___ de fotos durou a tarde toda.",
+        "options": [
+          "sessão",
+          "seção",
+          "cessão"
+        ],
+        "answerIndex": 0,
+        "explanation": "Período de uma atividade: \"sessão\"."
+      },
+      {
+        "id": "sessao-secao-cessao-10",
+        "statement": "Vote na sua ___ eleitoral.",
+        "options": [
+          "seção",
+          "sessão",
+          "cessão"
+        ],
+        "answerIndex": 0,
+        "explanation": "Divisão do local de votação: \"seção\"."
+      },
+      {
+        "id": "sessao-secao-cessao-11",
+        "statement": "O clube fez a ___ da quadra para o evento.",
+        "options": [
+          "seção",
+          "sessão",
+          "cessão"
+        ],
+        "answerIndex": 2,
+        "explanation": "Cedeu a quadra: \"cessão\"."
+      },
+      {
+        "id": "sessao-secao-cessao-12",
+        "statement": "A ___ de terapia começa às 15h.",
+        "options": [
+          "cessão",
+          "sessão",
+          "seção"
+        ],
+        "answerIndex": 1,
+        "explanation": "Encontro com duração definida: \"sessão\"."
+      }
+    ]
+  },
+  {
+    "topicId": "conserto-concerto",
+    "questions": [
+      {
+        "id": "conserto-concerto-1",
+        "statement": "O ___ do celular ficou caro.",
+        "options": [
+          "concerto",
+          "conserto"
+        ],
+        "answerIndex": 1,
+        "explanation": "Reparo de um aparelho: \"conserto\", com \"s\"."
+      },
+      {
+        "id": "conserto-concerto-2",
+        "statement": "Fomos a um ___ da orquestra sinfônica.",
+        "options": [
+          "conserto",
+          "concerto"
+        ],
+        "answerIndex": 1,
+        "explanation": "Apresentação musical: \"concerto\", com \"c\"."
+      },
+      {
+        "id": "conserto-concerto-3",
+        "statement": "Meu pai ___ a torneira ontem.",
+        "options": [
+          "consertou",
+          "concertou"
+        ],
+        "answerIndex": 0,
+        "explanation": "Reparou a torneira: \"consertou\", com \"s\"."
+      },
+      {
+        "id": "conserto-concerto-4",
+        "statement": "A pianista deu um ___ inesquecível.",
+        "options": [
+          "conserto",
+          "concerto"
+        ],
+        "answerIndex": 1,
+        "explanation": "Espetáculo de música: \"concerto\"."
+      },
+      {
+        "id": "conserto-concerto-5",
+        "statement": "Essa bicicleta velha não tem ___.",
+        "options": [
+          "conserto",
+          "concerto"
+        ],
+        "answerIndex": 0,
+        "explanation": "Não pode ser reparada: \"conserto\"."
+      },
+      {
+        "id": "conserto-concerto-6",
+        "statement": "Levei o relógio para o ___.",
+        "options": [
+          "conserto",
+          "concerto"
+        ],
+        "answerIndex": 0,
+        "explanation": "Reparo: \"conserto\"."
+      },
+      {
+        "id": "conserto-concerto-7",
+        "statement": "O ___ de rock lotou o estádio.",
+        "options": [
+          "conserto",
+          "concerto"
+        ],
+        "answerIndex": 1,
+        "explanation": "Apresentação musical: \"concerto\"."
+      },
+      {
+        "id": "conserto-concerto-8",
+        "statement": "Vou ___ a cadeira quebrada.",
+        "options": [
+          "concertar",
+          "consertar"
+        ],
+        "answerIndex": 1,
+        "explanation": "Reparar: \"consertar\"."
+      },
+      {
+        "id": "conserto-concerto-9",
+        "statement": "A banda da escola fará um ___ no pátio.",
+        "options": [
+          "concerto",
+          "conserto"
+        ],
+        "answerIndex": 0,
+        "explanation": "Apresentação de música: \"concerto\"."
+      },
+      {
+        "id": "conserto-concerto-10",
+        "statement": "O ___ do telhado termina amanhã.",
+        "options": [
+          "conserto",
+          "concerto"
+        ],
+        "answerIndex": 0,
+        "explanation": "Reparo do telhado: \"conserto\"."
+      },
+      {
+        "id": "conserto-concerto-11",
+        "statement": "Compramos ingressos para o ___ de violão.",
+        "options": [
+          "concerto",
+          "conserto"
+        ],
+        "answerIndex": 0,
+        "explanation": "Espetáculo musical: \"concerto\"."
+      },
+      {
+        "id": "conserto-concerto-12",
+        "statement": "O mecânico ___ o motor em uma hora.",
+        "options": [
+          "consertou",
+          "concertou"
+        ],
+        "answerIndex": 0,
+        "explanation": "Reparou o motor: \"consertou\"."
+      }
+    ]
+  },
+  {
+    "topicId": "cumprimento-comprimento",
+    "questions": [
+      {
+        "id": "cumprimento-comprimento-1",
+        "statement": "A piscina tem 25 metros de ___.",
+        "options": [
+          "cumprimento",
+          "comprimento"
+        ],
+        "answerIndex": 1,
+        "explanation": "Extensão, medida: \"comprimento\", com \"o\"."
+      },
+      {
+        "id": "cumprimento-comprimento-2",
+        "statement": "Recebi os ___ de toda a turma pelo prêmio.",
+        "options": [
+          "cumprimentos",
+          "comprimentos"
+        ],
+        "answerIndex": 0,
+        "explanation": "Felicitações: \"cumprimentos\", com \"u\"."
+      },
+      {
+        "id": "cumprimento-comprimento-3",
+        "statement": "O ___ das regras é obrigatório.",
+        "options": [
+          "cumprimento",
+          "comprimento"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ato de cumprir as regras: \"cumprimento\"."
+      },
+      {
+        "id": "cumprimento-comprimento-4",
+        "statement": "Qual é o ___ dessa mesa?",
+        "options": [
+          "cumprimento",
+          "comprimento"
+        ],
+        "answerIndex": 1,
+        "explanation": "Pergunta-se pela medida: \"comprimento\"."
+      },
+      {
+        "id": "cumprimento-comprimento-5",
+        "statement": "Ele me ___ com um aperto de mão.",
+        "options": [
+          "cumprimentou",
+          "comprimentou"
+        ],
+        "answerIndex": 0,
+        "explanation": "Saudou: verbo \"cumprimentar\", com \"u\"."
+      },
+      {
+        "id": "cumprimento-comprimento-6",
+        "statement": "O ___ da saia está abaixo do joelho.",
+        "options": [
+          "cumprimento",
+          "comprimento"
+        ],
+        "answerIndex": 1,
+        "explanation": "Tamanho, extensão: \"comprimento\"."
+      },
+      {
+        "id": "cumprimento-comprimento-7",
+        "statement": "Mandei meus ___ aos noivos.",
+        "options": [
+          "comprimentos",
+          "cumprimentos"
+        ],
+        "answerIndex": 1,
+        "explanation": "Felicitações: \"cumprimentos\"."
+      },
+      {
+        "id": "cumprimento-comprimento-8",
+        "statement": "Exigimos o ___ da promessa.",
+        "options": [
+          "cumprimento",
+          "comprimento"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ato de cumprir: \"cumprimento\"."
+      },
+      {
+        "id": "cumprimento-comprimento-9",
+        "statement": "A ponte tem 300 metros de ___.",
+        "options": [
+          "comprimento",
+          "cumprimento"
+        ],
+        "answerIndex": 0,
+        "explanation": "Extensão: \"comprimento\"."
+      },
+      {
+        "id": "cumprimento-comprimento-10",
+        "statement": "Ela ___ todos ao entrar na sala.",
+        "options": [
+          "cumprimentou",
+          "comprimentou"
+        ],
+        "answerIndex": 0,
+        "explanation": "Saudou: \"cumprimentou\"."
+      },
+      {
+        "id": "cumprimento-comprimento-11",
+        "statement": "Meça a largura e o ___ do quarto.",
+        "options": [
+          "cumprimento",
+          "comprimento"
+        ],
+        "answerIndex": 1,
+        "explanation": "Medida: \"comprimento\"."
+      },
+      {
+        "id": "cumprimento-comprimento-12",
+        "statement": "O ___ do prazo depende de todos.",
+        "options": [
+          "comprimento",
+          "cumprimento"
+        ],
+        "answerIndex": 1,
+        "explanation": "Cumprir o prazo: \"cumprimento\"."
+      }
+    ]
+  },
+  {
+    "topicId": "descricao-discricao",
+    "questions": [
+      {
+        "id": "descricao-discricao-1",
+        "statement": "Faça uma ___ detalhada da paisagem.",
+        "options": [
+          "discrição",
+          "descrição"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ato de descrever: \"descrição\", com \"e\"."
+      },
+      {
+        "id": "descricao-discricao-2",
+        "statement": "Ela agiu com ___ e ninguém percebeu.",
+        "options": [
+          "discrição",
+          "descrição"
+        ],
+        "answerIndex": 0,
+        "explanation": "De forma discreta: \"discrição\", com \"i\"."
+      },
+      {
+        "id": "descricao-discricao-3",
+        "statement": "A ___ do suspeito ajudou a polícia.",
+        "options": [
+          "descrição",
+          "discrição"
+        ],
+        "answerIndex": 0,
+        "explanation": "Relato das características: \"descrição\"."
+      },
+      {
+        "id": "descricao-discricao-4",
+        "statement": "Conto com a sua ___: é um segredo.",
+        "options": [
+          "descrição",
+          "discrição"
+        ],
+        "answerIndex": 1,
+        "explanation": "Pede-se que a pessoa seja discreta: \"discrição\"."
+      },
+      {
+        "id": "descricao-discricao-5",
+        "statement": "Leia a ___ do produto antes de comprar.",
+        "options": [
+          "discrição",
+          "descrição"
+        ],
+        "answerIndex": 1,
+        "explanation": "Texto que descreve o produto: \"descrição\"."
+      },
+      {
+        "id": "descricao-discricao-6",
+        "statement": "A ___ da cena estava muito bem escrita.",
+        "options": [
+          "discrição",
+          "descrição"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ato de descrever: \"descrição\"."
+      },
+      {
+        "id": "descricao-discricao-7",
+        "statement": "Trate o assunto com ___, por favor.",
+        "options": [
+          "discrição",
+          "descrição"
+        ],
+        "answerIndex": 0,
+        "explanation": "De forma discreta: \"discrição\"."
+      },
+      {
+        "id": "descricao-discricao-8",
+        "statement": "Confira a ___ da vaga no anúncio.",
+        "options": [
+          "discrição",
+          "descrição"
+        ],
+        "answerIndex": 1,
+        "explanation": "Texto que descreve: \"descrição\"."
+      },
+      {
+        "id": "descricao-discricao-9",
+        "statement": "Ele saiu da festa com ___, sem chamar atenção.",
+        "options": [
+          "descrição",
+          "discrição"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sem ser notado, discretamente: \"discrição\"."
+      },
+      {
+        "id": "descricao-discricao-10",
+        "statement": "Faça a ___ do personagem principal.",
+        "options": [
+          "discrição",
+          "descrição"
+        ],
+        "answerIndex": 1,
+        "explanation": "Descrever o personagem: \"descrição\"."
+      },
+      {
+        "id": "descricao-discricao-11",
+        "statement": "A ___ é uma qualidade de quem guarda segredos.",
+        "options": [
+          "discrição",
+          "descrição"
+        ],
+        "answerIndex": 0,
+        "explanation": "Qualidade de ser discreto: \"discrição\"."
+      },
+      {
+        "id": "descricao-discricao-12",
+        "statement": "A testemunha deu uma ___ do carro.",
+        "options": [
+          "discrição",
+          "descrição"
+        ],
+        "answerIndex": 1,
+        "explanation": "Relatou as características: \"descrição\"."
+      }
+    ]
+  },
+  {
+    "topicId": "trafego-trafico",
+    "questions": [
+      {
+        "id": "trafego-trafico-1",
+        "statement": "O ___ na avenida está intenso hoje.",
+        "options": [
+          "tráfego",
+          "tráfico"
+        ],
+        "answerIndex": 0,
+        "explanation": "Movimento de veículos: \"tráfego\"."
+      },
+      {
+        "id": "trafego-trafico-2",
+        "statement": "A polícia combate o ___ de drogas.",
+        "options": [
+          "tráfego",
+          "tráfico"
+        ],
+        "answerIndex": 1,
+        "explanation": "Comércio ilegal: \"tráfico\"."
+      },
+      {
+        "id": "trafego-trafico-3",
+        "statement": "O ___ aéreo foi suspenso por causa da chuva.",
+        "options": [
+          "tráfego",
+          "tráfico"
+        ],
+        "answerIndex": 0,
+        "explanation": "Circulação de aviões: \"tráfego\"."
+      },
+      {
+        "id": "trafego-trafico-4",
+        "statement": "O ___ de animais silvestres é crime.",
+        "options": [
+          "tráfego",
+          "tráfico"
+        ],
+        "answerIndex": 1,
+        "explanation": "Venda ilegal de animais: \"tráfico\"."
+      },
+      {
+        "id": "trafego-trafico-5",
+        "statement": "O site caiu por excesso de ___ de dados.",
+        "options": [
+          "tráfico",
+          "tráfego"
+        ],
+        "answerIndex": 1,
+        "explanation": "Fluxo de dados na rede: \"tráfego\"."
+      },
+      {
+        "id": "trafego-trafico-6",
+        "statement": "O ___ de caminhões é proibido nesta rua.",
+        "options": [
+          "tráfego",
+          "tráfico"
+        ],
+        "answerIndex": 0,
+        "explanation": "Circulação de veículos: \"tráfego\"."
+      },
+      {
+        "id": "trafego-trafico-7",
+        "statement": "Ele foi preso por ___ de armas.",
+        "options": [
+          "tráfego",
+          "tráfico"
+        ],
+        "answerIndex": 1,
+        "explanation": "Comércio ilegal: \"tráfico\"."
+      },
+      {
+        "id": "trafego-trafico-8",
+        "statement": "O ___ ficou lento por causa do acidente.",
+        "options": [
+          "tráfego",
+          "tráfico"
+        ],
+        "answerIndex": 0,
+        "explanation": "Trânsito: \"tráfego\"."
+      },
+      {
+        "id": "trafego-trafico-9",
+        "statement": "O ___ de pessoas é um crime grave.",
+        "options": [
+          "tráfico",
+          "tráfego"
+        ],
+        "answerIndex": 0,
+        "explanation": "Comércio ilegal de pessoas: \"tráfico\"."
+      },
+      {
+        "id": "trafego-trafico-10",
+        "statement": "A ponte foi fechada ao ___ de veículos.",
+        "options": [
+          "tráfico",
+          "tráfego"
+        ],
+        "answerIndex": 1,
+        "explanation": "Passagem de veículos: \"tráfego\"."
+      },
+      {
+        "id": "trafego-trafico-11",
+        "statement": "A operação combateu o ___ de madeira.",
+        "options": [
+          "tráfico",
+          "tráfego"
+        ],
+        "answerIndex": 0,
+        "explanation": "Comércio ilegal de madeira: \"tráfico\"."
+      },
+      {
+        "id": "trafego-trafico-12",
+        "statement": "O ___ marítimo aumentou no porto.",
+        "options": [
+          "tráfego",
+          "tráfico"
+        ],
+        "answerIndex": 0,
+        "explanation": "Movimento de navios: \"tráfego\"."
+      }
+    ]
+  },
+  {
+    "topicId": "ratificar-retificar",
+    "questions": [
+      {
+        "id": "ratificar-retificar-1",
+        "statement": "O jornal ___ a informação errada publicada ontem.",
+        "options": [
+          "ratificou",
+          "retificou"
+        ],
+        "answerIndex": 1,
+        "explanation": "Corrigiu um erro: \"retificou\"."
+      },
+      {
+        "id": "ratificar-retificar-2",
+        "statement": "O diretor ___ a decisão: ela continua valendo.",
+        "options": [
+          "retificou",
+          "ratificou"
+        ],
+        "answerIndex": 1,
+        "explanation": "Confirmou a decisão: \"ratificou\"."
+      },
+      {
+        "id": "ratificar-retificar-3",
+        "statement": "Meu nome saiu com erro no documento; preciso ___ o registro.",
+        "options": [
+          "retificar",
+          "ratificar"
+        ],
+        "answerIndex": 0,
+        "explanation": "Corrigir o registro: \"retificar\"."
+      },
+      {
+        "id": "ratificar-retificar-4",
+        "statement": "O Congresso ___ o acordo, que passa a valer.",
+        "options": [
+          "retificou",
+          "ratificou"
+        ],
+        "answerIndex": 1,
+        "explanation": "Confirmou, validou o acordo: \"ratificou\"."
+      },
+      {
+        "id": "ratificar-retificar-5",
+        "statement": "A testemunha ___ o que havia dito, confirmando cada detalhe.",
+        "options": [
+          "retificou",
+          "ratificou"
+        ],
+        "answerIndex": 1,
+        "explanation": "Confirmou o depoimento: \"ratificou\"."
+      },
+      {
+        "id": "ratificar-retificar-6",
+        "statement": "Errei a data no convite e precisei ___ o texto.",
+        "options": [
+          "ratificar",
+          "retificar"
+        ],
+        "answerIndex": 1,
+        "explanation": "Corrigir: \"retificar\"."
+      },
+      {
+        "id": "ratificar-retificar-7",
+        "statement": "A diretoria ___ o que foi combinado: nada muda.",
+        "options": [
+          "ratificou",
+          "retificou"
+        ],
+        "answerIndex": 0,
+        "explanation": "Confirmou: \"ratificou\"."
+      },
+      {
+        "id": "ratificar-retificar-8",
+        "statement": "O professor ___ a nota que havia lançado errada.",
+        "options": [
+          "retificou",
+          "ratificou"
+        ],
+        "answerIndex": 0,
+        "explanation": "Corrigiu a nota: \"retificou\"."
+      },
+      {
+        "id": "ratificar-retificar-9",
+        "statement": "O presidente ___ o tratado assinado no ano passado.",
+        "options": [
+          "ratificou",
+          "retificou"
+        ],
+        "answerIndex": 0,
+        "explanation": "Confirmou o tratado: \"ratificou\"."
+      },
+      {
+        "id": "ratificar-retificar-10",
+        "statement": "Ratificar significa:",
+        "options": [
+          "confirmar",
+          "corrigir",
+          "cancelar",
+          "repetir"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ratificar é confirmar, validar."
+      },
+      {
+        "id": "ratificar-retificar-11",
+        "statement": "Retificar significa:",
+        "options": [
+          "confirmar",
+          "aprovar",
+          "assinar",
+          "corrigir"
+        ],
+        "answerIndex": 3,
+        "explanation": "Retificar é corrigir, emendar."
+      },
+      {
+        "id": "ratificar-retificar-12",
+        "statement": "A empresa ___ o endereço que saiu errado no site.",
+        "options": [
+          "ratificou",
+          "retificou"
+        ],
+        "answerIndex": 1,
+        "explanation": "Corrigiu o endereço: \"retificou\"."
+      }
+    ]
+  },
+  {
+    "topicId": "eminente-iminente",
+    "questions": [
+      {
+        "id": "eminente-iminente-1",
+        "statement": "A chuva é ___: o céu está todo escuro.",
+        "options": [
+          "eminente",
+          "iminente"
+        ],
+        "answerIndex": 1,
+        "explanation": "Está prestes a acontecer: \"iminente\"."
+      },
+      {
+        "id": "eminente-iminente-2",
+        "statement": "Um ___ cientista visitou a nossa escola.",
+        "options": [
+          "iminente",
+          "eminente"
+        ],
+        "answerIndex": 1,
+        "explanation": "Cientista ilustre, notável: \"eminente\"."
+      },
+      {
+        "id": "eminente-iminente-3",
+        "statement": "O prédio corre risco ___ de desabar.",
+        "options": [
+          "eminente",
+          "iminente"
+        ],
+        "answerIndex": 1,
+        "explanation": "O risco é imediato: \"iminente\"."
+      },
+      {
+        "id": "eminente-iminente-4",
+        "statement": "Ela é uma figura ___ da literatura brasileira.",
+        "options": [
+          "iminente",
+          "eminente"
+        ],
+        "answerIndex": 1,
+        "explanation": "Pessoa ilustre: \"eminente\"."
+      },
+      {
+        "id": "eminente-iminente-5",
+        "statement": "Com tanta pressão no ataque, o gol parecia ___.",
+        "options": [
+          "iminente",
+          "eminente"
+        ],
+        "answerIndex": 0,
+        "explanation": "Parecia prestes a sair: \"iminente\"."
+      },
+      {
+        "id": "eminente-iminente-6",
+        "statement": "O perigo é ___: saiam do prédio agora.",
+        "options": [
+          "iminente",
+          "eminente"
+        ],
+        "answerIndex": 0,
+        "explanation": "Prestes a acontecer: \"iminente\"."
+      },
+      {
+        "id": "eminente-iminente-7",
+        "statement": "O ___ médico recebeu um prêmio.",
+        "options": [
+          "eminente",
+          "iminente"
+        ],
+        "answerIndex": 0,
+        "explanation": "Médico ilustre: \"eminente\"."
+      },
+      {
+        "id": "eminente-iminente-8",
+        "statement": "A greve é ___ se não houver acordo.",
+        "options": [
+          "eminente",
+          "iminente"
+        ],
+        "answerIndex": 1,
+        "explanation": "Está para acontecer: \"iminente\"."
+      },
+      {
+        "id": "eminente-iminente-9",
+        "statement": "Foi uma aula com uma ___ pesquisadora.",
+        "options": [
+          "eminente",
+          "iminente"
+        ],
+        "answerIndex": 0,
+        "explanation": "Pesquisadora notável: \"eminente\"."
+      },
+      {
+        "id": "eminente-iminente-10",
+        "statement": "Iminente significa:",
+        "options": [
+          "ilustre, importante",
+          "muito alto",
+          "distante",
+          "que está prestes a acontecer"
+        ],
+        "answerIndex": 3,
+        "explanation": "Iminente é o que está para acontecer."
+      },
+      {
+        "id": "eminente-iminente-11",
+        "statement": "A vitória parecia ___ nos minutos finais.",
+        "options": [
+          "iminente",
+          "eminente"
+        ],
+        "answerIndex": 0,
+        "explanation": "Parecia prestes a acontecer: \"iminente\"."
+      },
+      {
+        "id": "eminente-iminente-12",
+        "statement": "Eminente significa:",
+        "options": [
+          "prestes a acontecer",
+          "ilustre, notável",
+          "urgente",
+          "perigoso"
+        ],
+        "answerIndex": 1,
+        "explanation": "Eminente é ilustre, elevado."
+      }
+    ]
+  },
+  {
+    "topicId": "mandado-mandato",
+    "questions": [
+      {
+        "id": "mandado-mandato-1",
+        "statement": "O juiz expediu um ___ de prisão.",
+        "options": [
+          "mandato",
+          "mandado"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ordem judicial: \"mandado\"."
+      },
+      {
+        "id": "mandado-mandato-2",
+        "statement": "O ___ do prefeito dura quatro anos.",
+        "options": [
+          "mandado",
+          "mandato"
+        ],
+        "answerIndex": 1,
+        "explanation": "Período no cargo: \"mandato\"."
+      },
+      {
+        "id": "mandado-mandato-3",
+        "statement": "A polícia chegou com um ___ de busca e apreensão.",
+        "options": [
+          "mandado",
+          "mandato"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ordem para fazer a busca: \"mandado\"."
+      },
+      {
+        "id": "mandado-mandato-4",
+        "statement": "A deputada está em seu segundo ___.",
+        "options": [
+          "mandato",
+          "mandado"
+        ],
+        "answerIndex": 0,
+        "explanation": "Tempo de exercício do cargo: \"mandato\"."
+      },
+      {
+        "id": "mandado-mandato-5",
+        "statement": "O advogado entrou com um ___ de segurança.",
+        "options": [
+          "mandato",
+          "mandado"
+        ],
+        "answerIndex": 1,
+        "explanation": "Nome de uma ação judicial, uma ordem: \"mandado de segurança\"."
+      },
+      {
+        "id": "mandado-mandato-6",
+        "statement": "O ___ da presidente termina em dezembro.",
+        "options": [
+          "mandato",
+          "mandado"
+        ],
+        "answerIndex": 0,
+        "explanation": "Período no cargo: \"mandato\"."
+      },
+      {
+        "id": "mandado-mandato-7",
+        "statement": "O oficial de justiça entregou o ___.",
+        "options": [
+          "mandado",
+          "mandato"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ordem judicial: \"mandado\"."
+      },
+      {
+        "id": "mandado-mandato-8",
+        "statement": "O vereador cumpriu dois ___.",
+        "options": [
+          "mandatos",
+          "mandados"
+        ],
+        "answerIndex": 0,
+        "explanation": "Períodos de exercício do cargo: \"mandatos\"."
+      },
+      {
+        "id": "mandado-mandato-9",
+        "statement": "Sem ___ judicial, a polícia não pode entrar.",
+        "options": [
+          "mandato",
+          "mandado"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ordem de um juiz: \"mandado\"."
+      },
+      {
+        "id": "mandado-mandato-10",
+        "statement": "O senador renunciou ao ___.",
+        "options": [
+          "mandato",
+          "mandado"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ao cargo para o qual foi eleito: \"mandato\"."
+      },
+      {
+        "id": "mandado-mandato-11",
+        "statement": "Foram cumpridos dez ___ de prisão.",
+        "options": [
+          "mandados",
+          "mandatos"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ordens de prisão: \"mandados\"."
+      },
+      {
+        "id": "mandado-mandato-12",
+        "statement": "Durante o ___, a prefeita construiu três escolas.",
+        "options": [
+          "mandato",
+          "mandado"
+        ],
+        "answerIndex": 0,
+        "explanation": "Tempo no cargo: \"mandato\"."
+      }
+    ]
+  },
+  {
+    "topicId": "emigrar-imigrar",
+    "questions": [
+      {
+        "id": "emigrar-imigrar-1",
+        "statement": "Meus bisavós ___ da Itália em busca de trabalho.",
+        "options": [
+          "imigraram",
+          "emigraram"
+        ],
+        "answerIndex": 1,
+        "explanation": "Saíram do país de origem (\"da Itália\"): \"emigraram\"."
+      },
+      {
+        "id": "emigrar-imigrar-2",
+        "statement": "O Brasil recebeu muitos ___ japoneses.",
+        "options": [
+          "emigrantes",
+          "imigrantes"
+        ],
+        "answerIndex": 1,
+        "explanation": "Para o país que recebe, quem chega é \"imigrante\"."
+      },
+      {
+        "id": "emigrar-imigrar-3",
+        "statement": "Ele decidiu ___ do Brasil e viver em Portugal.",
+        "options": [
+          "emigrar",
+          "imigrar"
+        ],
+        "answerIndex": 0,
+        "explanation": "Sair do Brasil: \"emigrar\"."
+      },
+      {
+        "id": "emigrar-imigrar-4",
+        "statement": "Os ___ que chegam ao país precisam regularizar os documentos.",
+        "options": [
+          "emigrantes",
+          "imigrantes"
+        ],
+        "answerIndex": 1,
+        "explanation": "Quem chega, quem entra: \"imigrantes\"."
+      },
+      {
+        "id": "emigrar-imigrar-5",
+        "statement": "Para o país que ela deixou, Ana é uma ___.",
+        "options": [
+          "imigrante",
+          "emigrante"
+        ],
+        "answerIndex": 1,
+        "explanation": "Do ponto de vista do país de onde saiu: \"emigrante\"."
+      },
+      {
+        "id": "emigrar-imigrar-6",
+        "statement": "Muitas famílias ___ do país durante a crise.",
+        "options": [
+          "imigraram",
+          "emigraram"
+        ],
+        "answerIndex": 1,
+        "explanation": "Saíram do país: \"emigraram\"."
+      },
+      {
+        "id": "emigrar-imigrar-7",
+        "statement": "A cidade acolheu ___ vindos de vários países.",
+        "options": [
+          "emigrantes",
+          "imigrantes"
+        ],
+        "answerIndex": 1,
+        "explanation": "Quem chega para viver: \"imigrantes\"."
+      },
+      {
+        "id": "emigrar-imigrar-8",
+        "statement": "Quem sai do seu país para viver em outro:",
+        "options": [
+          "imigra",
+          "emigra"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sair é \"emigrar\"."
+      },
+      {
+        "id": "emigrar-imigrar-9",
+        "statement": "Quem entra em um país para viver nele:",
+        "options": [
+          "imigra",
+          "emigra"
+        ],
+        "answerIndex": 0,
+        "explanation": "Entrar é \"imigrar\"."
+      },
+      {
+        "id": "emigrar-imigrar-10",
+        "statement": "O Museu da Imigração conta a história dos ___ que chegaram a São Paulo.",
+        "options": [
+          "emigrantes",
+          "imigrantes"
+        ],
+        "answerIndex": 1,
+        "explanation": "Os que chegaram: \"imigrantes\"."
+      },
+      {
+        "id": "emigrar-imigrar-11",
+        "statement": "Ela pensa em ___ do Brasil para estudar fora.",
+        "options": [
+          "imigrar",
+          "emigrar"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sair do Brasil: \"emigrar\"."
+      },
+      {
+        "id": "emigrar-imigrar-12",
+        "statement": "O país criou regras para receber novos ___.",
+        "options": [
+          "imigrantes",
+          "emigrantes"
+        ],
+        "answerIndex": 0,
+        "explanation": "Quem é recebido: \"imigrantes\"."
+      }
+    ]
+  },
+  {
+    "topicId": "censo-senso",
+    "questions": [
+      {
+        "id": "censo-senso-1",
+        "statement": "O ___ do IBGE conta a população do país.",
+        "options": [
+          "censo",
+          "senso"
+        ],
+        "answerIndex": 0,
+        "explanation": "Contagem da população: \"censo\"."
+      },
+      {
+        "id": "censo-senso-2",
+        "statement": "Ela tem um ótimo ___ de humor.",
+        "options": [
+          "senso",
+          "censo"
+        ],
+        "answerIndex": 0,
+        "explanation": "Capacidade de perceber o que é engraçado: \"senso\"."
+      },
+      {
+        "id": "censo-senso-3",
+        "statement": "Tenha bom ___ e não exagere.",
+        "options": [
+          "senso",
+          "censo"
+        ],
+        "answerIndex": 0,
+        "explanation": "Juízo, equilíbrio: \"bom senso\"."
+      },
+      {
+        "id": "censo-senso-4",
+        "statement": "Segundo o último ___, a cidade tem 300 mil habitantes.",
+        "options": [
+          "censo",
+          "senso"
+        ],
+        "answerIndex": 0,
+        "explanation": "Levantamento de habitantes: \"censo\"."
+      },
+      {
+        "id": "censo-senso-5",
+        "statement": "Falta ___ crítico a quem acredita em tudo o que lê.",
+        "options": [
+          "senso",
+          "censo"
+        ],
+        "answerIndex": 0,
+        "explanation": "Capacidade de julgar: \"senso crítico\"."
+      },
+      {
+        "id": "censo-senso-6",
+        "statement": "O ___ é feito a cada dez anos.",
+        "options": [
+          "censo",
+          "senso"
+        ],
+        "answerIndex": 0,
+        "explanation": "Contagem da população: \"censo\"."
+      },
+      {
+        "id": "censo-senso-7",
+        "statement": "Faltou ___ de responsabilidade ao grupo.",
+        "options": [
+          "senso",
+          "censo"
+        ],
+        "answerIndex": 0,
+        "explanation": "Noção, capacidade de perceber: \"senso\"."
+      },
+      {
+        "id": "censo-senso-8",
+        "statement": "O ___ escolar mostrou mais matrículas neste ano.",
+        "options": [
+          "censo",
+          "senso"
+        ],
+        "answerIndex": 0,
+        "explanation": "Levantamento de dados: \"censo\"."
+      },
+      {
+        "id": "censo-senso-9",
+        "statement": "Ele tem ___ de direção: nunca se perde.",
+        "options": [
+          "senso",
+          "censo"
+        ],
+        "answerIndex": 0,
+        "explanation": "Capacidade de se orientar: \"senso\"."
+      },
+      {
+        "id": "censo-senso-10",
+        "statement": "Os recenseadores do ___ visitaram a nossa rua.",
+        "options": [
+          "senso",
+          "censo"
+        ],
+        "answerIndex": 1,
+        "explanation": "Pesquisa da população: \"censo\"."
+      },
+      {
+        "id": "censo-senso-11",
+        "statement": "Use o bom ___ antes de postar.",
+        "options": [
+          "censo",
+          "senso"
+        ],
+        "answerIndex": 1,
+        "explanation": "Juízo: \"bom senso\"."
+      },
+      {
+        "id": "censo-senso-12",
+        "statement": "O ___ comum diz uma coisa, a ciência diz outra.",
+        "options": [
+          "senso",
+          "censo"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Senso comum\": o modo de pensar da maioria."
+      }
+    ]
+  },
+  {
+    "topicId": "acento-assento",
+    "questions": [
+      {
+        "id": "acento-assento-1",
+        "statement": "A palavra \"café\" leva ___ agudo.",
+        "options": [
+          "assento",
+          "acento"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sinal gráfico: \"acento\"."
+      },
+      {
+        "id": "acento-assento-2",
+        "statement": "Reservei um ___ na janela do ônibus.",
+        "options": [
+          "acento",
+          "assento"
+        ],
+        "answerIndex": 1,
+        "explanation": "Lugar para sentar: \"assento\"."
+      },
+      {
+        "id": "acento-assento-3",
+        "statement": "Ceda o ___ aos idosos e às gestantes.",
+        "options": [
+          "assento",
+          "acento"
+        ],
+        "answerIndex": 0,
+        "explanation": "O banco, o lugar: \"assento\"."
+      },
+      {
+        "id": "acento-assento-4",
+        "statement": "Esqueci o ___ da palavra \"você\".",
+        "options": [
+          "acento",
+          "assento"
+        ],
+        "answerIndex": 0,
+        "explanation": "O sinal circunflexo: \"acento\"."
+      },
+      {
+        "id": "acento-assento-5",
+        "statement": "O ___ do carro está rasgado.",
+        "options": [
+          "assento",
+          "acento"
+        ],
+        "answerIndex": 0,
+        "explanation": "O banco do carro: \"assento\"."
+      },
+      {
+        "id": "acento-assento-6",
+        "statement": "\"Avó\" e \"avô\" se diferenciam pelo ___.",
+        "options": [
+          "assento",
+          "acento"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sinal gráfico: \"acento\"."
+      },
+      {
+        "id": "acento-assento-7",
+        "statement": "Há um ___ livre ao lado da porta.",
+        "options": [
+          "assento",
+          "acento"
+        ],
+        "answerIndex": 0,
+        "explanation": "Lugar para sentar: \"assento\"."
+      },
+      {
+        "id": "acento-assento-8",
+        "statement": "O ___ circunflexo aparece em \"você\".",
+        "options": [
+          "acento",
+          "assento"
+        ],
+        "answerIndex": 0,
+        "explanation": "Sinal gráfico: \"acento\"."
+      },
+      {
+        "id": "acento-assento-9",
+        "statement": "Escolha o seu ___ no avião.",
+        "options": [
+          "acento",
+          "assento"
+        ],
+        "answerIndex": 1,
+        "explanation": "Poltrona: \"assento\"."
+      },
+      {
+        "id": "acento-assento-10",
+        "statement": "Coloque o ___ na sílaba certa.",
+        "options": [
+          "acento",
+          "assento"
+        ],
+        "answerIndex": 0,
+        "explanation": "Sinal na sílaba: \"acento\"."
+      },
+      {
+        "id": "acento-assento-11",
+        "statement": "O ___ da bicicleta está alto demais.",
+        "options": [
+          "assento",
+          "acento"
+        ],
+        "answerIndex": 0,
+        "explanation": "O banco da bicicleta: \"assento\"."
+      },
+      {
+        "id": "acento-assento-12",
+        "statement": "Esta palavra perdeu o ___ com o novo acordo.",
+        "options": [
+          "acento",
+          "assento"
+        ],
+        "answerIndex": 0,
+        "explanation": "Sinal gráfico: \"acento\"."
+      }
+    ]
+  },
+  {
+    "topicId": "cacar-cassar",
+    "questions": [
+      {
+        "id": "cacar-cassar-1",
+        "statement": "É proibido ___ animais silvestres.",
+        "options": [
+          "caçar",
+          "cassar"
+        ],
+        "answerIndex": 0,
+        "explanation": "Perseguir animais: \"caçar\"."
+      },
+      {
+        "id": "cacar-cassar-2",
+        "statement": "A Câmara decidiu ___ o mandato do vereador.",
+        "options": [
+          "cassar",
+          "caçar"
+        ],
+        "answerIndex": 0,
+        "explanation": "Anular o mandato: \"cassar\"."
+      },
+      {
+        "id": "cacar-cassar-3",
+        "statement": "O gato adora ___ lagartixas no quintal.",
+        "options": [
+          "caçar",
+          "cassar"
+        ],
+        "answerIndex": 0,
+        "explanation": "Perseguir para pegar: \"caçar\"."
+      },
+      {
+        "id": "cacar-cassar-4",
+        "statement": "O motorista teve a habilitação ___.",
+        "options": [
+          "cassada",
+          "caçada"
+        ],
+        "answerIndex": 0,
+        "explanation": "A habilitação foi anulada: \"cassada\"."
+      },
+      {
+        "id": "cacar-cassar-5",
+        "statement": "Os direitos políticos dele foram ___.",
+        "options": [
+          "caçados",
+          "cassados"
+        ],
+        "answerIndex": 1,
+        "explanation": "Direitos retirados: \"cassados\"."
+      },
+      {
+        "id": "cacar-cassar-6",
+        "statement": "O deputado pode ter o mandato ___.",
+        "options": [
+          "caçado",
+          "cassado"
+        ],
+        "answerIndex": 1,
+        "explanation": "Mandato anulado: \"cassado\"."
+      },
+      {
+        "id": "cacar-cassar-7",
+        "statement": "Os índios saíam para ___ e pescar.",
+        "options": [
+          "caçar",
+          "cassar"
+        ],
+        "answerIndex": 0,
+        "explanation": "Perseguir animais: \"caçar\"."
+      },
+      {
+        "id": "cacar-cassar-8",
+        "statement": "A Justiça decidiu ___ a liminar.",
+        "options": [
+          "cassar",
+          "caçar"
+        ],
+        "answerIndex": 0,
+        "explanation": "Anular: \"cassar\"."
+      },
+      {
+        "id": "cacar-cassar-9",
+        "statement": "O gavião voa alto para ___.",
+        "options": [
+          "cassar",
+          "caçar"
+        ],
+        "answerIndex": 1,
+        "explanation": "Procurar presas: \"caçar\"."
+      },
+      {
+        "id": "cacar-cassar-10",
+        "statement": "A licença do bar foi ___ pela prefeitura.",
+        "options": [
+          "cassada",
+          "caçada"
+        ],
+        "answerIndex": 0,
+        "explanation": "Licença cancelada: \"cassada\"."
+      },
+      {
+        "id": "cacar-cassar-11",
+        "statement": "Passei a tarde ___ erros no meu texto.",
+        "options": [
+          "caçando",
+          "cassando"
+        ],
+        "answerIndex": 0,
+        "explanation": "Procurando: \"caçando\"."
+      },
+      {
+        "id": "cacar-cassar-12",
+        "statement": "O registro do médico foi ___ pelo conselho.",
+        "options": [
+          "caçado",
+          "cassado"
+        ],
+        "answerIndex": 1,
+        "explanation": "Registro anulado: \"cassado\"."
+      }
+    ]
+  },
+  {
+    "topicId": "taxar-tachar",
+    "questions": [
+      {
+        "id": "taxar-tachar-1",
+        "statement": "O governo vai ___ as compras internacionais.",
+        "options": [
+          "tachar",
+          "taxar"
+        ],
+        "answerIndex": 1,
+        "explanation": "Cobrar imposto: \"taxar\"."
+      },
+      {
+        "id": "taxar-tachar-2",
+        "statement": "Não se deve ___ ninguém de preguiçoso sem conhecer.",
+        "options": [
+          "taxar",
+          "tachar"
+        ],
+        "answerIndex": 1,
+        "explanation": "Rotular com um defeito: \"tachar\"."
+      },
+      {
+        "id": "taxar-tachar-3",
+        "statement": "Ele foi ___ de mentiroso pelos colegas.",
+        "options": [
+          "tachado",
+          "taxado"
+        ],
+        "answerIndex": 0,
+        "explanation": "Recebeu um rótulo negativo: \"tachado\"."
+      },
+      {
+        "id": "taxar-tachar-4",
+        "statement": "Os produtos importados são ___ na alfândega.",
+        "options": [
+          "tachados",
+          "taxados"
+        ],
+        "answerIndex": 1,
+        "explanation": "Pagam imposto: \"taxados\"."
+      },
+      {
+        "id": "taxar-tachar-5",
+        "statement": "A ___ de entrega é de dez reais.",
+        "options": [
+          "taxa",
+          "tacha"
+        ],
+        "answerIndex": 0,
+        "explanation": "Valor cobrado por um serviço: \"taxa\"."
+      },
+      {
+        "id": "taxar-tachar-6",
+        "statement": "A prefeitura vai ___ o lixo recolhido.",
+        "options": [
+          "tachar",
+          "taxar"
+        ],
+        "answerIndex": 1,
+        "explanation": "Cobrar taxa: \"taxar\"."
+      },
+      {
+        "id": "taxar-tachar-7",
+        "statement": "Não me ___ de chato só por isso!",
+        "options": [
+          "taxe",
+          "tache"
+        ],
+        "answerIndex": 1,
+        "explanation": "Rotular: \"tachar\"."
+      },
+      {
+        "id": "taxar-tachar-8",
+        "statement": "A ___ de inscrição é de vinte reais.",
+        "options": [
+          "taxa",
+          "tacha"
+        ],
+        "answerIndex": 0,
+        "explanation": "Valor cobrado: \"taxa\"."
+      },
+      {
+        "id": "taxar-tachar-9",
+        "statement": "Foi ___ de exagerada pelos amigos.",
+        "options": [
+          "taxada",
+          "tachada"
+        ],
+        "answerIndex": 1,
+        "explanation": "Recebeu um rótulo negativo: \"tachada\"."
+      },
+      {
+        "id": "taxar-tachar-10",
+        "statement": "O banco ___ cada saque em dois reais.",
+        "options": [
+          "taxa",
+          "tacha"
+        ],
+        "answerIndex": 0,
+        "explanation": "Cobra uma taxa: verbo \"taxar\"."
+      },
+      {
+        "id": "taxar-tachar-11",
+        "statement": "É injusto ___ alguém de ignorante.",
+        "options": [
+          "taxar",
+          "tachar"
+        ],
+        "answerIndex": 1,
+        "explanation": "Atribuir um defeito: \"tachar\"."
+      },
+      {
+        "id": "taxar-tachar-12",
+        "statement": "O governo quer ___ as grandes fortunas.",
+        "options": [
+          "tachar",
+          "taxar"
+        ],
+        "answerIndex": 1,
+        "explanation": "Cobrar imposto: \"taxar\"."
+      }
+    ]
+  },
+  {
+    "topicId": "x-ch",
+    "questions": [
+      {
+        "id": "x-ch-1",
+        "statement": "Guardei os livros na ___.",
+        "options": [
+          "caicha",
+          "caixa"
+        ],
+        "answerIndex": 1,
+        "explanation": "Depois de ditongo (ai) usa-se X: \"caixa\"."
+      },
+      {
+        "id": "x-ch-2",
+        "statement": "Vou ___ o suco com a colher.",
+        "options": [
+          "mexer",
+          "mecher"
+        ],
+        "answerIndex": 0,
+        "explanation": "Depois de \"me\" inicial usa-se X: \"mexer\"."
+      },
+      {
+        "id": "x-ch-3",
+        "statement": "O balde vai ___ com a chuva.",
+        "options": [
+          "encher",
+          "enxer"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Encher\" vem de \"cheio\" e mantém o CH."
+      },
+      {
+        "id": "x-ch-4",
+        "statement": "Comprei uma ___ para capinar o quintal.",
+        "options": [
+          "enchada",
+          "enxada"
+        ],
+        "answerIndex": 1,
+        "explanation": "Depois de \"en\" inicial usa-se X: \"enxada\"."
+      },
+      {
+        "id": "x-ch-5",
+        "statement": "Qual palavra está escrita corretamente?",
+        "options": [
+          "enxurrada",
+          "enchurrada",
+          "caichote",
+          "peiche"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Enxurrada\": X depois de \"en\". As outras seriam \"caixote\" e \"peixe\"."
+      },
+      {
+        "id": "x-ch-6",
+        "statement": "O pescador pegou um ___ enorme.",
+        "options": [
+          "peiche",
+          "peixe"
+        ],
+        "answerIndex": 1,
+        "explanation": "Depois de ditongo usa-se X: \"peixe\"."
+      },
+      {
+        "id": "x-ch-7",
+        "statement": "Preciso ___ a roupa antes de guardar.",
+        "options": [
+          "enchugar",
+          "enxugar"
+        ],
+        "answerIndex": 1,
+        "explanation": "Depois de \"en\" inicial usa-se X: \"enxugar\"."
+      },
+      {
+        "id": "x-ch-8",
+        "statement": "A ___ alagou várias ruas.",
+        "options": [
+          "enxente",
+          "enchente"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Enchente\" vem de \"cheio\": mantém o CH."
+      },
+      {
+        "id": "x-ch-9",
+        "statement": "Comprei ___ na feira.",
+        "options": [
+          "ameixas",
+          "ameichas"
+        ],
+        "answerIndex": 0,
+        "explanation": "Depois de ditongo usa-se X: \"ameixas\"."
+      },
+      {
+        "id": "x-ch-10",
+        "statement": "Não ___ nas minhas coisas!",
+        "options": [
+          "mecha",
+          "mexa"
+        ],
+        "answerIndex": 1,
+        "explanation": "Verbo mexer: depois de \"me\" usa-se X."
+      },
+      {
+        "id": "x-ch-11",
+        "statement": "Um ___ de abelhas cercou a árvore.",
+        "options": [
+          "enxame",
+          "enchame"
+        ],
+        "answerIndex": 0,
+        "explanation": "Depois de \"en\" inicial usa-se X: \"enxame\"."
+      },
+      {
+        "id": "x-ch-12",
+        "statement": "Marque a palavra escrita corretamente.",
+        "options": [
+          "faixa",
+          "faicha",
+          "enxer",
+          "mecher"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Faixa\": X depois de ditongo. As outras seriam \"encher\" e \"mexer\"."
+      }
+    ]
+  },
+  {
+    "topicId": "s-z",
+    "questions": [
+      {
+        "id": "s-z-1",
+        "statement": "A ___ da paisagem encantou os turistas.",
+        "options": [
+          "belesa",
+          "beleza"
+        ],
+        "answerIndex": 1,
+        "explanation": "Substantivo vindo do adjetivo \"belo\": termina em -eza."
+      },
+      {
+        "id": "s-z-2",
+        "statement": "Ela é ___: nasceu em Lisboa.",
+        "options": [
+          "portugueza",
+          "portuguesa"
+        ],
+        "answerIndex": 1,
+        "explanation": "Indica nacionalidade: termina em -esa."
+      },
+      {
+        "id": "s-z-3",
+        "statement": "Vamos ___ os dados da pesquisa.",
+        "options": [
+          "analizar",
+          "analisar"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Análise\" já tem S, então \"analisar\"."
+      },
+      {
+        "id": "s-z-4",
+        "statement": "Preciso ___ o trabalho até sexta.",
+        "options": [
+          "finalizar",
+          "finalisar"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Final\" não tem S: usa-se -izar."
+      },
+      {
+        "id": "s-z-5",
+        "statement": "A ___ o impediu de falar em público.",
+        "options": [
+          "timides",
+          "timidez"
+        ],
+        "answerIndex": 1,
+        "explanation": "Substantivo vindo do adjetivo \"tímido\": termina em -ez."
+      },
+      {
+        "id": "s-z-6",
+        "statement": "A ___ do lago impressiona.",
+        "options": [
+          "limpeza",
+          "limpesa"
+        ],
+        "answerIndex": 0,
+        "explanation": "Substantivo vindo de adjetivo (limpo): -eza."
+      },
+      {
+        "id": "s-z-7",
+        "statement": "Ele é ___ e fala três idiomas.",
+        "options": [
+          "francêz",
+          "francês"
+        ],
+        "answerIndex": 1,
+        "explanation": "Nacionalidade: -ês."
+      },
+      {
+        "id": "s-z-8",
+        "statement": "Vamos ___ sobre o tema na biblioteca.",
+        "options": [
+          "pesquisar",
+          "pesquizar"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Pesquisa\" já tem S: \"pesquisar\"."
+      },
+      {
+        "id": "s-z-9",
+        "statement": "O sonho dela é ___ uma grande viagem.",
+        "options": [
+          "realizar",
+          "realisar"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Real\" não tem S: usa-se -izar."
+      },
+      {
+        "id": "s-z-10",
+        "statement": "A ___ vestia um lindo vestido.",
+        "options": [
+          "princesa",
+          "princeza"
+        ],
+        "answerIndex": 0,
+        "explanation": "Título feminino: -esa."
+      },
+      {
+        "id": "s-z-11",
+        "statement": "A ___ do aluno em aprender é admirável.",
+        "options": [
+          "rapidez",
+          "rapides"
+        ],
+        "answerIndex": 0,
+        "explanation": "Substantivo vindo de adjetivo (rápido): -ez."
+      },
+      {
+        "id": "s-z-12",
+        "statement": "É preciso ___ o gasto de água.",
+        "options": [
+          "economisar",
+          "economizar"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Economia\" não tem S: usa-se -izar."
+      }
+    ]
+  },
+  {
+    "topicId": "g-j",
+    "questions": [
+      {
+        "id": "g-j-1",
+        "statement": "A ___ do carro fica nos fundos da casa.",
+        "options": [
+          "garajem",
+          "garagem"
+        ],
+        "answerIndex": 1,
+        "explanation": "Substantivos terminados em -agem escrevem-se com G."
+      },
+      {
+        "id": "g-j-2",
+        "statement": "Dei uma ___ ao garçom.",
+        "options": [
+          "gorgeta",
+          "gorjeta"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Gorjeta\" escreve-se com J."
+      },
+      {
+        "id": "g-j-3",
+        "statement": "Ele tem ___ para desenhar.",
+        "options": [
+          "jeito",
+          "geito"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Jeito\" escreve-se com J."
+      },
+      {
+        "id": "g-j-4",
+        "statement": "Meu ___ parou de funcionar.",
+        "options": [
+          "relógio",
+          "relójio"
+        ],
+        "answerIndex": 0,
+        "explanation": "A terminação -ógio é com G: \"relógio\"."
+      },
+      {
+        "id": "g-j-5",
+        "statement": "Coloque a sopa na ___.",
+        "options": [
+          "tigela",
+          "tijela"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Tigela\" escreve-se com G."
+      },
+      {
+        "id": "g-j-6",
+        "statement": "A ___ para o interior durou cinco horas.",
+        "options": [
+          "viagem",
+          "viajem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Substantivo terminado em -agem: com G."
+      },
+      {
+        "id": "g-j-7",
+        "statement": "Recebi uma ___ no celular.",
+        "options": [
+          "mensajem",
+          "mensagem"
+        ],
+        "answerIndex": 1,
+        "explanation": "Substantivo terminado em -agem: com G."
+      },
+      {
+        "id": "g-j-8",
+        "statement": "Estudo no mesmo ___ desde pequeno.",
+        "options": [
+          "colégio",
+          "coléjio"
+        ],
+        "answerIndex": 0,
+        "explanation": "Terminação -égio: com G."
+      },
+      {
+        "id": "g-j-9",
+        "statement": "Vi uma ___ no zoológico.",
+        "options": [
+          "giboia",
+          "jiboia"
+        ],
+        "answerIndex": 1,
+        "explanation": "Palavra de origem tupi: com J."
+      },
+      {
+        "id": "g-j-10",
+        "statement": "O portão está cheio de ___.",
+        "options": [
+          "ferrugem",
+          "ferrujem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Terminação -ugem: com G."
+      },
+      {
+        "id": "g-j-11",
+        "statement": "Vou escovar os dentes e a ___.",
+        "options": [
+          "gengiva",
+          "jenjiva"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Gengiva\" escreve-se com G."
+      },
+      {
+        "id": "g-j-12",
+        "statement": "Subimos na ___ para ver a rua.",
+        "options": [
+          "lage",
+          "laje"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Laje\" escreve-se com J."
+      }
+    ]
+  },
+  {
+    "topicId": "c-cedilha-ss",
+    "questions": [
+      {
+        "id": "c-cedilha-ss-1",
+        "statement": "Toda regra tem ___.",
+        "options": [
+          "excessão",
+          "exeção",
+          "exceção"
+        ],
+        "answerIndex": 2,
+        "explanation": "\"Exceção\" vem de \"exceto\": escreve-se com XC e Ç."
+      },
+      {
+        "id": "c-cedilha-ss-2",
+        "statement": "A ___ do prazo foi aprovada.",
+        "options": [
+          "extenção",
+          "estensão",
+          "extensão"
+        ],
+        "answerIndex": 2,
+        "explanation": "De \"estender\" (-nder → -nsão), mas com X: \"extensão\"."
+      },
+      {
+        "id": "c-cedilha-ss-3",
+        "statement": "O jogador foi punido pela ___.",
+        "options": [
+          "agreção",
+          "agresão",
+          "agressão"
+        ],
+        "answerIndex": 2,
+        "explanation": "De \"agredir\" (-gredir → -gressão): \"agressão\"."
+      },
+      {
+        "id": "c-cedilha-ss-4",
+        "statement": "Preste ___ na explicação.",
+        "options": [
+          "atenção",
+          "atensão",
+          "atenssão"
+        ],
+        "answerIndex": 0,
+        "explanation": "De \"atento\" (com T): \"atenção\", com Ç."
+      },
+      {
+        "id": "c-cedilha-ss-5",
+        "statement": "Houve muita ___ na reunião de ontem.",
+        "options": [
+          "discução",
+          "discusão",
+          "discussão"
+        ],
+        "answerIndex": 2,
+        "explanation": "De \"discutir\" (-tir → -ssão): \"discussão\"."
+      },
+      {
+        "id": "c-cedilha-ss-6",
+        "statement": "Tive ótima ___ do novo professor.",
+        "options": [
+          "impreção",
+          "impresão",
+          "impressão"
+        ],
+        "answerIndex": 2,
+        "explanation": "De \"imprimir\" (-primir → -pressão): com SS."
+      },
+      {
+        "id": "c-cedilha-ss-7",
+        "statement": "A ___ do muro levou dois dias.",
+        "options": [
+          "construção",
+          "construsão",
+          "construssão"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Construção\" escreve-se com Ç."
+      },
+      {
+        "id": "c-cedilha-ss-8",
+        "statement": "O prefeito fez uma ___ aos moradores.",
+        "options": [
+          "conceção",
+          "concesão",
+          "concessão"
+        ],
+        "answerIndex": 2,
+        "explanation": "De \"conceder\" (-ceder → -cessão): com SS."
+      },
+      {
+        "id": "c-cedilha-ss-9",
+        "statement": "Ele tem a ___ de ser médico.",
+        "options": [
+          "pretensão",
+          "pretenção",
+          "pretenssão"
+        ],
+        "answerIndex": 0,
+        "explanation": "De \"pretender\" (-nder → -nsão): com S."
+      },
+      {
+        "id": "c-cedilha-ss-10",
+        "statement": "Comi doce em ___ e passei mal.",
+        "options": [
+          "excesso",
+          "exceço",
+          "esceso"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Excesso\" escreve-se com XC e SS."
+      },
+      {
+        "id": "c-cedilha-ss-11",
+        "statement": "A ___ da empresa abriu novas vagas.",
+        "options": [
+          "expansão",
+          "expanção",
+          "expanssão"
+        ],
+        "answerIndex": 0,
+        "explanation": "De \"expandir\" (-ndir → -nsão): com S."
+      },
+      {
+        "id": "c-cedilha-ss-12",
+        "statement": "A ___ do documento demorou.",
+        "options": [
+          "obtensão",
+          "obtenssão",
+          "obtenção"
+        ],
+        "answerIndex": 2,
+        "explanation": "De \"obter\" (-ter → -tenção): com Ç."
+      }
+    ]
+  },
+  {
+    "topicId": "viagem-viajem",
+    "questions": [
+      {
+        "id": "viagem-viajem-1",
+        "statement": "A ___ para Salvador foi incrível.",
+        "options": [
+          "viajem",
+          "viagem"
+        ],
+        "answerIndex": 1,
+        "explanation": "Vem depois do artigo \"a\": é o substantivo \"viagem\"."
+      },
+      {
+        "id": "viagem-viajem-2",
+        "statement": "Espero que vocês ___ com segurança.",
+        "options": [
+          "viagem",
+          "viajem"
+        ],
+        "answerIndex": 1,
+        "explanation": "É o verbo (que vocês viajem): com J."
+      },
+      {
+        "id": "viagem-viajem-3",
+        "statement": "Quero que eles ___ comigo nas férias.",
+        "options": [
+          "viagem",
+          "viajem"
+        ],
+        "answerIndex": 1,
+        "explanation": "Verbo viajar no subjuntivo: \"viajem\"."
+      },
+      {
+        "id": "viagem-viajem-4",
+        "statement": "Fizemos uma longa ___ de ônibus.",
+        "options": [
+          "viajem",
+          "viagem"
+        ],
+        "answerIndex": 1,
+        "explanation": "Substantivo, acompanhado de \"uma longa\": \"viagem\"."
+      },
+      {
+        "id": "viagem-viajem-5",
+        "statement": "Talvez meus pais ___ amanhã.",
+        "options": [
+          "viajem",
+          "viagem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Depois de \"talvez\", o verbo no subjuntivo: \"viajem\"."
+      },
+      {
+        "id": "viagem-viajem-6",
+        "statement": "Desejo que eles ___ em paz.",
+        "options": [
+          "viajem",
+          "viagem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo viajar no subjuntivo: com J."
+      },
+      {
+        "id": "viagem-viajem-7",
+        "statement": "Nossa ___ começa na sexta.",
+        "options": [
+          "viajem",
+          "viagem"
+        ],
+        "answerIndex": 1,
+        "explanation": "Substantivo, depois de \"nossa\": com G."
+      },
+      {
+        "id": "viagem-viajem-8",
+        "statement": "Cancelaram a ___ por causa da chuva.",
+        "options": [
+          "viagem",
+          "viajem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Substantivo, depois do artigo \"a\": com G."
+      },
+      {
+        "id": "viagem-viajem-9",
+        "statement": "É melhor que vocês ___ de dia.",
+        "options": [
+          "viagem",
+          "viajem"
+        ],
+        "answerIndex": 1,
+        "explanation": "Verbo (que vocês viajem): com J."
+      },
+      {
+        "id": "viagem-viajem-10",
+        "statement": "Foi a melhor ___ da minha vida.",
+        "options": [
+          "viagem",
+          "viajem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Substantivo: com G."
+      },
+      {
+        "id": "viagem-viajem-11",
+        "statement": "___ com cuidado, meninos!",
+        "options": [
+          "Viagem",
+          "Viajem"
+        ],
+        "answerIndex": 1,
+        "explanation": "Verbo no imperativo: com J."
+      },
+      {
+        "id": "viagem-viajem-12",
+        "statement": "Embora eles ___ muito, sentem saudade de casa.",
+        "options": [
+          "viagem",
+          "viajem"
+        ],
+        "answerIndex": 1,
+        "explanation": "Verbo no subjuntivo, depois de \"embora\": com J."
+      }
+    ]
+  },
+  {
+    "topicId": "hifen-prefixos",
+    "questions": [
+      {
+        "id": "hifen-prefixos-1",
+        "statement": "Esquentei o almoço no ___.",
+        "options": [
+          "micro-ondas",
+          "microondas",
+          "micro ondas"
+        ],
+        "answerIndex": 0,
+        "explanation": "O prefixo termina em \"o\" e a palavra começa com \"o\": vogais iguais pedem hífen."
+      },
+      {
+        "id": "hifen-prefixos-2",
+        "statement": "Tirei a habilitação na ___.",
+        "options": [
+          "auto-escola",
+          "autoescola",
+          "auto escola"
+        ],
+        "answerIndex": 1,
+        "explanation": "Vogais diferentes (o + e): escreve-se junto."
+      },
+      {
+        "id": "hifen-prefixos-3",
+        "statement": "Ela usava uma ___ jeans.",
+        "options": [
+          "mini-saia",
+          "minissaia",
+          "minisaia"
+        ],
+        "answerIndex": 1,
+        "explanation": "Prefixo terminado em vogal + palavra com S: junta-se e dobra-se o S."
+      },
+      {
+        "id": "hifen-prefixos-4",
+        "statement": "O médico receitou um ___.",
+        "options": [
+          "anti-inflamatório",
+          "antiinflamatório",
+          "anti inflamatório"
+        ],
+        "answerIndex": 0,
+        "explanation": "Vogais iguais (i + i) pedem hífen."
+      },
+      {
+        "id": "hifen-prefixos-5",
+        "statement": "No filme, o ___ salvou a cidade.",
+        "options": [
+          "superhomem",
+          "super-homem",
+          "super homem"
+        ],
+        "answerIndex": 1,
+        "explanation": "Antes de palavra iniciada por H, usa-se hífen."
+      },
+      {
+        "id": "hifen-prefixos-6",
+        "statement": "Fiz um ___ no hospital.",
+        "options": [
+          "ultra-som",
+          "ultrasom",
+          "ultrassom"
+        ],
+        "answerIndex": 2,
+        "explanation": "Prefixo em vogal + palavra com S: junta-se e dobra-se o S."
+      },
+      {
+        "id": "hifen-prefixos-7",
+        "statement": "O jogo foi um evento ___.",
+        "options": [
+          "interregional",
+          "inter-regional",
+          "inter regional"
+        ],
+        "answerIndex": 1,
+        "explanation": "Prefixo terminado em R + palavra com R: usa-se hífen."
+      },
+      {
+        "id": "hifen-prefixos-8",
+        "statement": "A ___ da cidade precisa de reformas.",
+        "options": [
+          "infra-estrutura",
+          "infra estrutura",
+          "infraestrutura"
+        ],
+        "answerIndex": 2,
+        "explanation": "Vogais diferentes (a + e): escreve-se junto."
+      },
+      {
+        "id": "hifen-prefixos-9",
+        "statement": "Ele tem um comportamento ___.",
+        "options": [
+          "anti-social",
+          "antisocial",
+          "antissocial"
+        ],
+        "answerIndex": 2,
+        "explanation": "Prefixo em vogal + palavra com S: junta-se e dobra-se o S."
+      },
+      {
+        "id": "hifen-prefixos-10",
+        "statement": "O banheiro estava ___.",
+        "options": [
+          "anti-higiênico",
+          "antihigiênico",
+          "anti higiênico"
+        ],
+        "answerIndex": 0,
+        "explanation": "Antes de palavra iniciada por H, usa-se hífen."
+      },
+      {
+        "id": "hifen-prefixos-11",
+        "statement": "O regime é ___.",
+        "options": [
+          "semi-aberto",
+          "semi aberto",
+          "semiaberto"
+        ],
+        "answerIndex": 2,
+        "explanation": "Vogais diferentes (i + a): escreve-se junto."
+      },
+      {
+        "id": "hifen-prefixos-12",
+        "statement": "O ___ organiza os objetos de cena no teatro.",
+        "options": [
+          "contra-regra",
+          "contrarregra",
+          "contraregra"
+        ],
+        "answerIndex": 1,
+        "explanation": "Prefixo em vogal + palavra com R: junta-se e dobra-se o R."
+      }
+    ]
+  },
+  {
+    "topicId": "oxitonas",
+    "questions": [
+      {
+        "id": "oxitonas-1",
+        "statement": "Tomei um ___ depois do almoço.",
+        "options": [
+          "café",
+          "cafe",
+          "cáfe"
+        ],
+        "answerIndex": 0,
+        "explanation": "Oxítona terminada em \"e\": leva acento."
+      },
+      {
+        "id": "oxitonas-2",
+        "statement": "Comi ___ na feira.",
+        "options": [
+          "caquí",
+          "caqui",
+          "cáqui"
+        ],
+        "answerIndex": 1,
+        "explanation": "Oxítona terminada em \"i\": não leva acento."
+      },
+      {
+        "id": "oxitonas-3",
+        "statement": "Ele ___ vai à festa.",
+        "options": [
+          "tambem",
+          "também",
+          "tâmbem"
+        ],
+        "answerIndex": 1,
+        "explanation": "Oxítona terminada em \"em\": leva acento agudo."
+      },
+      {
+        "id": "oxitonas-4",
+        "statement": "O ___ pousou na cerca.",
+        "options": [
+          "urubú",
+          "urubu",
+          "urúbu"
+        ],
+        "answerIndex": 1,
+        "explanation": "Oxítona terminada em \"u\": não leva acento."
+      },
+      {
+        "id": "oxitonas-5",
+        "statement": "___ pelo seu aniversário!",
+        "options": [
+          "Parabens",
+          "Parábens",
+          "Parabéns"
+        ],
+        "answerIndex": 2,
+        "explanation": "Oxítona terminada em \"ens\": leva acento."
+      },
+      {
+        "id": "oxitonas-6",
+        "statement": "Sentei no ___ para ver TV.",
+        "options": [
+          "sofa",
+          "sofá",
+          "sófa"
+        ],
+        "answerIndex": 1,
+        "explanation": "Oxítona terminada em \"a\": leva acento."
+      },
+      {
+        "id": "oxitonas-7",
+        "statement": "___ ligou enquanto você dormia.",
+        "options": [
+          "Alguém",
+          "Alguem",
+          "Álguem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Oxítona terminada em \"em\": leva acento."
+      },
+      {
+        "id": "oxitonas-8",
+        "statement": "O ___ é uma fruta do Nordeste.",
+        "options": [
+          "caju",
+          "cajú",
+          "cáju"
+        ],
+        "answerIndex": 0,
+        "explanation": "Oxítona terminada em \"u\": não leva acento."
+      },
+      {
+        "id": "oxitonas-9",
+        "statement": "Meu ___ conta histórias ótimas.",
+        "options": [
+          "avô",
+          "avo",
+          "ávo"
+        ],
+        "answerIndex": 0,
+        "explanation": "Oxítona terminada em \"o\": leva acento."
+      },
+      {
+        "id": "oxitonas-10",
+        "statement": "Estou ___ desde cedo.",
+        "options": [
+          "aquí",
+          "aqui",
+          "áqui"
+        ],
+        "answerIndex": 1,
+        "explanation": "Oxítona terminada em \"i\": não leva acento."
+      },
+      {
+        "id": "oxitonas-11",
+        "statement": "___ sabe a resposta?",
+        "options": [
+          "Voce",
+          "Você",
+          "Vóce"
+        ],
+        "answerIndex": 1,
+        "explanation": "Oxítona terminada em \"e\": leva acento."
+      },
+      {
+        "id": "oxitonas-12",
+        "statement": "Guardei o ___ na gaveta.",
+        "options": [
+          "papél",
+          "papel",
+          "pápel"
+        ],
+        "answerIndex": 1,
+        "explanation": "Oxítona terminada em \"l\": não leva acento."
+      }
+    ]
+  },
+  {
+    "topicId": "paroxitonas",
+    "questions": [
+      {
+        "id": "paroxitonas-1",
+        "statement": "A prova estava ___.",
+        "options": [
+          "fácil",
+          "facil",
+          "facíl"
+        ],
+        "answerIndex": 0,
+        "explanation": "Paroxítona terminada em \"l\": leva acento."
+      },
+      {
+        "id": "paroxitonas-2",
+        "statement": "Coloque ___ no café.",
+        "options": [
+          "açucar",
+          "áçucar",
+          "açúcar"
+        ],
+        "answerIndex": 2,
+        "explanation": "Paroxítona terminada em \"r\": leva acento."
+      },
+      {
+        "id": "paroxitonas-3",
+        "statement": "Marque o ___ correto da lista.",
+        "options": [
+          "item",
+          "ítem",
+          "itém"
+        ],
+        "answerIndex": 0,
+        "explanation": "Paroxítona terminada em \"em\": não leva acento."
+      },
+      {
+        "id": "paroxitonas-4",
+        "statement": "O ___ escolheu o vencedor do concurso.",
+        "options": [
+          "juri",
+          "jurí",
+          "júri"
+        ],
+        "answerIndex": 2,
+        "explanation": "Paroxítona terminada em \"i\": leva acento."
+      },
+      {
+        "id": "paroxitonas-5",
+        "statement": "Peguei um ___ forte de gripe.",
+        "options": [
+          "vírus",
+          "virus",
+          "virús"
+        ],
+        "answerIndex": 0,
+        "explanation": "Paroxítona terminada em \"us\": leva acento."
+      },
+      {
+        "id": "paroxitonas-6",
+        "statement": "O ___ separa as sílabas da palavra.",
+        "options": [
+          "hifen",
+          "hífen",
+          "hifén"
+        ],
+        "answerIndex": 1,
+        "explanation": "Paroxítona terminada em \"n\": leva acento."
+      },
+      {
+        "id": "paroxitonas-7",
+        "statement": "O ___ de fotos ficou lindo.",
+        "options": [
+          "album",
+          "álbum",
+          "albúm"
+        ],
+        "answerIndex": 1,
+        "explanation": "Paroxítona terminada em \"um\": leva acento."
+      },
+      {
+        "id": "paroxitonas-8",
+        "statement": "O ___ quer mudar o mundo.",
+        "options": [
+          "jovem",
+          "jóvem",
+          "jovém"
+        ],
+        "answerIndex": 0,
+        "explanation": "Paroxítona terminada em \"em\": não leva acento."
+      },
+      {
+        "id": "paroxitonas-9",
+        "statement": "Gosto de aula de ___.",
+        "options": [
+          "história",
+          "historia",
+          "históría"
+        ],
+        "answerIndex": 0,
+        "explanation": "Paroxítona terminada em ditongo: leva acento."
+      },
+      {
+        "id": "paroxitonas-10",
+        "statement": "O coração é um ___ vital.",
+        "options": [
+          "orgão",
+          "orgao",
+          "órgão"
+        ],
+        "answerIndex": 2,
+        "explanation": "Paroxítona terminada em \"ão\": leva acento."
+      },
+      {
+        "id": "paroxitonas-11",
+        "statement": "O ___ é um instrumento de escrita.",
+        "options": [
+          "lapis",
+          "lapís",
+          "lápis"
+        ],
+        "answerIndex": 2,
+        "explanation": "Paroxítona terminada em \"is\": leva acento."
+      },
+      {
+        "id": "paroxitonas-12",
+        "statement": "A ___ estava servida.",
+        "options": [
+          "mêsa",
+          "mesá",
+          "mesa"
+        ],
+        "answerIndex": 2,
+        "explanation": "Paroxítona terminada em \"a\": não leva acento."
+      }
+    ]
+  },
+  {
+    "topicId": "proparoxitonas",
+    "questions": [
+      {
+        "id": "proparoxitonas-1",
+        "statement": "Vou ao ___ amanhã cedo.",
+        "options": [
+          "medico",
+          "médico"
+        ],
+        "answerIndex": 1,
+        "explanation": "Mé-di-co: proparoxítona, sempre acentuada."
+      },
+      {
+        "id": "proparoxitonas-2",
+        "statement": "A aula de ___ é às oito.",
+        "options": [
+          "matemática",
+          "matematica"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ma-te-má-ti-ca: proparoxítona, leva acento."
+      },
+      {
+        "id": "proparoxitonas-3",
+        "statement": "O ___ estava lotado.",
+        "options": [
+          "onibus",
+          "ônibús",
+          "ônibus"
+        ],
+        "answerIndex": 2,
+        "explanation": "Ô-ni-bus: proparoxítona, com acento na primeira sílaba."
+      },
+      {
+        "id": "proparoxitonas-4",
+        "statement": "Ela é muito ___ com todos.",
+        "options": [
+          "simpatica",
+          "simpática"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sim-pá-ti-ca: proparoxítona, leva acento."
+      },
+      {
+        "id": "proparoxitonas-5",
+        "statement": "Qual destas palavras é proparoxítona?",
+        "options": [
+          "café",
+          "lâmpada",
+          "fácil",
+          "caju"
+        ],
+        "answerIndex": 1,
+        "explanation": "Lâm-pa-da tem a antepenúltima sílaba forte. \"Café\" e \"caju\" são oxítonas; \"fácil\" é paroxítona."
+      },
+      {
+        "id": "proparoxitonas-6",
+        "statement": "A ___ queimou de novo.",
+        "options": [
+          "lâmpada",
+          "lampada"
+        ],
+        "answerIndex": 0,
+        "explanation": "Lâm-pa-da: proparoxítona, sempre acentuada."
+      },
+      {
+        "id": "proparoxitonas-7",
+        "statement": "Um ___ pousou na janela.",
+        "options": [
+          "passaro",
+          "pássaro"
+        ],
+        "answerIndex": 1,
+        "explanation": "Pás-sa-ro: proparoxítona, leva acento."
+      },
+      {
+        "id": "proparoxitonas-8",
+        "statement": "Plantei uma ___ no quintal.",
+        "options": [
+          "árvore",
+          "arvore"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ár-vo-re: proparoxítona, leva acento."
+      },
+      {
+        "id": "proparoxitonas-9",
+        "statement": "Fui o ___ a chegar.",
+        "options": [
+          "ultimo",
+          "último"
+        ],
+        "answerIndex": 1,
+        "explanation": "Úl-ti-mo: proparoxítona, leva acento."
+      },
+      {
+        "id": "proparoxitonas-10",
+        "statement": "O ___ aplaudiu de pé.",
+        "options": [
+          "publico",
+          "público"
+        ],
+        "answerIndex": 1,
+        "explanation": "Pú-bli-co (substantivo): proparoxítona, leva acento."
+      },
+      {
+        "id": "proparoxitonas-11",
+        "statement": "Qual destas palavras tem a antepenúltima sílaba mais forte?",
+        "options": [
+          "sofá",
+          "música",
+          "lápis",
+          "papel"
+        ],
+        "answerIndex": 1,
+        "explanation": "Mú-si-ca tem a antepenúltima sílaba forte."
+      },
+      {
+        "id": "proparoxitonas-12",
+        "statement": "Qual palavra está acentuada corretamente?",
+        "options": [
+          "rapído",
+          "rápido",
+          "rapidó"
+        ],
+        "answerIndex": 1,
+        "explanation": "Rá-pi-do: a sílaba forte é a antepenúltima."
+      }
+    ]
+  },
+  {
+    "topicId": "acento-diferencial",
+    "questions": [
+      {
+        "id": "acento-diferencial-1",
+        "statement": "Vou ___ a mesa para o jantar.",
+        "options": [
+          "por",
+          "pôr"
+        ],
+        "answerIndex": 1,
+        "explanation": "É o verbo (colocar): \"pôr\", com acento."
+      },
+      {
+        "id": "acento-diferencial-2",
+        "statement": "Ontem ele não ___ vir à aula.",
+        "options": [
+          "pôde",
+          "pode"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Ontem\" indica passado: \"pôde\"."
+      },
+      {
+        "id": "acento-diferencial-3",
+        "statement": "Eles ___ muitas dúvidas.",
+        "options": [
+          "têm",
+          "tem",
+          "teem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Sujeito no plural (eles): \"têm\", com acento."
+      },
+      {
+        "id": "acento-diferencial-4",
+        "statement": "Meus primos ___ para cá todo verão.",
+        "options": [
+          "vem",
+          "veem",
+          "vêm"
+        ],
+        "answerIndex": 2,
+        "explanation": "Verbo vir no plural: \"vêm\". \"Veem\" é do verbo ver."
+      },
+      {
+        "id": "acento-diferencial-5",
+        "statement": "Passei ___ aqui só para te ver.",
+        "options": [
+          "por",
+          "pôr"
+        ],
+        "answerIndex": 0,
+        "explanation": "É a preposição: \"por\", sem acento."
+      },
+      {
+        "id": "acento-diferencial-6",
+        "statement": "É hora de ___ o plano em prática.",
+        "options": [
+          "por",
+          "pôr"
+        ],
+        "answerIndex": 1,
+        "explanation": "Verbo (colocar): \"pôr\"."
+      },
+      {
+        "id": "acento-diferencial-7",
+        "statement": "Viajamos ___ todo o litoral.",
+        "options": [
+          "por",
+          "pôr"
+        ],
+        "answerIndex": 0,
+        "explanation": "Preposição: \"por\", sem acento."
+      },
+      {
+        "id": "acento-diferencial-8",
+        "statement": "Hoje ela ___ sair, mas ontem não ___.",
+        "options": [
+          "pôde / pode",
+          "pode / pode",
+          "pode / pôde"
+        ],
+        "answerIndex": 2,
+        "explanation": "Presente \"pode\"; passado \"pôde\"."
+      },
+      {
+        "id": "acento-diferencial-9",
+        "statement": "Ele ___ um cachorro e dois gatos.",
+        "options": [
+          "tem",
+          "têm"
+        ],
+        "answerIndex": 0,
+        "explanation": "Sujeito no singular (ele): \"tem\", sem acento."
+      },
+      {
+        "id": "acento-diferencial-10",
+        "statement": "As crianças ___ aula de manhã.",
+        "options": [
+          "tem",
+          "têm"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sujeito no plural: \"têm\"."
+      },
+      {
+        "id": "acento-diferencial-11",
+        "statement": "Minha tia ___ nos visitar no domingo.",
+        "options": [
+          "vêm",
+          "vem"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sujeito no singular: \"vem\"."
+      },
+      {
+        "id": "acento-diferencial-12",
+        "statement": "Os ônibus ___ lotados nesse horário.",
+        "options": [
+          "vêm",
+          "vem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Sujeito no plural: \"vêm\"."
+      }
+    ]
+  },
+  {
+    "topicId": "acordo-ortografico",
+    "questions": [
+      {
+        "id": "acordo-ortografico-1",
+        "statement": "Tive uma ótima ___!",
+        "options": [
+          "idéia",
+          "ideia"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ditongo aberto \"ei\" em paroxítona: sem acento."
+      },
+      {
+        "id": "acordo-ortografico-2",
+        "statement": "O ___ atrasou duas horas.",
+        "options": [
+          "vôo",
+          "voo"
+        ],
+        "answerIndex": 1,
+        "explanation": "O grupo \"oo\" perdeu o acento circunflexo."
+      },
+      {
+        "id": "acordo-ortografico-3",
+        "statement": "O bombeiro foi um ___.",
+        "options": [
+          "heroi",
+          "herói"
+        ],
+        "answerIndex": 1,
+        "explanation": "É oxítona: o ditongo aberto \"oi\" mantém o acento."
+      },
+      {
+        "id": "acordo-ortografico-4",
+        "statement": "Comi pão com ___.",
+        "options": [
+          "linguiça",
+          "lingüiça"
+        ],
+        "answerIndex": 0,
+        "explanation": "O trema foi abolido: \"linguiça\"."
+      },
+      {
+        "id": "acordo-ortografico-5",
+        "statement": "Eles ___ muitos livros por ano.",
+        "options": [
+          "leem",
+          "lêem",
+          "lêm"
+        ],
+        "answerIndex": 0,
+        "explanation": "O grupo \"ee\" perdeu o acento: \"leem\"."
+      },
+      {
+        "id": "acordo-ortografico-6",
+        "statement": "A ___ dos moradores é hoje à noite.",
+        "options": [
+          "assembleia",
+          "assembléia"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ditongo aberto \"ei\" em paroxítona: sem acento."
+      },
+      {
+        "id": "acordo-ortografico-7",
+        "statement": "Senti ___ na viagem de barco.",
+        "options": [
+          "enjoo",
+          "enjôo"
+        ],
+        "answerIndex": 0,
+        "explanation": "O grupo \"oo\" perdeu o acento."
+      },
+      {
+        "id": "acordo-ortografico-8",
+        "statement": "Comprei dois ___ na papelaria.",
+        "options": [
+          "papéis",
+          "papeis"
+        ],
+        "answerIndex": 0,
+        "explanation": "É oxítona: o ditongo aberto mantém o acento."
+      },
+      {
+        "id": "acordo-ortografico-9",
+        "statement": "Ela é ___ nas aulas.",
+        "options": [
+          "frequente",
+          "freqüente"
+        ],
+        "answerIndex": 0,
+        "explanation": "O trema foi abolido."
+      },
+      {
+        "id": "acordo-ortografico-10",
+        "statement": "Eles ___ o mundo de outro jeito.",
+        "options": [
+          "vêem",
+          "veem",
+          "vêm"
+        ],
+        "answerIndex": 1,
+        "explanation": "Verbo ver no plural: \"veem\", sem acento."
+      },
+      {
+        "id": "acordo-ortografico-11",
+        "statement": "Foi um gesto ___ do bombeiro.",
+        "options": [
+          "heroico",
+          "heróico"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ditongo aberto \"oi\" em paroxítona: sem acento."
+      },
+      {
+        "id": "acordo-ortografico-12",
+        "statement": "Vi uma ___ no mato.",
+        "options": [
+          "jibóia",
+          "jiboia"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ditongo aberto \"oi\" em paroxítona: sem acento."
+      }
+    ]
+  },
+  {
+    "topicId": "crase-casos",
+    "questions": [
+      {
+        "id": "crase-casos-1",
+        "statement": "A aula começa ___ 7 horas.",
+        "options": [
+          "às",
+          "as",
+          "a"
+        ],
+        "answerIndex": 0,
+        "explanation": "Antes de horas determinadas, usa-se crase: \"às 7 horas\"."
+      },
+      {
+        "id": "crase-casos-2",
+        "statement": "Estou disposto ___ ajudar.",
+        "options": [
+          "à",
+          "a"
+        ],
+        "answerIndex": 1,
+        "explanation": "Antes de verbo não há crase."
+      },
+      {
+        "id": "crase-casos-3",
+        "statement": "Entreguei o bilhete ___ você.",
+        "options": [
+          "a",
+          "à"
+        ],
+        "answerIndex": 0,
+        "explanation": "Antes de \"você\" não há crase."
+      },
+      {
+        "id": "crase-casos-4",
+        "statement": "Os dois ficaram frente ___ frente.",
+        "options": [
+          "à",
+          "a"
+        ],
+        "answerIndex": 1,
+        "explanation": "Entre palavras repetidas não há crase."
+      },
+      {
+        "id": "crase-casos-5",
+        "statement": "___ vezes, esqueço as chaves em casa.",
+        "options": [
+          "As",
+          "Há",
+          "Às"
+        ],
+        "answerIndex": 2,
+        "explanation": "A locução \"às vezes\" (de vez em quando) leva crase."
+      },
+      {
+        "id": "crase-casos-6",
+        "statement": "O filme começa ___ 21 horas.",
+        "options": [
+          "às",
+          "as",
+          "a"
+        ],
+        "answerIndex": 0,
+        "explanation": "Antes de horas determinadas, há crase."
+      },
+      {
+        "id": "crase-casos-7",
+        "statement": "Começamos ___ trabalhar cedo.",
+        "options": [
+          "a",
+          "à"
+        ],
+        "answerIndex": 0,
+        "explanation": "Antes de verbo não há crase."
+      },
+      {
+        "id": "crase-casos-8",
+        "statement": "Mandei um recado ___ ela.",
+        "options": [
+          "a",
+          "à"
+        ],
+        "answerIndex": 0,
+        "explanation": "Antes do pronome \"ela\" não há crase."
+      },
+      {
+        "id": "crase-casos-9",
+        "statement": "Estudo ___ noite.",
+        "options": [
+          "a",
+          "à"
+        ],
+        "answerIndex": 1,
+        "explanation": "Locução feminina \"à noite\": com crase."
+      },
+      {
+        "id": "crase-casos-10",
+        "statement": "Ele encheu o copo gota ___ gota.",
+        "options": [
+          "à",
+          "a"
+        ],
+        "answerIndex": 1,
+        "explanation": "Entre palavras repetidas não há crase."
+      },
+      {
+        "id": "crase-casos-11",
+        "statement": "___ medida que estudo, aprendo mais.",
+        "options": [
+          "A",
+          "À"
+        ],
+        "answerIndex": 1,
+        "explanation": "Locução feminina \"à medida que\": com crase."
+      },
+      {
+        "id": "crase-casos-12",
+        "statement": "Fui ___ cavalo até a fazenda.",
+        "options": [
+          "à",
+          "a"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Cavalo\" é masculino: sem crase."
+      }
+    ]
+  },
+  {
+    "topicId": "am-ao",
+    "questions": [
+      {
+        "id": "am-ao-1",
+        "statement": "Ontem os alunos ___ o trabalho.",
+        "options": [
+          "entregarão",
+          "entregaram"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Ontem\" indica passado: \"entregaram\"."
+      },
+      {
+        "id": "am-ao-2",
+        "statement": "Amanhã eles ___ para a praia.",
+        "options": [
+          "viajarão",
+          "viajaram"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Amanhã\" indica futuro: \"viajarão\"."
+      },
+      {
+        "id": "am-ao-3",
+        "statement": "No ano passado, meus pais ___ a casa.",
+        "options": [
+          "venderão",
+          "venderam"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"No ano passado\" indica passado: \"venderam\"."
+      },
+      {
+        "id": "am-ao-4",
+        "statement": "Na próxima semana, as provas ___.",
+        "options": [
+          "começaram",
+          "começarão"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Na próxima semana\" indica futuro: \"começarão\"."
+      },
+      {
+        "id": "am-ao-5",
+        "statement": "Eles ___ cedo hoje de manhã e já foram embora.",
+        "options": [
+          "chegaram",
+          "chegarão"
+        ],
+        "answerIndex": 0,
+        "explanation": "O fato já aconteceu: \"chegaram\"."
+      },
+      {
+        "id": "am-ao-6",
+        "statement": "Semana que vem, eles ___ o resultado.",
+        "options": [
+          "saberão",
+          "souberam"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Semana que vem\" indica futuro: \"saberão\"."
+      },
+      {
+        "id": "am-ao-7",
+        "statement": "Ontem à noite, todos ___ cedo.",
+        "options": [
+          "dormiram",
+          "dormirão"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Ontem\" indica passado: \"dormiram\"."
+      },
+      {
+        "id": "am-ao-8",
+        "statement": "Depois de amanhã, os atletas ___.",
+        "options": [
+          "competiram",
+          "competirão"
+        ],
+        "answerIndex": 1,
+        "explanation": "Futuro: \"competirão\"."
+      },
+      {
+        "id": "am-ao-9",
+        "statement": "No mês passado, elas ___ de escola.",
+        "options": [
+          "mudaram",
+          "mudarão"
+        ],
+        "answerIndex": 0,
+        "explanation": "Passado: \"mudaram\"."
+      },
+      {
+        "id": "am-ao-10",
+        "statement": "Em 2050, os carros ___ sozinhos?",
+        "options": [
+          "andaram",
+          "andarão"
+        ],
+        "answerIndex": 1,
+        "explanation": "Fala do futuro: \"andarão\"."
+      },
+      {
+        "id": "am-ao-11",
+        "statement": "Eles já ___ o almoço: os pratos estão vazios.",
+        "options": [
+          "terminarão",
+          "terminaram"
+        ],
+        "answerIndex": 1,
+        "explanation": "O fato já aconteceu: \"terminaram\"."
+      },
+      {
+        "id": "am-ao-12",
+        "statement": "No próximo ano, as aulas ___ em fevereiro.",
+        "options": [
+          "começarão",
+          "começaram"
+        ],
+        "answerIndex": 0,
+        "explanation": "Futuro: \"começarão\"."
+      }
+    ]
+  },
+  {
+    "topicId": "ver-vir",
+    "questions": [
+      {
+        "id": "ver-vir-1",
+        "statement": "Quando você ___ o Pedro, mande um abraço.",
+        "options": [
+          "vir",
+          "ver"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo ver (enxergar) no futuro do subjuntivo: \"vir\"."
+      },
+      {
+        "id": "ver-vir-2",
+        "statement": "Se eu ___ aqui amanhã, trago o livro.",
+        "options": [
+          "vier",
+          "vir"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo vir (chegar) no futuro do subjuntivo: \"vier\"."
+      },
+      {
+        "id": "ver-vir-3",
+        "statement": "Se vocês ___ o filme, vão gostar.",
+        "options": [
+          "virem",
+          "verem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo ver no futuro do subjuntivo, plural: \"virem\"."
+      },
+      {
+        "id": "ver-vir-4",
+        "statement": "Quando ela ___ nos visitar, faremos um bolo.",
+        "options": [
+          "vir",
+          "vier"
+        ],
+        "answerIndex": 1,
+        "explanation": "Verbo vir (chegar): \"vier\"."
+      },
+      {
+        "id": "ver-vir-5",
+        "statement": "Avise-me se você ___ minha carteira por aí.",
+        "options": [
+          "vir",
+          "ver"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo ver (enxergar): \"se você vir\"."
+      },
+      {
+        "id": "ver-vir-6",
+        "statement": "Quando eu ___ o resultado, aviso você.",
+        "options": [
+          "vir",
+          "ver"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo ver no futuro do subjuntivo: \"vir\"."
+      },
+      {
+        "id": "ver-vir-7",
+        "statement": "Se ele ___ à festa, ficarei feliz.",
+        "options": [
+          "vier",
+          "vir"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo vir (comparecer): \"vier\"."
+      },
+      {
+        "id": "ver-vir-8",
+        "statement": "Quando vocês ___ a nova escola, vão adorar.",
+        "options": [
+          "virem",
+          "verem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo ver, plural: \"virem\"."
+      },
+      {
+        "id": "ver-vir-9",
+        "statement": "Se nós ___ o professor, avisamos.",
+        "options": [
+          "virmos",
+          "vermos"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo ver, nós: \"virmos\"."
+      },
+      {
+        "id": "ver-vir-10",
+        "statement": "Quando eles ___ para cá, faremos um churrasco.",
+        "options": [
+          "vierem",
+          "virem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo vir (chegar), plural: \"vierem\"."
+      },
+      {
+        "id": "ver-vir-11",
+        "statement": "Se você ___ algum erro, corrija.",
+        "options": [
+          "vir",
+          "ver"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbo ver (enxergar): \"vir\"."
+      },
+      {
+        "id": "ver-vir-12",
+        "statement": "Quando nós ___ de viagem, ligamos.",
+        "options": [
+          "virmos",
+          "viermos"
+        ],
+        "answerIndex": 1,
+        "explanation": "Verbo vir (voltar), nós: \"viermos\"."
+      }
+    ]
+  },
+  {
+    "topicId": "haver-fazer",
+    "questions": [
+      {
+        "id": "haver-fazer-1",
+        "statement": "___ muitos problemas na reunião de ontem.",
+        "options": [
+          "Houveram",
+          "Houve"
+        ],
+        "answerIndex": 1,
+        "explanation": "Haver com sentido de acontecer fica no singular: \"houve\"."
+      },
+      {
+        "id": "haver-fazer-2",
+        "statement": "___ dois anos que não o vejo.",
+        "options": [
+          "Fazem",
+          "Faz"
+        ],
+        "answerIndex": 1,
+        "explanation": "Fazer indicando tempo fica no singular: \"faz\"."
+      },
+      {
+        "id": "haver-fazer-3",
+        "statement": "___ muitas pessoas na fila do cinema.",
+        "options": [
+          "Havia",
+          "Haviam"
+        ],
+        "answerIndex": 0,
+        "explanation": "Haver com sentido de existir fica no singular: \"havia\"."
+      },
+      {
+        "id": "haver-fazer-4",
+        "statement": "Deve ___ outras soluções para o problema.",
+        "options": [
+          "haver",
+          "haverem"
+        ],
+        "answerIndex": 0,
+        "explanation": "O verbo haver (existir) não vai para o plural, nem com auxiliar."
+      },
+      {
+        "id": "haver-fazer-5",
+        "statement": "___ dez dias que não chove.",
+        "options": [
+          "Faz",
+          "Fazem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Tempo decorrido: \"faz\", no singular."
+      },
+      {
+        "id": "haver-fazer-6",
+        "statement": "___ vários acidentes nesta estrada.",
+        "options": [
+          "Houve",
+          "Houveram"
+        ],
+        "answerIndex": 0,
+        "explanation": "Haver = ocorrer: singular."
+      },
+      {
+        "id": "haver-fazer-7",
+        "statement": "___ cinco anos que moro aqui.",
+        "options": [
+          "Fazem",
+          "Faz"
+        ],
+        "answerIndex": 1,
+        "explanation": "Fazer indicando tempo: singular."
+      },
+      {
+        "id": "haver-fazer-8",
+        "statement": "___ muitos alunos no pátio.",
+        "options": [
+          "Havia",
+          "Haviam"
+        ],
+        "answerIndex": 0,
+        "explanation": "Haver = existir: singular."
+      },
+      {
+        "id": "haver-fazer-9",
+        "statement": "Amanhã vai ___ dois meses que nos conhecemos.",
+        "options": [
+          "fazer",
+          "fazerem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Fazer indicando tempo fica no singular, mesmo com auxiliar."
+      },
+      {
+        "id": "haver-fazer-10",
+        "statement": "Pode ___ problemas no caminho.",
+        "options": [
+          "haver",
+          "haverem"
+        ],
+        "answerIndex": 0,
+        "explanation": "Haver = existir: singular, mesmo com auxiliar."
+      },
+      {
+        "id": "haver-fazer-11",
+        "statement": "___ dias em que tudo dá certo.",
+        "options": [
+          "Hão",
+          "Há"
+        ],
+        "answerIndex": 1,
+        "explanation": "Haver = existir: \"há\", no singular."
+      },
+      {
+        "id": "haver-fazer-12",
+        "statement": "___ meses que ele não aparecia.",
+        "options": [
+          "Faziam",
+          "Fazia"
+        ],
+        "answerIndex": 1,
+        "explanation": "Fazer indicando tempo: singular."
+      }
+    ]
+  },
+  {
+    "topicId": "meio-meia-menos",
+    "questions": [
+      {
+        "id": "meio-meia-menos-1",
+        "statement": "Ela ficou ___ triste com a notícia.",
+        "options": [
+          "meia",
+          "meio"
+        ],
+        "answerIndex": 1,
+        "explanation": "Significa \"um pouco triste\": advérbio, não varia."
+      },
+      {
+        "id": "meio-meia-menos-2",
+        "statement": "Há ___ pessoas aqui hoje.",
+        "options": [
+          "menos",
+          "menas"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Menos\" é invariável; \"menas\" não existe."
+      },
+      {
+        "id": "meio-meia-menos-3",
+        "statement": "Almoçamos ao meio-dia e ___.",
+        "options": [
+          "meia",
+          "meio"
+        ],
+        "answerIndex": 0,
+        "explanation": "Subentende-se \"meia hora\": concorda com \"hora\"."
+      },
+      {
+        "id": "meio-meia-menos-4",
+        "statement": "A porta estava ___ aberta.",
+        "options": [
+          "meio",
+          "meia"
+        ],
+        "answerIndex": 0,
+        "explanation": "Significa \"um pouco aberta\": advérbio, não varia."
+      },
+      {
+        "id": "meio-meia-menos-5",
+        "statement": "Bebi ___ garrafa de água.",
+        "options": [
+          "meio",
+          "meia"
+        ],
+        "answerIndex": 1,
+        "explanation": "Significa \"metade da garrafa\": concorda com \"garrafa\"."
+      },
+      {
+        "id": "meio-meia-menos-6",
+        "statement": "A turma está ___ agitada hoje.",
+        "options": [
+          "meio",
+          "meia"
+        ],
+        "answerIndex": 0,
+        "explanation": "Um pouco agitada: advérbio, não varia."
+      },
+      {
+        "id": "meio-meia-menos-7",
+        "statement": "Comi ___ pizza sozinho.",
+        "options": [
+          "meia",
+          "meio"
+        ],
+        "answerIndex": 0,
+        "explanation": "Metade da pizza: concorda com \"pizza\"."
+      },
+      {
+        "id": "meio-meia-menos-8",
+        "statement": "Hoje há ___ gente na praia.",
+        "options": [
+          "menas",
+          "menos"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Menos\" não varia."
+      },
+      {
+        "id": "meio-meia-menos-9",
+        "statement": "Ela ficou ___ desconfiada.",
+        "options": [
+          "meio",
+          "meia"
+        ],
+        "answerIndex": 0,
+        "explanation": "Um pouco desconfiada: não varia."
+      },
+      {
+        "id": "meio-meia-menos-10",
+        "statement": "Esperei ___ hora na fila.",
+        "options": [
+          "meio",
+          "meia"
+        ],
+        "answerIndex": 1,
+        "explanation": "Metade de uma hora: concorda com \"hora\"."
+      },
+      {
+        "id": "meio-meia-menos-11",
+        "statement": "As janelas estavam ___ abertas.",
+        "options": [
+          "meias",
+          "meio"
+        ],
+        "answerIndex": 1,
+        "explanation": "Um pouco abertas: advérbio, não varia."
+      },
+      {
+        "id": "meio-meia-menos-12",
+        "statement": "Quero ___ confusão e mais calma.",
+        "options": [
+          "menas",
+          "menos"
+        ],
+        "answerIndex": 1,
+        "explanation": "\"Menos\" é invariável."
+      }
+    ]
+  },
+  {
+    "topicId": "concordancia-nominal",
+    "questions": [
+      {
+        "id": "concordancia-nominal-1",
+        "statement": "— Muito ___! — disse Maria ao receber o presente.",
+        "options": [
+          "obrigado",
+          "obrigada"
+        ],
+        "answerIndex": 1,
+        "explanation": "Quem agradece é uma mulher: \"obrigada\"."
+      },
+      {
+        "id": "concordancia-nominal-2",
+        "statement": "Seguem ___ as fotos do evento.",
+        "options": [
+          "anexo",
+          "anexos",
+          "anexas"
+        ],
+        "answerIndex": 2,
+        "explanation": "\"Anexo\" concorda com \"as fotos\": feminino plural."
+      },
+      {
+        "id": "concordancia-nominal-3",
+        "statement": "É ___ a entrada de animais.",
+        "options": [
+          "proibido",
+          "proibida"
+        ],
+        "answerIndex": 1,
+        "explanation": "Com artigo (\"a entrada\"), a expressão concorda: \"proibida\"."
+      },
+      {
+        "id": "concordancia-nominal-4",
+        "statement": "Ela ___ fez o bolo, sem ajuda.",
+        "options": [
+          "mesma",
+          "mesmo"
+        ],
+        "answerIndex": 0,
+        "explanation": "\"Mesmo\" concorda com \"ela\": \"ela mesma\"."
+      },
+      {
+        "id": "concordancia-nominal-5",
+        "statement": "É ___ entrada de pessoas estranhas.",
+        "options": [
+          "proibido",
+          "proibida"
+        ],
+        "answerIndex": 0,
+        "explanation": "Sem artigo antes de \"entrada\", a expressão não varia: \"proibido\"."
+      },
+      {
+        "id": "concordancia-nominal-6",
+        "statement": "— ___ pela ajuda! — disse João.",
+        "options": [
+          "Obrigada",
+          "Obrigado"
+        ],
+        "answerIndex": 1,
+        "explanation": "Quem agradece é um homem: \"obrigado\"."
+      },
+      {
+        "id": "concordancia-nominal-7",
+        "statement": "Segue ___ a planilha.",
+        "options": [
+          "anexo",
+          "anexa"
+        ],
+        "answerIndex": 1,
+        "explanation": "Concorda com \"a planilha\": \"anexa\"."
+      },
+      {
+        "id": "concordancia-nominal-8",
+        "statement": "É ___ a venda de bebidas a menores.",
+        "options": [
+          "proibida",
+          "proibido"
+        ],
+        "answerIndex": 0,
+        "explanation": "Com artigo (\"a venda\"), concorda: \"proibida\"."
+      },
+      {
+        "id": "concordancia-nominal-9",
+        "statement": "Eles ___ arrumaram a sala.",
+        "options": [
+          "mesmo",
+          "mesmos"
+        ],
+        "answerIndex": 1,
+        "explanation": "Concorda com \"eles\": \"mesmos\"."
+      },
+      {
+        "id": "concordancia-nominal-10",
+        "statement": "Seguem ___ os documentos.",
+        "options": [
+          "anexos",
+          "anexo",
+          "anexas"
+        ],
+        "answerIndex": 0,
+        "explanation": "Concorda com \"os documentos\": masculino plural."
+      },
+      {
+        "id": "concordancia-nominal-11",
+        "statement": "É ___ paciência.",
+        "options": [
+          "necessário",
+          "necessária"
+        ],
+        "answerIndex": 0,
+        "explanation": "Sem artigo antes de \"paciência\", a expressão não varia."
+      },
+      {
+        "id": "concordancia-nominal-12",
+        "statement": "As meninas disseram: muito ___!",
+        "options": [
+          "obrigadas",
+          "obrigado"
+        ],
+        "answerIndex": 0,
+        "explanation": "Quem agradece são mulheres: \"obrigadas\"."
+      }
+    ]
+  },
+  {
+    "topicId": "mim-eu",
+    "questions": [
+      {
+        "id": "mim-eu-1",
+        "statement": "Este presente é para ___.",
+        "options": [
+          "mim",
+          "eu"
+        ],
+        "answerIndex": 0,
+        "explanation": "Não há verbo depois: \"para mim\"."
+      },
+      {
+        "id": "mim-eu-2",
+        "statement": "Traga o livro para ___ ler.",
+        "options": [
+          "eu",
+          "mim"
+        ],
+        "answerIndex": 0,
+        "explanation": "Quem vai ler sou eu: sujeito do verbo, \"para eu ler\"."
+      },
+      {
+        "id": "mim-eu-3",
+        "statement": "Entre ___ e você não há segredos.",
+        "options": [
+          "mim",
+          "eu"
+        ],
+        "answerIndex": 0,
+        "explanation": "Depois da preposição \"entre\", usa-se \"mim\"."
+      },
+      {
+        "id": "mim-eu-4",
+        "statement": "Ela pediu para ___ esperar na sala.",
+        "options": [
+          "eu",
+          "mim"
+        ],
+        "answerIndex": 0,
+        "explanation": "Quem espera sou eu: \"para eu esperar\"."
+      },
+      {
+        "id": "mim-eu-5",
+        "statement": "Para ___, esse filme é o melhor do ano.",
+        "options": [
+          "eu",
+          "mim"
+        ],
+        "answerIndex": 1,
+        "explanation": "Indica opinião (na minha opinião): \"para mim\"."
+      },
+      {
+        "id": "mim-eu-6",
+        "statement": "Esse recado é para ___?",
+        "options": [
+          "eu",
+          "mim"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sem verbo depois: \"para mim\"."
+      },
+      {
+        "id": "mim-eu-7",
+        "statement": "Empreste o caderno para ___ copiar a matéria.",
+        "options": [
+          "mim",
+          "eu"
+        ],
+        "answerIndex": 1,
+        "explanation": "Quem copia sou eu: \"para eu copiar\"."
+      },
+      {
+        "id": "mim-eu-8",
+        "statement": "Não há nada entre ___ e ela.",
+        "options": [
+          "mim",
+          "eu"
+        ],
+        "answerIndex": 0,
+        "explanation": "Depois de \"entre\": \"mim\"."
+      },
+      {
+        "id": "mim-eu-9",
+        "statement": "Falta pouco para ___ terminar.",
+        "options": [
+          "eu",
+          "mim"
+        ],
+        "answerIndex": 0,
+        "explanation": "Quem termina sou eu: \"para eu terminar\"."
+      },
+      {
+        "id": "mim-eu-10",
+        "statement": "Ele trouxe um presente para ___.",
+        "options": [
+          "eu",
+          "mim"
+        ],
+        "answerIndex": 1,
+        "explanation": "Fim da ideia, sem verbo: \"para mim\"."
+      },
+      {
+        "id": "mim-eu-11",
+        "statement": "O professor pediu para ___ ler em voz alta.",
+        "options": [
+          "mim",
+          "eu"
+        ],
+        "answerIndex": 1,
+        "explanation": "Quem lê sou eu: \"para eu ler\"."
+      },
+      {
+        "id": "mim-eu-12",
+        "statement": "Para ___, a melhor matéria é história.",
+        "options": [
+          "mim",
+          "eu"
+        ],
+        "answerIndex": 0,
+        "explanation": "Indica opinião: \"para mim\"."
+      }
+    ]
+  },
+  {
+    "topicId": "este-esse-aquele",
+    "questions": [
+      {
+        "id": "este-esse-aquele-1",
+        "statement": "___ caneta aqui na minha mão é nova.",
+        "options": [
+          "Esta",
+          "Essa",
+          "Aquela"
+        ],
+        "answerIndex": 0,
+        "explanation": "Está perto de quem fala (aqui): \"esta\"."
+      },
+      {
+        "id": "este-esse-aquele-2",
+        "statement": "Pode me passar ___ livro que está aí com você?",
+        "options": [
+          "esse",
+          "este",
+          "aquele"
+        ],
+        "answerIndex": 0,
+        "explanation": "Está perto de quem ouve (aí): \"esse\"."
+      },
+      {
+        "id": "este-esse-aquele-3",
+        "statement": "Você vê ___ prédio lá no fim da rua?",
+        "options": [
+          "este",
+          "aquele",
+          "esse"
+        ],
+        "answerIndex": 1,
+        "explanation": "Está longe dos dois (lá): \"aquele\"."
+      },
+      {
+        "id": "este-esse-aquele-4",
+        "statement": "O problema é ___: faltou planejamento.",
+        "options": [
+          "este",
+          "esse",
+          "aquele"
+        ],
+        "answerIndex": 0,
+        "explanation": "Anuncia o que ainda vai ser dito: \"este\"."
+      },
+      {
+        "id": "este-esse-aquele-5",
+        "statement": "Estudar todos os dias: ___ é o segredo.",
+        "options": [
+          "este",
+          "aquele",
+          "esse"
+        ],
+        "answerIndex": 2,
+        "explanation": "Retoma o que já foi dito: \"esse\"."
+      },
+      {
+        "id": "este-esse-aquele-6",
+        "statement": "___ mochila que estou carregando é pesada.",
+        "options": [
+          "Essa",
+          "Esta",
+          "Aquela"
+        ],
+        "answerIndex": 1,
+        "explanation": "Está com quem fala: \"esta\"."
+      },
+      {
+        "id": "este-esse-aquele-7",
+        "statement": "De quem é ___ boné na sua cabeça?",
+        "options": [
+          "este",
+          "esse",
+          "aquele"
+        ],
+        "answerIndex": 1,
+        "explanation": "Está com quem ouve: \"esse\"."
+      },
+      {
+        "id": "este-esse-aquele-8",
+        "statement": "Lembra de ___ professora do primeiro ano?",
+        "options": [
+          "aquela",
+          "esta",
+          "essa"
+        ],
+        "answerIndex": 0,
+        "explanation": "Distante no tempo, longe dos dois: \"aquela\"."
+      },
+      {
+        "id": "este-esse-aquele-9",
+        "statement": "Preste atenção ___ aviso: a prova mudou de dia.",
+        "options": [
+          "nesse",
+          "neste",
+          "naquele"
+        ],
+        "answerIndex": 1,
+        "explanation": "Anuncia o que vai ser dito: \"neste\"."
+      },
+      {
+        "id": "este-esse-aquele-10",
+        "statement": "Chegar no horário: ___ foi o pedido da diretora.",
+        "options": [
+          "esse",
+          "este",
+          "aquele"
+        ],
+        "answerIndex": 0,
+        "explanation": "Retoma o que já foi dito: \"esse\"."
+      },
+      {
+        "id": "este-esse-aquele-11",
+        "statement": "___ aqui é o meu irmão.",
+        "options": [
+          "Esse",
+          "Este",
+          "Aquele"
+        ],
+        "answerIndex": 1,
+        "explanation": "Perto de quem fala (aqui): \"este\"."
+      },
+      {
+        "id": "este-esse-aquele-12",
+        "statement": "O que é ___ lá no alto do morro?",
+        "options": [
+          "isto",
+          "isso",
+          "aquilo"
+        ],
+        "answerIndex": 2,
+        "explanation": "Longe de quem fala e de quem ouve (lá): \"aquilo\"."
+      }
+    ]
+  }
+]

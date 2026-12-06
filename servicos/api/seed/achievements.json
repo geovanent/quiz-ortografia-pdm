@@ -1,0 +1,22 @@
+[
+  { "id": "academia", "image": 1, "title": "Entrou para a Academia", "description": "Crie sua conta e escolha seu personagem.", "rule": { "type": "registered" } },
+  { "id": "primeira-missao", "image": 2, "title": "Primeira missão cumprida", "description": "Conclua sua primeira lição.", "rule": { "type": "quizzes", "value": 1 } },
+  { "id": "primeira-perfeita", "image": 3, "title": "Sem nenhum deslize", "description": "Acerte todas as perguntas de uma lição.", "rule": { "type": "perfects", "value": 1 } },
+  { "id": "colecionador", "image": 4, "title": "Colecionador de cristais", "description": "Conquista exclusiva: compre na loja com cristais dourados.", "rule": { "type": "purchased" } },
+  { "id": "nivel-3", "image": 5, "title": "Escriba em ascensão", "description": "Chegue ao nível 3.", "rule": { "type": "level", "value": 3 } },
+  { "id": "mestre-porques", "image": 6, "title": "Decifrou o enigma dos Porquês", "description": "Conquiste 5 estrelas em \"Por que, porque, por quê e porquê\".", "rule": { "type": "topicMastered", "topicId": "porques" } },
+  { "id": "mestre-mas-mais", "image": 7, "title": "Venceu o duelo Mas x Mais", "description": "Conquiste 5 estrelas em \"Mas ou mais\".", "rule": { "type": "topicMastered", "topicId": "mas-mais" } },
+  { "id": "mestre-mal-mau", "image": 8, "title": "Domou o Lobo Mau", "description": "Conquiste 5 estrelas em \"Mal ou mau\".", "rule": { "type": "topicMastered", "topicId": "mal-mau" } },
+  { "id": "mestre-ha-a", "image": 9, "title": "Viajante do tempo", "description": "Conquiste 5 estrelas em \"Há ou a\".", "rule": { "type": "topicMastered", "topicId": "ha-a" } },
+  { "id": "mestre-onde-aonde", "image": 10, "title": "Nunca mais se perde", "description": "Conquiste 5 estrelas em \"Onde ou aonde\".", "rule": { "type": "topicMastered", "topicId": "onde-aonde" } },
+  { "id": "mestre-crase", "image": 11, "title": "Caçador de crases", "description": "Conquiste 5 estrelas em \"Crase: a ou à\".", "rule": { "type": "topicMastered", "topicId": "crase" } },
+  { "id": "mestre-a-gente", "image": 12, "title": "Agente secreto da gente", "description": "Conquiste 5 estrelas em \"A gente ou agente\".", "rule": { "type": "topicMastered", "topicId": "a-gente-agente" } },
+  { "id": "mestre-tras-traz", "image": 13, "title": "Não deixa nada para trás", "description": "Conquiste 5 estrelas em \"Trás, traz e atrás\".", "rule": { "type": "topicMastered", "topicId": "tras-traz" } },
+  { "id": "ofensiva-3", "image": 14, "title": "Pegando fogo", "description": "Mantenha uma ofensiva de 3 dias seguidos.", "rule": { "type": "streak", "value": 3 } },
+  { "id": "nivel-5", "image": 15, "title": "Revisor oficial", "description": "Chegue ao nível 5.", "rule": { "type": "level", "value": 5 } },
+  { "id": "lenda", "image": 16, "title": "Lenda da Academia", "description": "Conquista exclusiva: compre na loja com cristais dourados.", "rule": { "type": "purchased" } },
+  { "id": "todas-as-fases", "image": 17, "title": "Explorador da trilha", "description": "Ganhe pelo menos 1 estrela em todas as fases.", "rule": { "type": "allCompleted" } },
+  { "id": "ofensiva-7", "image": 18, "title": "Incansável", "description": "Mantenha uma ofensiva de 7 dias seguidos.", "rule": { "type": "streak", "value": 7 } },
+  { "id": "nivel-10", "image": 19, "title": "Imortal da Academia", "description": "Chegue ao nível 10.", "rule": { "type": "level", "value": 10 } },
+  { "id": "todas-dominadas", "image": 20, "title": "Mestre da Ortografia", "description": "Conquiste 5 estrelas em todas as fases.", "rule": { "type": "allMastered" } }
+]

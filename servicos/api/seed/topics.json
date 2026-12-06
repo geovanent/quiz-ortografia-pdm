@@ -1,0 +1,1386 @@
+[
+  {
+    "id": "porques",
+    "title": "Por que, porque, por quê e porquê",
+    "category": "Palavras parecidas",
+    "summary": "Quatro formas, quatro usos: pergunta, resposta, fim de frase e substantivo.",
+    "explanation": "As quatro formas têm a mesma pronúncia, mas funções diferentes. A escolha depende da posição na frase e do papel que a palavra exerce: perguntar, explicar ou nomear um motivo.",
+    "rules": [
+      {
+        "form": "por que",
+        "usage": "Usado em perguntas (diretas ou indiretas) e quando equivale a \"pelo qual\" ou \"por qual motivo\".",
+        "examples": [
+          "Por que você chegou atrasado?",
+          "Não sei por que ele desistiu.",
+          "Esse é o motivo por que voltei."
+        ]
+      },
+      {
+        "form": "porque",
+        "usage": "Conjunção que introduz uma explicação ou causa. Pode ser trocada por \"pois\".",
+        "examples": [
+          "Cheguei atrasado porque o ônibus quebrou.",
+          "Leve um casaco, porque vai esfriar."
+        ]
+      },
+      {
+        "form": "por quê",
+        "usage": "Usado no fim da frase, antes de um ponto (final, de interrogação ou de exclamação).",
+        "examples": [
+          "Você não veio por quê?",
+          "Ela saiu mais cedo e ninguém sabe por quê."
+        ]
+      },
+      {
+        "form": "porquê",
+        "usage": "Substantivo que significa \"motivo\". Vem acompanhado de artigo, pronome ou numeral.",
+        "examples": [
+          "Ninguém entendeu o porquê da decisão.",
+          "Quero saber os porquês dessa mudança."
+        ]
+      }
+    ],
+    "tip": "Troque por \"pois\" (porque), por \"o motivo\" (porquê) ou por \"por qual razão\" (por que). No fim da frase, ganha acento: por quê."
+  },
+  {
+    "id": "mas-mais",
+    "title": "Mas ou mais",
+    "category": "Palavras parecidas",
+    "summary": "\"Mas\" indica oposição; \"mais\" indica quantidade ou intensidade.",
+    "explanation": "Na fala, as duas palavras costumam soar iguais, o que provoca a confusão na escrita. Elas pertencem a classes diferentes e não são intercambiáveis.",
+    "rules": [
+      {
+        "form": "mas",
+        "usage": "Conjunção adversativa: liga duas ideias que se opõem. Equivale a \"porém\", \"contudo\", \"entretanto\".",
+        "examples": [
+          "Estudei bastante, mas não passei.",
+          "Ele é rico, mas vive de forma simples."
+        ]
+      },
+      {
+        "form": "mais",
+        "usage": "Advérbio ou pronome que indica quantidade, intensidade ou adição. É o contrário de \"menos\".",
+        "examples": [
+          "Preciso de mais tempo para terminar.",
+          "Ela é a aluna mais dedicada da turma.",
+          "Dois mais dois são quatro."
+        ]
+      }
+    ],
+    "tip": "Se couber \"porém\", escreva \"mas\". Se couber \"menos\" no lugar, escreva \"mais\"."
+  },
+  {
+    "id": "mal-mau",
+    "title": "Mal ou mau",
+    "category": "Palavras parecidas",
+    "summary": "\"Mal\" é o oposto de \"bem\"; \"mau\" é o oposto de \"bom\".",
+    "explanation": "A troca funciona quase sempre: basta substituir a palavra pelo seu antônimo e observar qual deles faz sentido na frase.",
+    "rules": [
+      {
+        "form": "mal",
+        "usage": "Advérbio (modo), substantivo (doença, coisa ruim) ou conjunção (assim que). Oposto de \"bem\".",
+        "examples": [
+          "O time jogou mal.",
+          "Ele sofre de um mal incurável.",
+          "Mal cheguei, o telefone tocou."
+        ]
+      },
+      {
+        "form": "mau",
+        "usage": "Adjetivo que qualifica um substantivo. Oposto de \"bom\". Feminino: \"má\".",
+        "examples": [
+          "Ele é um mau exemplo para os colegas.",
+          "Acordei de mau humor.",
+          "O lobo mau assustou os porquinhos."
+        ]
+      }
+    ],
+    "tip": "Mal ↔ bem. Mau ↔ bom. \"Mau humor\" porque se diz \"bom humor\"; \"mal-humorado\" porque se diz \"bem-humorado\"."
+  },
+  {
+    "id": "a-gente-agente",
+    "title": "A gente ou agente",
+    "category": "Palavras parecidas",
+    "summary": "\"A gente\" equivale a \"nós\"; \"agente\" é quem age ou exerce uma função.",
+    "explanation": "Separado, \"a gente\" é uma locução pronominal de uso informal que substitui \"nós\". Junto, \"agente\" é um substantivo. Atenção também à concordância: \"a gente\" pede verbo no singular.",
+    "rules": [
+      {
+        "form": "a gente",
+        "usage": "Locução que equivale a \"nós\". O verbo fica na terceira pessoa do singular.",
+        "examples": [
+          "A gente vai ao cinema hoje.",
+          "Ninguém avisou a gente sobre a mudança.",
+          "A gente se fala amanhã."
+        ]
+      },
+      {
+        "form": "agente",
+        "usage": "Substantivo: pessoa que age, que exerce um cargo ou que provoca um efeito.",
+        "examples": [
+          "O agente de trânsito orientou os motoristas.",
+          "Ela trabalha como agente de viagens.",
+          "O sol é um agente de desgaste da pintura."
+        ]
+      }
+    ],
+    "tip": "Troque por \"nós\": se a frase continuar fazendo sentido (ajustando o verbo), escreva separado. E nunca \"a gente vamos\": o certo é \"a gente vai\"."
+  },
+  {
+    "id": "tras-traz",
+    "title": "Trás, traz e atrás",
+    "category": "Palavras parecidas",
+    "summary": "\"Traz\" é do verbo trazer; \"trás\" e \"atrás\" indicam posição.",
+    "explanation": "A pronúncia é a mesma, mas a origem é diferente. Com \"z\" é verbo, como em \"trazer\". Com \"s\" e acento é advérbio de lugar e sempre vem depois de uma preposição.",
+    "rules": [
+      {
+        "form": "traz",
+        "usage": "Forma do verbo trazer na terceira pessoa do singular do presente (ele/ela traz) ou no imperativo.",
+        "examples": [
+          "Ela sempre traz boas notícias.",
+          "Traz um copo de água, por favor.",
+          "O novo modelo traz várias melhorias."
+        ]
+      },
+      {
+        "form": "trás",
+        "usage": "Advérbio de lugar: parte posterior. Aparece depois de preposição: para trás, por trás, de trás.",
+        "examples": [
+          "Não olhe para trás.",
+          "Ele saiu por trás do palco.",
+          "A porta de trás ficou aberta."
+        ]
+      },
+      {
+        "form": "atrás",
+        "usage": "Advérbio que indica posição posterior ou tempo passado. É escrito junto e com \"s\".",
+        "examples": [
+          "O gato se escondeu atrás do sofá.",
+          "Estive lá dois anos atrás."
+        ]
+      }
+    ],
+    "tip": "Se puder trocar por \"leva\", é verbo: \"traz\" com z. Se indicar lugar, é com s: \"trás\" ou \"atrás\"."
+  },
+  {
+    "id": "senao-se-nao",
+    "title": "Senão ou se não",
+    "category": "Palavras parecidas",
+    "summary": "\"Senão\" é \"caso contrário\"; \"se não\" é \"caso não\".",
+    "explanation": "Juntas ou separadas, as duas formas existem. Junto, \"senão\" equivale a \"caso contrário\", \"mas sim\" ou \"a não ser\". Separado, \"se não\" traz uma condição negativa.",
+    "rules": [
+      {
+        "form": "senão",
+        "usage": "Equivale a \"caso contrário\", \"mas sim\" ou \"a não ser\".",
+        "examples": [
+          "Estude, senão vai ficar de recuperação.",
+          "Ele não faz outra coisa senão jogar."
+        ]
+      },
+      {
+        "form": "se não",
+        "usage": "Condição negativa: pode ser trocado por \"caso não\".",
+        "examples": [
+          "Se não chover, vamos à praia.",
+          "Avise-me se não puder vir."
+        ]
+      }
+    ],
+    "tip": "Troque por \"caso não\": se der certo, escreva separado. Se couber \"caso contrário\", escreva junto."
+  },
+  {
+    "id": "afim-a-fim",
+    "title": "Afim ou a fim",
+    "category": "Palavras parecidas",
+    "summary": "\"A fim de\" indica finalidade; \"afim\" é semelhante.",
+    "explanation": "Separado, \"a fim de\" significa \"para\", \"com o objetivo de\" (e, na linguagem informal, \"com vontade de\"). Junto, \"afim\" é um adjetivo: o que tem afinidade ou semelhança.",
+    "rules": [
+      {
+        "form": "a fim de",
+        "usage": "Indica finalidade: equivale a \"para\". Informalmente, \"estar a fim\" é ter vontade.",
+        "examples": [
+          "Estudou a fim de passar na prova.",
+          "Você está a fim de sair hoje?"
+        ]
+      },
+      {
+        "form": "afim",
+        "usage": "Adjetivo: semelhante, que tem afinidade. Varia no plural (afins).",
+        "examples": [
+          "Português e espanhol são línguas afins.",
+          "Temos ideias afins."
+        ]
+      }
+    ],
+    "tip": "Se der para trocar por \"para\", escreva separado: \"a fim de\"."
+  },
+  {
+    "id": "acerca-cerca",
+    "title": "Acerca de, a cerca de e há cerca de",
+    "category": "Palavras parecidas",
+    "summary": "Sobre um assunto, a uma distância ou faz um tempo.",
+    "explanation": "As três expressões soam iguais. \"Acerca de\" é \"sobre\". \"A cerca de\" indica distância ou tempo futuro aproximado. \"Há cerca de\" traz o verbo haver: tempo passado ou existência aproximada.",
+    "rules": [
+      {
+        "form": "acerca de",
+        "usage": "Equivale a \"sobre\", \"a respeito de\".",
+        "examples": [
+          "Falamos acerca do projeto.",
+          "Li um artigo acerca da Amazônia."
+        ]
+      },
+      {
+        "form": "a cerca de",
+        "usage": "Distância ou tempo futuro aproximado: \"a aproximadamente\".",
+        "examples": [
+          "A praia fica a cerca de dez quilômetros.",
+          "Estamos a cerca de um mês das férias."
+        ]
+      },
+      {
+        "form": "há cerca de",
+        "usage": "Tempo passado (\"faz aproximadamente\") ou existência (\"existem aproximadamente\").",
+        "examples": [
+          "Moro aqui há cerca de cinco anos.",
+          "Há cerca de quarenta alunos na turma."
+        ]
+      }
+    ],
+    "tip": "Troque por \"sobre\" (acerca de), por \"faz\" ou \"existem\" (há cerca de). Se for distância, é \"a cerca de\"."
+  },
+  {
+    "id": "ao-encontro-de-encontro",
+    "title": "Ao encontro de ou de encontro a",
+    "category": "Palavras parecidas",
+    "summary": "Uma expressão concorda; a outra bate de frente.",
+    "explanation": "Parecem iguais, mas dizem o contrário. \"Ao encontro de\" é ir em direção a algo ou estar de acordo. \"De encontro a\" é chocar-se contra algo ou ser contrário.",
+    "rules": [
+      {
+        "form": "ao encontro de",
+        "usage": "Em direção a; a favor de; de acordo com.",
+        "examples": [
+          "O filho correu ao encontro do pai.",
+          "A ideia vem ao encontro do que eu queria."
+        ]
+      },
+      {
+        "form": "de encontro a",
+        "usage": "Contra; em choque com; em oposição a.",
+        "examples": [
+          "O carro foi de encontro ao poste.",
+          "A medida vai de encontro aos interesses dos alunos."
+        ]
+      }
+    ],
+    "tip": "\"Ao encontro\" abraça; \"de encontro\" bate."
+  },
+  {
+    "id": "demais-de-mais",
+    "title": "Demais ou de mais",
+    "category": "Palavras parecidas",
+    "summary": "\"Demais\" é muito; \"de mais\" é o contrário de \"de menos\".",
+    "explanation": "Junto, \"demais\" é advérbio de intensidade (muito, em excesso) ou significa \"os outros\". Separado, \"de mais\" opõe-se a \"de menos\" e costuma acompanhar um substantivo ou pronome.",
+    "rules": [
+      {
+        "form": "demais",
+        "usage": "Muito, em excesso; ou \"os outros\", \"os restantes\".",
+        "examples": [
+          "Você fala demais.",
+          "Os demais alunos já saíram."
+        ]
+      },
+      {
+        "form": "de mais",
+        "usage": "Contrário de \"de menos\"; aparece em \"nada de mais\".",
+        "examples": [
+          "Não vejo nada de mais nisso.",
+          "Recebi troco de mais."
+        ]
+      }
+    ],
+    "tip": "Troque por \"de menos\": se fizer sentido, escreva separado."
+  },
+  {
+    "id": "tampouco-tao-pouco",
+    "title": "Tampouco ou tão pouco",
+    "category": "Palavras parecidas",
+    "summary": "\"Tampouco\" é \"também não\"; \"tão pouco\" é \"muito pouco\".",
+    "explanation": "Junto, \"tampouco\" reforça uma negação: equivale a \"também não\" ou \"nem\". Separado, \"tão pouco\" indica pequena quantidade ou intensidade.",
+    "rules": [
+      {
+        "form": "tampouco",
+        "usage": "Também não; nem.",
+        "examples": [
+          "Não estudou, tampouco fez a lição.",
+          "Ele não ligou, tampouco escreveu."
+        ]
+      },
+      {
+        "form": "tão pouco",
+        "usage": "Muito pouco; em quantidade tão pequena.",
+        "examples": [
+          "Dormi tão pouco que estou exausto.",
+          "Nunca ganhei tão pouco."
+        ]
+      }
+    ],
+    "tip": "Se couber \"também não\", escreva junto: \"tampouco\"."
+  },
+  {
+    "id": "em-vez-ao-inves",
+    "title": "Em vez de ou ao invés de",
+    "category": "Palavras parecidas",
+    "summary": "\"Em vez de\" serve sempre; \"ao invés de\" só para opostos.",
+    "explanation": "\"Em vez de\" significa \"no lugar de\" e pode ser usado em qualquer troca. \"Ao invés de\" significa \"ao contrário de\" e, na norma-padrão, só cabe quando as ideias são opostas (subir/descer, rir/chorar).",
+    "rules": [
+      {
+        "form": "em vez de",
+        "usage": "No lugar de. Vale para qualquer substituição.",
+        "examples": [
+          "Em vez de suco, pedi água.",
+          "Fui de ônibus em vez de ir a pé."
+        ]
+      },
+      {
+        "form": "ao invés de",
+        "usage": "Ao contrário de. Só para ideias opostas.",
+        "examples": [
+          "Ao invés de subir, o elevador desceu.",
+          "Ao invés de rir, ela chorou."
+        ]
+      }
+    ],
+    "tip": "Na dúvida, use \"em vez de\": nunca está errado."
+  },
+  {
+    "id": "a-par-ao-par",
+    "title": "A par ou ao par",
+    "category": "Palavras parecidas",
+    "summary": "Estar \"a par\" é estar informado; \"ao par\" é coisa de câmbio.",
+    "explanation": "No dia a dia, quase sempre o certo é \"a par\": estar informado, ciente. \"Ao par\" é um termo de economia, usado quando dois valores ou moedas se equivalem.",
+    "rules": [
+      {
+        "form": "a par",
+        "usage": "Informado, ciente de algo.",
+        "examples": [
+          "Estou a par de tudo.",
+          "Mantenha-me a par das novidades."
+        ]
+      },
+      {
+        "form": "ao par",
+        "usage": "Em equivalência de valor (moedas, títulos).",
+        "examples": [
+          "O real já esteve ao par do dólar.",
+          "As ações foram vendidas ao par."
+        ]
+      }
+    ],
+    "tip": "Se a ideia é \"saber do assunto\", é sempre \"a par\"."
+  },
+  {
+    "id": "sessao-secao-cessao",
+    "title": "Sessão, seção e cessão",
+    "category": "Palavras parecidas",
+    "summary": "Um tempo, uma parte ou uma doação.",
+    "explanation": "Três palavras com o mesmo som. \"Sessão\" é o tempo que dura um evento. \"Seção\" é uma parte, divisão ou setor. \"Cessão\" é o ato de ceder.",
+    "rules": [
+      {
+        "form": "sessão",
+        "usage": "Período de uma reunião, espetáculo ou atividade.",
+        "examples": [
+          "A sessão de cinema começa às 20h.",
+          "A sessão da Câmara foi adiada."
+        ]
+      },
+      {
+        "form": "seção",
+        "usage": "Parte, divisão, setor, departamento.",
+        "examples": [
+          "A seção de frutas fica no fundo.",
+          "Leia a seção de esportes."
+        ]
+      },
+      {
+        "form": "cessão",
+        "usage": "Ato de ceder, de transferir algo a alguém.",
+        "examples": [
+          "Assinou a cessão dos direitos autorais.",
+          "A cessão do terreno foi aprovada."
+        ]
+      }
+    ],
+    "tip": "Sessão dura um tempo (sessenta minutos); seção é um setor; cessão vem de ceder."
+  },
+  {
+    "id": "conserto-concerto",
+    "title": "Conserto ou concerto",
+    "category": "Palavras parecidas",
+    "summary": "Com \"s\" se arruma; com \"c\" se ouve música.",
+    "explanation": "\"Conserto\" vem de consertar: reparar o que está quebrado. \"Concerto\" é uma apresentação musical (e também o verbo concertar, combinar).",
+    "rules": [
+      {
+        "form": "conserto",
+        "usage": "Reparo, reparação.",
+        "examples": [
+          "O conserto do carro ficou caro.",
+          "Essa TV não tem conserto."
+        ]
+      },
+      {
+        "form": "concerto",
+        "usage": "Apresentação musical; harmonia, acordo.",
+        "examples": [
+          "Assistimos a um concerto da orquestra.",
+          "O concerto de piano foi lindo."
+        ]
+      }
+    ],
+    "tip": "Conserto com \"s\" de \"serviço\"; concerto com \"c\" de \"canção\"."
+  },
+  {
+    "id": "cumprimento-comprimento",
+    "title": "Cumprimento ou comprimento",
+    "category": "Palavras parecidas",
+    "summary": "Com \"u\" se saúda e se cumpre; com \"o\" se mede.",
+    "explanation": "\"Cumprimento\" é uma saudação ou o ato de cumprir algo. \"Comprimento\" é a extensão, o tamanho de algo de uma ponta à outra.",
+    "rules": [
+      {
+        "form": "cumprimento",
+        "usage": "Saudação, felicitação; ato de cumprir.",
+        "examples": [
+          "Recebeu os cumprimentos da turma.",
+          "Exigimos o cumprimento do acordo."
+        ]
+      },
+      {
+        "form": "comprimento",
+        "usage": "Extensão, tamanho em linha.",
+        "examples": [
+          "A sala tem seis metros de comprimento.",
+          "Meça o comprimento da mesa."
+        ]
+      }
+    ],
+    "tip": "Comprimento é o que é comprido; cumprimento é o que se cumpre."
+  },
+  {
+    "id": "descricao-discricao",
+    "title": "Descrição ou discrição",
+    "category": "Palavras parecidas",
+    "summary": "Descrever com \"e\"; ser discreto com \"i\".",
+    "explanation": "\"Descrição\" é o ato de descrever, de contar como algo é. \"Discrição\" é a qualidade de quem é discreto, reservado.",
+    "rules": [
+      {
+        "form": "descrição",
+        "usage": "Ato de descrever; relato das características.",
+        "examples": [
+          "Fez uma descrição da casa.",
+          "Leia a descrição do produto."
+        ]
+      },
+      {
+        "form": "discrição",
+        "usage": "Qualidade de quem é discreto; reserva.",
+        "examples": [
+          "Agiu com discrição.",
+          "Peço discrição sobre esse assunto."
+        ]
+      }
+    ],
+    "tip": "Descrição vem de descrever; discrição vem de discreto."
+  },
+  {
+    "id": "ha-a",
+    "title": "Há ou a (indicando tempo)",
+    "category": "Tempo e lugar",
+    "summary": "\"Há\" para tempo que já passou; \"a\" para tempo futuro ou distância.",
+    "explanation": "\"Há\" é uma forma do verbo haver e, nas expressões de tempo, equivale a \"faz\". Já \"a\" é uma preposição e aparece quando se fala de algo que ainda vai acontecer ou de distância.",
+    "rules": [
+      {
+        "form": "há",
+        "usage": "Indica tempo decorrido (passado). Pode ser trocado por \"faz\". Também significa \"existe(m)\".",
+        "examples": [
+          "Moro aqui há dez anos.",
+          "Há muito tempo não nos vemos.",
+          "Há três vagas disponíveis."
+        ]
+      },
+      {
+        "form": "a",
+        "usage": "Indica tempo futuro ou distância. Não pode ser trocado por \"faz\".",
+        "examples": [
+          "A prova será daqui a duas semanas.",
+          "Estamos a poucos dias das férias.",
+          "A escola fica a dois quilômetros daqui."
+        ]
+      }
+    ],
+    "tip": "Troque por \"faz\": se der certo, é \"há\". Evite \"há dez anos atrás\": \"há\" já indica passado, então \"atrás\" é redundante."
+  },
+  {
+    "id": "onde-aonde",
+    "title": "Onde ou aonde",
+    "category": "Tempo e lugar",
+    "summary": "\"Onde\" indica lugar fixo; \"aonde\" indica movimento em direção a um lugar.",
+    "explanation": "\"Aonde\" é a junção da preposição \"a\" com \"onde\". Por isso só aparece com verbos que pedem essa preposição, ou seja, verbos que indicam deslocamento, como ir, chegar e levar.",
+    "rules": [
+      {
+        "form": "onde",
+        "usage": "Usado com verbos que indicam permanência: estar, morar, ficar, encontrar-se. Equivale a \"em que lugar\".",
+        "examples": [
+          "Onde você mora?",
+          "Não sei onde deixei as chaves.",
+          "A cidade onde nasci é pequena."
+        ]
+      },
+      {
+        "form": "aonde",
+        "usage": "Usado com verbos que indicam movimento: ir, chegar, levar, dirigir-se. Equivale a \"a que lugar\".",
+        "examples": [
+          "Aonde você vai com tanta pressa?",
+          "Não sei aonde esse caminho nos leva.",
+          "Aonde eles querem chegar?"
+        ]
+      }
+    ],
+    "tip": "Troque por \"para onde\": se fizer sentido, use \"aonde\". Se a troca natural for \"em que lugar\", use \"onde\"."
+  },
+  {
+    "id": "crase",
+    "title": "Crase: a ou à",
+    "category": "Acentuação",
+    "summary": "A crase marca a fusão da preposição \"a\" com o artigo feminino \"a\".",
+    "explanation": "O acento grave não é um enfeite: ele indica que dois \"a\" se juntaram. Para haver crase, é preciso que o termo anterior exija a preposição \"a\" e que o termo seguinte aceite o artigo feminino \"a\".",
+    "rules": [
+      {
+        "form": "à",
+        "usage": "Antes de palavra feminina, quando há preposição + artigo. Também em locuções femininas e na indicação de horas.",
+        "examples": [
+          "Fui à farmácia depois do trabalho.",
+          "Entreguei o relatório à diretora.",
+          "A reunião começa às nove horas.",
+          "Saiu às pressas e voltou à noite."
+        ]
+      },
+      {
+        "form": "a",
+        "usage": "Sem crase antes de palavra masculina, de verbo, de pronomes pessoais e na maioria dos pronomes indefinidos e de tratamento.",
+        "examples": [
+          "Fui a pé até o mercado.",
+          "Começou a chover de repente.",
+          "Entreguei o livro a ela.",
+          "Refiro-me a Vossa Senhoria."
+        ]
+      }
+    ],
+    "tip": "Troque a palavra feminina por uma masculina: se aparecer \"ao\", há crase. \"Fui ao mercado\" → \"Fui à farmácia\"."
+  },
+  {
+    "id": "oxitonas",
+    "title": "Acentuação das oxítonas",
+    "category": "Acentuação",
+    "summary": "Café, sofá, avô e também: quando a última sílaba ganha acento.",
+    "explanation": "Oxítonas são as palavras cuja sílaba mais forte é a última. Só levam acento as terminadas em a, e, o (seguidas ou não de s) e em em, ens.",
+    "rules": [
+      {
+        "form": "levam acento",
+        "usage": "Oxítonas terminadas em a(s), e(s), o(s), em, ens.",
+        "examples": [
+          "sofá, café, você, avó, avô",
+          "também, alguém, parabéns"
+        ]
+      },
+      {
+        "form": "não levam acento",
+        "usage": "Oxítonas terminadas em i(s), u(s) e em consoantes como l, r, z.",
+        "examples": [
+          "caqui, urubu, tatu, aqui",
+          "papel, amor, feliz"
+        ]
+      }
+    ],
+    "tip": "Terminou em i ou u depois de consoante? Não acentue: caqui, caju, urubu."
+  },
+  {
+    "id": "paroxitonas",
+    "title": "Acentuação das paroxítonas",
+    "category": "Acentuação",
+    "summary": "Fácil, açúcar e júri têm acento; item e jovem, não.",
+    "explanation": "Paroxítonas têm a penúltima sílaba mais forte. São a maioria das palavras e, por isso, a regra é ao contrário das oxítonas: NÃO se acentuam as terminadas em a, e, o, em. Acentuam-se as outras.",
+    "rules": [
+      {
+        "form": "levam acento",
+        "usage": "Paroxítonas terminadas em l, n, r, x, ps, i(s), us, um, ã(s), ão(s) e em ditongo.",
+        "examples": [
+          "fácil, hífen, açúcar, tórax, bíceps",
+          "júri, vírus, álbum, órfã, órgão, história"
+        ]
+      },
+      {
+        "form": "não levam acento",
+        "usage": "Paroxítonas terminadas em a(s), e(s), o(s), em, ens.",
+        "examples": [
+          "casa, mesa, livro, jovem",
+          "item, itens, hifens, nuvem"
+        ]
+      }
+    ],
+    "tip": "\"Item\" não tem acento: paroxítona terminada em \"em\"."
+  },
+  {
+    "id": "proparoxitonas",
+    "title": "Acentuação das proparoxítonas",
+    "category": "Acentuação",
+    "summary": "A regra mais fácil: todas têm acento.",
+    "explanation": "Proparoxítonas têm a antepenúltima sílaba mais forte: mé-di-co, lâm-pa-da. Não há exceção: todas levam acento gráfico.",
+    "rules": [
+      {
+        "form": "todas levam acento",
+        "usage": "Sílaba forte na antepenúltima posição.",
+        "examples": [
+          "médico, lâmpada, ônibus, pássaro",
+          "matemática, público, árvore, último"
+        ]
+      }
+    ],
+    "tip": "Se a força está na antepenúltima sílaba, pode acentuar sem medo."
+  },
+  {
+    "id": "acento-diferencial",
+    "title": "Pôr, pôde, têm e vêm",
+    "category": "Acentuação",
+    "summary": "Acentos que mudam o sentido ou o número do verbo.",
+    "explanation": "Alguns acentos existem só para diferenciar palavras. \"Pôr\" (verbo) se distingue de \"por\" (preposição); \"pôde\" (passado) de \"pode\" (presente); e \"têm\" e \"vêm\" marcam o plural de \"tem\" e \"vem\".",
+    "rules": [
+      {
+        "form": "pôr / por",
+        "usage": "\"Pôr\" é verbo (colocar); \"por\" é preposição.",
+        "examples": [
+          "Vou pôr a mesa.",
+          "Passei por aqui."
+        ]
+      },
+      {
+        "form": "pôde / pode",
+        "usage": "\"Pôde\" é passado; \"pode\" é presente.",
+        "examples": [
+          "Ontem ele não pôde vir.",
+          "Hoje ele pode vir."
+        ]
+      },
+      {
+        "form": "têm, vêm / tem, vem",
+        "usage": "Com acento no plural (eles); sem acento no singular (ele).",
+        "examples": [
+          "Ele tem um irmão; eles têm dois.",
+          "Ela vem hoje; elas vêm amanhã."
+        ]
+      }
+    ],
+    "tip": "Se der para trocar por \"colocar\", é \"pôr\" com acento."
+  },
+  {
+    "id": "acordo-ortografico",
+    "title": "O que mudou com o Acordo Ortográfico",
+    "category": "Acentuação",
+    "summary": "Ideia, voo e linguiça: acentos que deixaram de existir.",
+    "explanation": "O Acordo Ortográfico eliminou alguns acentos e o trema. Vale conhecer os casos mais comuns, porque a grafia antiga ainda aparece por aí.",
+    "rules": [
+      {
+        "form": "ei e oi abertos",
+        "usage": "Sem acento nas paroxítonas; o acento continua nas oxítonas.",
+        "examples": [
+          "ideia, assembleia, jiboia, heroico",
+          "herói, papéis, chapéu (continuam com acento)"
+        ]
+      },
+      {
+        "form": "oo e ee",
+        "usage": "Sem acento circunflexo.",
+        "examples": [
+          "voo, enjoo, perdoo",
+          "leem, veem, creem"
+        ]
+      },
+      {
+        "form": "trema",
+        "usage": "Deixou de existir em palavras portuguesas.",
+        "examples": [
+          "frequente, linguiça, tranquilo, cinquenta"
+        ]
+      }
+    ],
+    "tip": "\"Ideia\" perdeu o acento, mas \"herói\" não: o acento fica quando a sílaba forte é a última."
+  },
+  {
+    "id": "crase-casos",
+    "title": "Crase: horas e casos proibidos",
+    "category": "Acentuação",
+    "summary": "Às 7 horas tem crase; a você, não.",
+    "explanation": "Há crase antes de horas e em expressões femininas como \"às vezes\" e \"à noite\". Mas nunca antes de verbo, de palavra masculina, de pronomes como \"você\" e \"ela\", nem entre palavras repetidas.",
+    "rules": [
+      {
+        "form": "com crase",
+        "usage": "Antes de horas e em locuções femininas.",
+        "examples": [
+          "A aula começa às 7 horas.",
+          "Às vezes, estudo à noite."
+        ]
+      },
+      {
+        "form": "sem crase",
+        "usage": "Antes de verbo, de masculino, de pronomes pessoais e de tratamento, e entre palavras repetidas.",
+        "examples": [
+          "Começou a chover.",
+          "Entreguei a você. / Ficaram cara a cara."
+        ]
+      }
+    ],
+    "tip": "Antes de verbo nunca há crase: \"a partir\", \"a fazer\", \"a ajudar\"."
+  },
+  {
+    "id": "trafego-trafico",
+    "title": "Tráfego ou tráfico",
+    "category": "Sentidos diferentes",
+    "summary": "\"Tráfego\" é trânsito; \"tráfico\" é comércio ilegal.",
+    "explanation": "Uma letra muda tudo. \"Tráfego\" é o movimento de veículos, pessoas ou dados. \"Tráfico\" é o comércio ilegal.",
+    "rules": [
+      {
+        "form": "tráfego",
+        "usage": "Trânsito, fluxo, circulação.",
+        "examples": [
+          "O tráfego está intenso na avenida.",
+          "O tráfego aéreo foi interrompido."
+        ]
+      },
+      {
+        "form": "tráfico",
+        "usage": "Comércio ilegal.",
+        "examples": [
+          "A polícia combate o tráfico de drogas.",
+          "O tráfico de animais é crime."
+        ]
+      }
+    ],
+    "tip": "Tráfego com \"e\" de \"estrada\"; tráfico com \"i\" de \"ilegal\"."
+  },
+  {
+    "id": "ratificar-retificar",
+    "title": "Ratificar ou retificar",
+    "category": "Sentidos diferentes",
+    "summary": "\"Ratificar\" confirma; \"retificar\" corrige.",
+    "explanation": "São quase opostos. Quem ratifica confirma o que foi dito ou decidido. Quem retifica corrige um erro.",
+    "rules": [
+      {
+        "form": "ratificar",
+        "usage": "Confirmar, validar.",
+        "examples": [
+          "O diretor ratificou a decisão.",
+          "O país ratificou o acordo."
+        ]
+      },
+      {
+        "form": "retificar",
+        "usage": "Corrigir, emendar.",
+        "examples": [
+          "O jornal retificou a notícia.",
+          "Preciso retificar meu endereço."
+        ]
+      }
+    ],
+    "tip": "Retificar deixa reto o que estava torto: corrige."
+  },
+  {
+    "id": "eminente-iminente",
+    "title": "Eminente ou iminente",
+    "category": "Sentidos diferentes",
+    "summary": "\"Eminente\" é ilustre; \"iminente\" está para acontecer.",
+    "explanation": "\"Eminente\" qualifica quem é ilustre, importante, ou o que é elevado. \"Iminente\" é o que está prestes a acontecer.",
+    "rules": [
+      {
+        "form": "eminente",
+        "usage": "Ilustre, notável; elevado.",
+        "examples": [
+          "Um eminente professor deu a palestra.",
+          "É uma eminente escritora."
+        ]
+      },
+      {
+        "form": "iminente",
+        "usage": "Que está prestes a acontecer.",
+        "examples": [
+          "A chuva é iminente.",
+          "Há risco iminente de queda."
+        ]
+      }
+    ],
+    "tip": "Iminente com \"i\" de \"imediato\"."
+  },
+  {
+    "id": "mandado-mandato",
+    "title": "Mandado ou mandato",
+    "category": "Sentidos diferentes",
+    "summary": "\"Mandado\" é ordem; \"mandato\" é o tempo no cargo.",
+    "explanation": "\"Mandado\" é uma ordem, em geral de um juiz. \"Mandato\" é o poder dado a alguém por um período, como o de um político eleito.",
+    "rules": [
+      {
+        "form": "mandado",
+        "usage": "Ordem judicial ou administrativa.",
+        "examples": [
+          "O juiz expediu um mandado de prisão.",
+          "Chegaram com um mandado de busca."
+        ]
+      },
+      {
+        "form": "mandato",
+        "usage": "Período de exercício de um cargo; procuração.",
+        "examples": [
+          "O mandato do prefeito é de quatro anos.",
+          "Ela cumpre o segundo mandato."
+        ]
+      }
+    ],
+    "tip": "Mandado com \"d\" de \"ordem dada\"; mandato com \"t\" de \"tempo\"."
+  },
+  {
+    "id": "emigrar-imigrar",
+    "title": "Emigrar ou imigrar",
+    "category": "Sentidos diferentes",
+    "summary": "Quem emigra sai; quem imigra entra.",
+    "explanation": "A diferença está no ponto de vista. \"Emigrar\" é sair de um país para viver em outro. \"Imigrar\" é entrar em um país para viver nele. \"Migrar\" é simplesmente mudar de região.",
+    "rules": [
+      {
+        "form": "emigrar",
+        "usage": "Sair do país de origem. Quem sai é emigrante.",
+        "examples": [
+          "Muitos jovens emigraram do país.",
+          "Os emigrantes sentem saudade de casa."
+        ]
+      },
+      {
+        "form": "imigrar",
+        "usage": "Entrar em outro país para viver. Quem chega é imigrante.",
+        "examples": [
+          "O Brasil recebeu imigrantes japoneses.",
+          "Eles imigraram em 1950 e ficaram aqui."
+        ]
+      }
+    ],
+    "tip": "Emigrar com \"e\" de \"exterior\" (sair); imigrar com \"i\" de \"ingressar\" (entrar)."
+  },
+  {
+    "id": "censo-senso",
+    "title": "Censo ou senso",
+    "category": "Sentidos diferentes",
+    "summary": "\"Censo\" conta a população; \"senso\" é juízo.",
+    "explanation": "\"Censo\" é o levantamento de dados de uma população. \"Senso\" é a capacidade de julgar, sentir ou perceber: bom senso, senso de humor, senso crítico.",
+    "rules": [
+      {
+        "form": "censo",
+        "usage": "Recenseamento, contagem da população.",
+        "examples": [
+          "O censo mostrou que a cidade cresceu.",
+          "O IBGE realiza o censo."
+        ]
+      },
+      {
+        "form": "senso",
+        "usage": "Juízo, capacidade de avaliar ou sentir.",
+        "examples": [
+          "Tenha bom senso.",
+          "Ela tem senso de humor."
+        ]
+      }
+    ],
+    "tip": "Senso com \"s\" de \"sentir\"; censo com \"c\" de \"contar\"."
+  },
+  {
+    "id": "acento-assento",
+    "title": "Acento ou assento",
+    "category": "Sentidos diferentes",
+    "summary": "\"Acento\" vai na palavra; no \"assento\" a gente se senta.",
+    "explanation": "\"Acento\" é o sinal gráfico ou a força com que se pronuncia uma sílaba. \"Assento\" é o lugar onde se senta.",
+    "rules": [
+      {
+        "form": "acento",
+        "usage": "Sinal gráfico; tom, pronúncia.",
+        "examples": [
+          "\"Café\" tem acento agudo.",
+          "Faltou o acento em \"você\"."
+        ]
+      },
+      {
+        "form": "assento",
+        "usage": "Lugar para sentar; banco.",
+        "examples": [
+          "Escolhi o assento da janela.",
+          "Ceda o assento aos idosos."
+        ]
+      }
+    ],
+    "tip": "Assento com \"ss\" de \"sentar\"."
+  },
+  {
+    "id": "cacar-cassar",
+    "title": "Caçar ou cassar",
+    "category": "Sentidos diferentes",
+    "summary": "\"Caçar\" é perseguir; \"cassar\" é anular.",
+    "explanation": "\"Caçar\" é perseguir animais (ou procurar algo). \"Cassar\" é anular, tirar um direito, um mandato ou uma licença.",
+    "rules": [
+      {
+        "form": "caçar",
+        "usage": "Perseguir para capturar; procurar.",
+        "examples": [
+          "É proibido caçar na reserva.",
+          "O gato caça ratos."
+        ]
+      },
+      {
+        "form": "cassar",
+        "usage": "Anular, cancelar um direito ou cargo.",
+        "examples": [
+          "Cassaram o mandato do deputado.",
+          "Teve a carteira de motorista cassada."
+        ]
+      }
+    ],
+    "tip": "Cassar com \"ss\" tira direitos; caçar com \"ç\" vai atrás da caça."
+  },
+  {
+    "id": "taxar-tachar",
+    "title": "Taxar ou tachar",
+    "category": "Sentidos diferentes",
+    "summary": "\"Taxar\" cobra; \"tachar\" rotula.",
+    "explanation": "\"Taxar\" é cobrar taxa ou imposto, fixar um preço. \"Tachar\" é atribuir a alguém um defeito, pôr um rótulo negativo.",
+    "rules": [
+      {
+        "form": "taxar",
+        "usage": "Cobrar taxa ou imposto. O substantivo é \"taxa\".",
+        "examples": [
+          "O governo taxou os importados.",
+          "A taxa de entrega é alta."
+        ]
+      },
+      {
+        "form": "tachar",
+        "usage": "Rotular, acusar de um defeito.",
+        "examples": [
+          "Foi tachado de preguiçoso.",
+          "Não tache ninguém sem conhecer."
+        ]
+      }
+    ],
+    "tip": "Taxar lembra \"taxa\"; tachar lembra \"mancha\", um defeito apontado."
+  },
+  {
+    "id": "x-ch",
+    "title": "X ou CH",
+    "category": "Ortografia",
+    "summary": "Caixa, mexer, enxada... e encher. Quando usar cada um.",
+    "explanation": "O som é o mesmo, mas algumas regras ajudam. Usa-se X depois de ditongo, depois de \"en\" e de \"me\" no início da palavra, e em palavras de origem indígena ou africana. As exceções vêm de palavras que já tinham CH.",
+    "rules": [
+      {
+        "form": "x depois de ditongo",
+        "usage": "Depois de duas vogais juntas na mesma sílaba.",
+        "examples": [
+          "caixa, peixe, ameixa, faixa"
+        ]
+      },
+      {
+        "form": "x depois de \"en\" e \"me\"",
+        "usage": "No início da palavra. Exceções: encher (de cheio), encharcar (de charco), mecha.",
+        "examples": [
+          "enxada, enxame, enxurrada, enxugar",
+          "mexer, mexerica, México"
+        ]
+      },
+      {
+        "form": "ch",
+        "usage": "Em palavras derivadas de outras com CH e em muitas de origem latina.",
+        "examples": [
+          "encher (cheio), enchente, encharcar",
+          "chuva, chave, bicho, mochila"
+        ]
+      }
+    ],
+    "tip": "Na dúvida com \"en\", pense na palavra de origem: \"encher\" vem de \"cheio\"."
+  },
+  {
+    "id": "s-z",
+    "title": "S ou Z",
+    "category": "Ortografia",
+    "summary": "Portuguesa, beleza, analisar, finalizar.",
+    "explanation": "Entre vogais, S e Z têm o mesmo som. A terminação e a palavra de origem indicam qual usar.",
+    "rules": [
+      {
+        "form": "-ês, -esa",
+        "usage": "Origem, nacionalidade ou título.",
+        "examples": [
+          "português, portuguesa, camponês, princesa"
+        ]
+      },
+      {
+        "form": "-ez, -eza",
+        "usage": "Substantivos que vêm de adjetivos.",
+        "examples": [
+          "belo → beleza; tímido → timidez; rico → riqueza"
+        ]
+      },
+      {
+        "form": "-isar ou -izar",
+        "usage": "-isar quando a palavra de origem já tem S; -izar nos outros casos.",
+        "examples": [
+          "análise → analisar; pesquisa → pesquisar",
+          "final → finalizar; real → realizar"
+        ]
+      }
+    ],
+    "tip": "Olhe a palavra de origem: se ela já tem S, o S continua."
+  },
+  {
+    "id": "g-j",
+    "title": "G ou J",
+    "category": "Ortografia",
+    "summary": "Garagem, relógio, jeito, gorjeta.",
+    "explanation": "Antes de E e I, G e J soam iguais. Algumas terminações pedem G; palavras de origem tupi ou africana e os verbos em -jar pedem J.",
+    "rules": [
+      {
+        "form": "g",
+        "usage": "Nas terminações -agem, -igem, -ugem e -ágio, -égio, -ígio, -ógio, -úgio.",
+        "examples": [
+          "garagem, origem, ferrugem",
+          "estágio, colégio, relógio, refúgio"
+        ]
+      },
+      {
+        "form": "j",
+        "usage": "Em palavras de origem tupi ou africana e nas formas dos verbos em -jar.",
+        "examples": [
+          "jiboia, pajé, canjica, jiló",
+          "viajar → viajei; arranjar → arranjei"
+        ]
+      },
+      {
+        "form": "vale decorar",
+        "usage": "Algumas palavras muito usadas.",
+        "examples": [
+          "jeito, gorjeta, laje, majestade",
+          "tigela, gengiva, gesso, monge"
+        ]
+      }
+    ],
+    "tip": "Substantivo terminado em -agem é com G: viagem, coragem, mensagem."
+  },
+  {
+    "id": "c-cedilha-ss",
+    "title": "Ç, S ou SS",
+    "category": "Ortografia",
+    "summary": "Exceção, extensão, agressão, atenção.",
+    "explanation": "O som de \"s\" pode ser escrito de várias formas. Em muitos substantivos, o verbo de origem indica a grafia.",
+    "rules": [
+      {
+        "form": "-nsão",
+        "usage": "Substantivos de verbos terminados em -nder e -ndir.",
+        "examples": [
+          "pretender → pretensão; expandir → expansão",
+          "estender → extensão; suspender → suspensão"
+        ]
+      },
+      {
+        "form": "-ssão",
+        "usage": "Substantivos de verbos em -ceder, -gredir, -primir, -tir.",
+        "examples": [
+          "conceder → concessão; agredir → agressão",
+          "imprimir → impressão; discutir → discussão"
+        ]
+      },
+      {
+        "form": "-ção",
+        "usage": "Substantivos de verbos em -ter e de palavras com T.",
+        "examples": [
+          "reter → retenção; obter → obtenção",
+          "atento → atenção; exceto → exceção"
+        ]
+      }
+    ],
+    "tip": "\"Exceção\" vem de \"exceto\" (com T), por isso é com Ç. Já \"excesso\" é com SS."
+  },
+  {
+    "id": "viagem-viajem",
+    "title": "Viagem ou viajem",
+    "category": "Ortografia",
+    "summary": "\"Viagem\" é o passeio; \"viajem\" é o verbo.",
+    "explanation": "As duas formas existem. \"Viagem\", com G, é o substantivo. \"Viajem\", com J, é o verbo viajar no presente do subjuntivo ou no imperativo (que eles viajem; viajem!).",
+    "rules": [
+      {
+        "form": "viagem",
+        "usage": "Substantivo: o ato de viajar. Vem com artigo ou adjetivo.",
+        "examples": [
+          "A viagem foi longa.",
+          "Fizemos uma viagem inesquecível."
+        ]
+      },
+      {
+        "form": "viajem",
+        "usage": "Verbo viajar: \"que eles viajem\", \"talvez viajem\".",
+        "examples": [
+          "Espero que eles viajem bem.",
+          "Viajem com cuidado!"
+        ]
+      }
+    ],
+    "tip": "Se der para pôr \"a\" ou \"uma\" antes, é o substantivo: \"viagem\"."
+  },
+  {
+    "id": "hifen-prefixos",
+    "title": "Hífen com prefixos",
+    "category": "Ortografia",
+    "summary": "Micro-ondas tem hífen; autoescola, não.",
+    "explanation": "Depois do Acordo Ortográfico, a regra geral ficou simples: vogais iguais se separam com hífen, vogais diferentes se juntam. Antes de H, sempre há hífen. E, se o prefixo termina em vogal e a palavra começa com R ou S, a consoante dobra.",
+    "rules": [
+      {
+        "form": "com hífen",
+        "usage": "Prefixo terminado na mesma letra que inicia a palavra, ou palavra iniciada por H.",
+        "examples": [
+          "micro-ondas, anti-inflamatório, inter-regional",
+          "super-homem, anti-higiênico"
+        ]
+      },
+      {
+        "form": "sem hífen",
+        "usage": "Prefixo terminado em vogal diferente da que inicia a palavra.",
+        "examples": [
+          "autoescola, infraestrutura, semiaberto"
+        ]
+      },
+      {
+        "form": "dobra o R ou o S",
+        "usage": "Prefixo terminado em vogal + palavra iniciada por R ou S.",
+        "examples": [
+          "antissocial, minissaia, contrarregra, ultrassom"
+        ]
+      }
+    ],
+    "tip": "Letras iguais se repelem (hífen); letras diferentes se atraem (junto)."
+  },
+  {
+    "id": "am-ao",
+    "title": "Falaram ou falarão",
+    "category": "Verbos e concordância",
+    "summary": "-am para o passado; -ão para o futuro.",
+    "explanation": "A diferença está na sílaba forte. Em \"falaram\", a força está em \"la\": é passado. Em \"falarão\", a força está em \"rão\": é futuro.",
+    "rules": [
+      {
+        "form": "-am",
+        "usage": "Passado (ou presente): sílaba forte antes do final.",
+        "examples": [
+          "Ontem eles chegaram cedo.",
+          "Eles cantam bem."
+        ]
+      },
+      {
+        "form": "-ão",
+        "usage": "Futuro: sílaba forte no final.",
+        "examples": [
+          "Amanhã eles chegarão cedo.",
+          "As aulas começarão em março."
+        ]
+      }
+    ],
+    "tip": "Procure a palavra de tempo: \"ontem\" pede -am; \"amanhã\" pede -ão."
+  },
+  {
+    "id": "ver-vir",
+    "title": "Quando eu vir ou quando eu ver",
+    "category": "Verbos e concordância",
+    "summary": "No futuro, \"ver\" vira \"vir\" e \"vir\" vira \"vier\".",
+    "explanation": "Depois de \"quando\" e \"se\", falando do futuro, os verbos mudam de forma. O verbo VER fica \"vir\" (quando eu vir você). O verbo VIR fica \"vier\" (quando eu vier aqui).",
+    "rules": [
+      {
+        "form": "ver → vir",
+        "usage": "Futuro do subjuntivo de ver: vir, vires, vir, virmos, virem.",
+        "examples": [
+          "Quando você vir o Pedro, avise.",
+          "Se eles virem o filme, vão gostar."
+        ]
+      },
+      {
+        "form": "vir → vier",
+        "usage": "Futuro do subjuntivo de vir: vier, vieres, vier, viermos, vierem.",
+        "examples": [
+          "Quando ela vier, faremos um bolo.",
+          "Se vocês vierem cedo, ajudem."
+        ]
+      }
+    ],
+    "tip": "Enxergar no futuro é \"vir\"; chegar no futuro é \"vier\"."
+  },
+  {
+    "id": "haver-fazer",
+    "title": "Houve ou houveram, faz ou fazem",
+    "category": "Verbos e concordância",
+    "summary": "No sentido de existir e de tempo, o verbo fica no singular.",
+    "explanation": "O verbo HAVER, quando significa existir ou acontecer, não tem sujeito e fica sempre no singular. O mesmo vale para FAZER quando indica tempo decorrido.",
+    "rules": [
+      {
+        "form": "haver = existir, acontecer",
+        "usage": "Sempre no singular, mesmo com o que vem depois no plural.",
+        "examples": [
+          "Houve muitos problemas.",
+          "Havia vinte pessoas na fila."
+        ]
+      },
+      {
+        "form": "fazer indicando tempo",
+        "usage": "Sempre no singular.",
+        "examples": [
+          "Faz dois anos que não viajo.",
+          "Fazia meses que não chovia."
+        ]
+      },
+      {
+        "form": "verbo auxiliar",
+        "usage": "O auxiliar também fica no singular.",
+        "examples": [
+          "Deve haver outras saídas.",
+          "Vai fazer cinco anos que moro aqui."
+        ]
+      }
+    ],
+    "tip": "Já \"existir\" varia normalmente: \"existem problemas\", mas \"há problemas\"."
+  },
+  {
+    "id": "meio-meia-menos",
+    "title": "Meio, meia e menos",
+    "category": "Verbos e concordância",
+    "summary": "\"Meio cansada\", \"meia xícara\" e nunca \"menas\".",
+    "explanation": "\"Meio\" pode ser advérbio (um pouco) e, nesse caso, não varia: ela está meio cansada. Quando significa metade, concorda: meia xícara, meio copo. Já \"menos\" nunca varia: \"menas\" não existe.",
+    "rules": [
+      {
+        "form": "meio = um pouco",
+        "usage": "Advérbio: invariável.",
+        "examples": [
+          "Ela está meio cansada.",
+          "A porta ficou meio aberta."
+        ]
+      },
+      {
+        "form": "meio, meia = metade",
+        "usage": "Concorda com a palavra a que se refere.",
+        "examples": [
+          "Bebi meia garrafa de água.",
+          "É meio-dia e meia (meia hora)."
+        ]
+      },
+      {
+        "form": "menos",
+        "usage": "Invariável, sempre.",
+        "examples": [
+          "Há menos pessoas hoje.",
+          "Coloque menos água."
+        ]
+      }
+    ],
+    "tip": "Troque por \"um pouco\": se der certo, é \"meio\", sem variar."
+  },
+  {
+    "id": "concordancia-nominal",
+    "title": "Obrigado, anexo e é proibido",
+    "category": "Verbos e concordância",
+    "summary": "Palavras que concordam com quem fala ou com o que acompanham.",
+    "explanation": "\"Obrigado\" concorda com quem agradece. \"Anexo\" e \"mesmo\" concordam com o nome a que se referem. Já \"é proibido\" só varia quando o nome vem com artigo.",
+    "rules": [
+      {
+        "form": "obrigado, obrigada",
+        "usage": "Concorda com quem fala.",
+        "examples": [
+          "Ele disse: obrigado.",
+          "Ela disse: obrigada."
+        ]
+      },
+      {
+        "form": "anexo, mesmo",
+        "usage": "Concordam com o nome a que se referem.",
+        "examples": [
+          "Seguem anexas as fotos.",
+          "Ela mesma fez o bolo."
+        ]
+      },
+      {
+        "form": "é proibido",
+        "usage": "Sem artigo, não varia; com artigo, concorda.",
+        "examples": [
+          "É proibido entrada.",
+          "É proibida a entrada."
+        ]
+      }
+    ],
+    "tip": "Com artigo, concorda: \"é proibida A entrada\". Sem artigo, fica \"é proibido entrada\"."
+  },
+  {
+    "id": "mim-eu",
+    "title": "Para mim ou para eu",
+    "category": "Pronomes",
+    "summary": "\"Mim\" não faz nada: quem faz é \"eu\".",
+    "explanation": "Antes de um verbo no infinitivo, quem pratica a ação é \"eu\": para eu fazer, para eu ler. No fim da ideia, sem verbo depois, usa-se \"mim\": isso é para mim. E, depois de \"entre\", também: entre mim e você.",
+    "rules": [
+      {
+        "form": "para eu + verbo",
+        "usage": "\"Eu\" é o sujeito do verbo que vem depois.",
+        "examples": [
+          "Traga o livro para eu ler.",
+          "Ela pediu para eu esperar."
+        ]
+      },
+      {
+        "form": "para mim",
+        "usage": "Sem verbo depois, ou quando indica opinião.",
+        "examples": [
+          "Este presente é para mim.",
+          "Para mim, o filme é ótimo."
+        ]
+      },
+      {
+        "form": "entre mim e...",
+        "usage": "Depois de preposição, usa-se \"mim\".",
+        "examples": [
+          "Entre mim e você não há segredos."
+        ]
+      }
+    ],
+    "tip": "Tem verbo logo depois e sou eu quem faz? Então é \"para eu\"."
+  },
+  {
+    "id": "este-esse-aquele",
+    "title": "Este, esse ou aquele",
+    "category": "Pronomes",
+    "summary": "Perto de mim, perto de você ou longe dos dois.",
+    "explanation": "Os demonstrativos situam as coisas no espaço e no texto. \"Este\" é o que está perto de quem fala ou o que ainda vai ser dito. \"Esse\" é o que está perto de quem ouve ou o que já foi dito. \"Aquele\" está longe dos dois.",
+    "rules": [
+      {
+        "form": "este, esta, isto",
+        "usage": "Perto de quem fala; o que será dito a seguir.",
+        "examples": [
+          "Esta caneta aqui é minha.",
+          "O recado é este: estudem."
+        ]
+      },
+      {
+        "form": "esse, essa, isso",
+        "usage": "Perto de quem ouve; o que já foi dito.",
+        "examples": [
+          "Esse livro aí é seu?",
+          "Estudar todo dia: esse é o segredo."
+        ]
+      },
+      {
+        "form": "aquele, aquela, aquilo",
+        "usage": "Longe de quem fala e de quem ouve.",
+        "examples": [
+          "Aquele prédio lá é a escola."
+        ]
+      }
+    ],
+    "tip": "Este = aqui comigo; esse = aí com você; aquele = lá longe."
+  }
+]

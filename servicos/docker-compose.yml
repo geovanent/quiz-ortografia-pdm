@@ -1,0 +1,125 @@
+# QuizOrtografia: um serviço por container, divididos por responsabilidade.
+#
+#   postgres  banco de dados
+#   content   tópicos e política de privacidade (cria e popula o banco)
+#   auth      cadastro, login e conta
+#   quiz      perguntas, respostas, dicas e chefões
+#   progress  progresso, favoritos e histórico
+#   shop      loja, baús, desbloqueios
+#   ranking   ranking, turmas e perfis públicos
+#   gateway   nginx: único endereço que o app conhece (porta 3333)
+#
+#   docker compose up --build
+#
+# Para trocar as senhas, copie .env.example para .env e edite.
+x-service: &service
+  restart: unless-stopped
+  environment:
+    DATABASE_URL: postgres://${POSTGRES_USER:-quiz}:${POSTGRES_PASSWORD:-quiz}@postgres:5432/${POSTGRES_DB:-quiz}
+    JWT_SECRET: ${JWT_SECRET:-troque-este-segredo}
+    PORT: 3000
+  healthcheck:
+    test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/health"]
+    interval: 3s
+    timeout: 3s
+    retries: 30
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-quiz}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-quiz}
+      POSTGRES_DB: ${POSTGRES_DB:-quiz}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-quiz} -d ${POSTGRES_DB:-quiz}"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  content:
+    <<: *service
+    build:
+      context: ./api
+      args:
+        SERVICE: content
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  auth:
+    <<: *service
+    build:
+      context: ./api
+      args:
+        SERVICE: auth
+    depends_on:
+      content:
+        condition: service_healthy
+
+  quiz:
+    <<: *service
+    build:
+      context: ./api
+      args:
+        SERVICE: quiz
+    depends_on:
+      content:
+        condition: service_healthy
+
+  progress:
+    <<: *service
+    build:
+      context: ./api
+      args:
+        SERVICE: progress
+    depends_on:
+      content:
+        condition: service_healthy
+
+  shop:
+    <<: *service
+    build:
+      context: ./api
+      args:
+        SERVICE: shop
+    depends_on:
+      content:
+        condition: service_healthy
+
+  ranking:
+    <<: *service
+    build:
+      context: ./api
+      args:
+        SERVICE: ranking
+    depends_on:
+      content:
+        condition: service_healthy
+
+  gateway:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    volumes:
+      - ./gateway/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    ports:
+      - "${API_PORT:-3333}:80"
+    depends_on:
+      content:
+        condition: service_healthy
+      auth:
+        condition: service_healthy
+      quiz:
+        condition: service_healthy
+      progress:
+        condition: service_healthy
+      shop:
+        condition: service_healthy
+      ranking:
+        condition: service_healthy
+
+volumes:
+  pgdata:

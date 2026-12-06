@@ -1,0 +1,1107 @@
+{
+  "_comment": "Dados simulados do banco para a demonstração estática. Datas são relativas ao primeiro uso do app: daysAgo (dias atrás) e hour (hora, no fuso America/Bahia). Mude \"version\" para forçar o app a recarregar este arquivo. Todas as senhas são \"demo\".",
+  "version": 1,
+  "users": [
+    {
+      "name": "Demo",
+      "email": "demo@quiz.dev",
+      "password": "demo",
+      "avatar": "clarice",
+      "classCode": "TURMA1",
+      "privacyAccepted": true,
+      "createdDaysAgo": 5
+    },
+    {
+      "name": "Ana Lima",
+      "email": "ana.lima@exemplo.com",
+      "password": "demo",
+      "avatar": "cecilia",
+      "classCode": "TURMA1",
+      "privacyAccepted": true
+    },
+    {
+      "name": "Bruno Costa",
+      "email": "bruno.costa@exemplo.com",
+      "password": "demo",
+      "avatar": "graciliano",
+      "classCode": "TURMA1",
+      "privacyAccepted": true
+    },
+    {
+      "name": "Carla Mendes",
+      "email": "carla.mendes@exemplo.com",
+      "password": "demo",
+      "avatar": "clarice",
+      "classCode": "TURMA1",
+      "privacyAccepted": true
+    },
+    {
+      "name": "Diego Rocha",
+      "email": "diego.rocha@exemplo.com",
+      "password": "demo",
+      "avatar": "verissimo",
+      "privacyAccepted": true
+    },
+    {
+      "name": "Elisa Prado",
+      "email": "elisa.prado@exemplo.com",
+      "password": "demo",
+      "avatar": "clarice",
+      "privacyAccepted": true
+    },
+    {
+      "name": "Felipe Nunes",
+      "email": "felipe.nunes@exemplo.com",
+      "password": "demo",
+      "avatar": "graciliano",
+      "classCode": "TURMA1",
+      "privacyAccepted": true
+    },
+    {
+      "name": "Gabi Torres",
+      "email": "gabi.torres@exemplo.com",
+      "password": "demo",
+      "avatar": "cecilia",
+      "privacyAccepted": true
+    }
+  ],
+  "userData": {
+    "demo@quiz.dev": {
+      "favorites": [
+        "porques",
+        "crase"
+      ],
+      "wallet": {
+        "yellow": 180,
+        "blue": 14,
+        "golden": 3
+      },
+      "shields": [],
+      "extraHearts": 1,
+      "chests": {
+        "common": 1,
+        "rare": 0
+      },
+      "history": [
+        {
+          "topicId": "porques",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 18
+        },
+        {
+          "topicId": "mas-mais",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 19
+        },
+        {
+          "topicId": "mal-mau",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 18
+        },
+        {
+          "topicId": "a-gente-agente",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 19
+        },
+        {
+          "topicId": "tras-traz",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 18
+        },
+        {
+          "topicId": "senao-se-nao",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 19
+        }
+      ]
+    },
+    "ana.lima@exemplo.com": {
+      "equipped": {
+        "frame": "ouro",
+        "title": "Lenda Viva"
+      },
+      "ownedItems": [
+        "moldura:ouro",
+        "titulo:lenda-viva"
+      ],
+      "history": [
+        {
+          "topicId": "a-gente-agente",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 6,
+          "hour": 10.24
+        },
+        {
+          "topicId": "tras-traz",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 6,
+          "hour": 11.89
+        },
+        {
+          "topicId": "mas-mais",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 6,
+          "hour": 14.29
+        },
+        {
+          "topicId": "porques",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 6,
+          "hour": 17.82
+        },
+        {
+          "topicId": "mal-mau",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 6,
+          "hour": 20.17
+        },
+        {
+          "topicId": "ao-encontro-de-encontro",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 5,
+          "hour": 8.61
+        },
+        {
+          "topicId": "demais-de-mais",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 5,
+          "hour": 9.75
+        },
+        {
+          "topicId": "acerca-cerca",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 5,
+          "hour": 12.82
+        },
+        {
+          "topicId": "afim-a-fim",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 5,
+          "hour": 13.32
+        },
+        {
+          "topicId": "senao-se-nao",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 5,
+          "hour": 18.69
+        },
+        {
+          "topicId": "tampouco-tao-pouco",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 4,
+          "hour": 15.73
+        },
+        {
+          "topicId": "em-vez-ao-inves",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 20.4
+        },
+        {
+          "topicId": "a-par-ao-par",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 10.69
+        },
+        {
+          "topicId": "ha-a",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 12.97
+        },
+        {
+          "topicId": "cumprimento-comprimento",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 13.32
+        },
+        {
+          "topicId": "sessao-secao-cessao",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 17.26
+        },
+        {
+          "topicId": "descricao-discricao",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 19.68
+        },
+        {
+          "topicId": "conserto-concerto",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 21.79
+        },
+        {
+          "topicId": "chefao:palavras-parecidas",
+          "score": 9,
+          "total": 10,
+          "daysAgo": 2,
+          "hour": 23
+        },
+        {
+          "topicId": "crase",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 9.0
+        },
+        {
+          "topicId": "acento-diferencial",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 11.07
+        },
+        {
+          "topicId": "paroxitonas",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 14.47
+        },
+        {
+          "topicId": "oxitonas",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 15.48
+        },
+        {
+          "topicId": "onde-aonde",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 17.83
+        },
+        {
+          "topicId": "acordo-ortografico",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 18.76
+        },
+        {
+          "topicId": "crase-casos",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 19.51
+        },
+        {
+          "topicId": "proparoxitonas",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 20.96
+        },
+        {
+          "topicId": "chefao:tempo-e-lugar",
+          "score": 9,
+          "total": 10,
+          "daysAgo": 1,
+          "hour": 23
+        },
+        {
+          "topicId": "chefao:acentuacao",
+          "score": 9,
+          "total": 10,
+          "daysAgo": 1,
+          "hour": 23
+        }
+      ]
+    },
+    "bruno.costa@exemplo.com": {
+      "equipped": {
+        "frame": "prata"
+      },
+      "ownedItems": [
+        "moldura:prata"
+      ],
+      "history": [
+        {
+          "topicId": "a-gente-agente",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 6,
+          "hour": 10.14
+        },
+        {
+          "topicId": "mas-mais",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 6,
+          "hour": 11.07
+        },
+        {
+          "topicId": "mal-mau",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 6,
+          "hour": 14.91
+        },
+        {
+          "topicId": "porques",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 6,
+          "hour": 20.57
+        },
+        {
+          "topicId": "senao-se-nao",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 5,
+          "hour": 13.39
+        },
+        {
+          "topicId": "afim-a-fim",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 5,
+          "hour": 14.55
+        },
+        {
+          "topicId": "tras-traz",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 5,
+          "hour": 17.53
+        },
+        {
+          "topicId": "acerca-cerca",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 4,
+          "hour": 15.75
+        },
+        {
+          "topicId": "ao-encontro-de-encontro",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 4,
+          "hour": 18.09
+        },
+        {
+          "topicId": "demais-de-mais",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 4,
+          "hour": 18.51
+        },
+        {
+          "topicId": "tampouco-tao-pouco",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 9.56
+        },
+        {
+          "topicId": "a-par-ao-par",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 11.69
+        },
+        {
+          "topicId": "em-vez-ao-inves",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 14.35
+        },
+        {
+          "topicId": "descricao-discricao",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 10.26
+        },
+        {
+          "topicId": "sessao-secao-cessao",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 10.5
+        },
+        {
+          "topicId": "cumprimento-comprimento",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 10.78
+        },
+        {
+          "topicId": "conserto-concerto",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 12.18
+        },
+        {
+          "topicId": "ha-a",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 20.86
+        },
+        {
+          "topicId": "chefao:palavras-parecidas",
+          "score": 8,
+          "total": 10,
+          "daysAgo": 2,
+          "hour": 23
+        },
+        {
+          "topicId": "onde-aonde",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 14.84
+        },
+        {
+          "topicId": "chefao:tempo-e-lugar",
+          "score": 9,
+          "total": 10,
+          "daysAgo": 1,
+          "hour": 23
+        }
+      ]
+    },
+    "carla.mendes@exemplo.com": {
+      "history": [
+        {
+          "topicId": "porques",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 5,
+          "hour": 10.31
+        },
+        {
+          "topicId": "mas-mais",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 5,
+          "hour": 13.92
+        },
+        {
+          "topicId": "mal-mau",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 4,
+          "hour": 15.55
+        },
+        {
+          "topicId": "a-gente-agente",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 17.98
+        },
+        {
+          "topicId": "acerca-cerca",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 8.29
+        },
+        {
+          "topicId": "afim-a-fim",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 11.47
+        },
+        {
+          "topicId": "tras-traz",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 17.4
+        },
+        {
+          "topicId": "senao-se-nao",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 20.59
+        },
+        {
+          "topicId": "ao-encontro-de-encontro",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 11.08
+        },
+        {
+          "topicId": "em-vez-ao-inves",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 15.2
+        },
+        {
+          "topicId": "demais-de-mais",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 16.84
+        },
+        {
+          "topicId": "tampouco-tao-pouco",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 20.68
+        }
+      ]
+    },
+    "diego.rocha@exemplo.com": {
+      "equipped": {
+        "frame": "bronze"
+      },
+      "ownedItems": [
+        "moldura:bronze",
+        "avatar:verissimo"
+      ],
+      "history": [
+        {
+          "topicId": "mas-mais",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 19,
+          "hour": 20.06
+        },
+        {
+          "topicId": "porques",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 19,
+          "hour": 20.93
+        },
+        {
+          "topicId": "mal-mau",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 18,
+          "hour": 8.71
+        },
+        {
+          "topicId": "a-gente-agente",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 18,
+          "hour": 21.57
+        },
+        {
+          "topicId": "afim-a-fim",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 16,
+          "hour": 8.82
+        },
+        {
+          "topicId": "tras-traz",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 16,
+          "hour": 10.33
+        },
+        {
+          "topicId": "senao-se-nao",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 16,
+          "hour": 10.99
+        },
+        {
+          "topicId": "demais-de-mais",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 15,
+          "hour": 13.92
+        },
+        {
+          "topicId": "ao-encontro-de-encontro",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 15,
+          "hour": 18.98
+        },
+        {
+          "topicId": "acerca-cerca",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 15,
+          "hour": 21.79
+        },
+        {
+          "topicId": "a-par-ao-par",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 14,
+          "hour": 8.82
+        },
+        {
+          "topicId": "em-vez-ao-inves",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 14,
+          "hour": 10.66
+        },
+        {
+          "topicId": "conserto-concerto",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 14,
+          "hour": 16.18
+        },
+        {
+          "topicId": "tampouco-tao-pouco",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 14,
+          "hour": 17.27
+        },
+        {
+          "topicId": "sessao-secao-cessao",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 14,
+          "hour": 18.47
+        },
+        {
+          "topicId": "cumprimento-comprimento",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 13,
+          "hour": 19.94
+        },
+        {
+          "topicId": "descricao-discricao",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 12,
+          "hour": 21.45
+        },
+        {
+          "topicId": "chefao:palavras-parecidas",
+          "score": 10,
+          "total": 10,
+          "daysAgo": 12,
+          "hour": 23
+        },
+        {
+          "topicId": "ha-a",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 11,
+          "hour": 10.6
+        },
+        {
+          "topicId": "crase",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 9,
+          "hour": 9.68
+        },
+        {
+          "topicId": "onde-aonde",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 9,
+          "hour": 17.45
+        },
+        {
+          "topicId": "chefao:tempo-e-lugar",
+          "score": 10,
+          "total": 10,
+          "daysAgo": 9,
+          "hour": 23
+        },
+        {
+          "topicId": "paroxitonas",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 8,
+          "hour": 9.15
+        },
+        {
+          "topicId": "oxitonas",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 8,
+          "hour": 16.1
+        },
+        {
+          "topicId": "crase-casos",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 7,
+          "hour": 9.83
+        },
+        {
+          "topicId": "acento-diferencial",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 7,
+          "hour": 11.65
+        },
+        {
+          "topicId": "acordo-ortografico",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 7,
+          "hour": 12.4
+        },
+        {
+          "topicId": "proparoxitonas",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 7,
+          "hour": 15.91
+        },
+        {
+          "topicId": "chefao:acentuacao",
+          "score": 8,
+          "total": 10,
+          "daysAgo": 7,
+          "hour": 23
+        },
+        {
+          "topicId": "trafego-trafico",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 6,
+          "hour": 14.4
+        },
+        {
+          "topicId": "ratificar-retificar",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 5,
+          "hour": 8.13
+        },
+        {
+          "topicId": "eminente-iminente",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 5,
+          "hour": 15.88
+        },
+        {
+          "topicId": "censo-senso",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 4,
+          "hour": 8.96
+        },
+        {
+          "topicId": "emigrar-imigrar",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 4,
+          "hour": 9.85
+        },
+        {
+          "topicId": "acento-assento",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 4,
+          "hour": 11.99
+        },
+        {
+          "topicId": "mandado-mandato",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 4,
+          "hour": 15.53
+        },
+        {
+          "topicId": "cacar-cassar",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 15.61
+        },
+        {
+          "topicId": "taxar-tachar",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 21.77
+        },
+        {
+          "topicId": "chefao:sentidos-diferentes",
+          "score": 10,
+          "total": 10,
+          "daysAgo": 2,
+          "hour": 23
+        }
+      ]
+    },
+    "elisa.prado@exemplo.com": {
+      "history": [
+        {
+          "topicId": "porques",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 12.8
+        },
+        {
+          "topicId": "mas-mais",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 15.08
+        },
+        {
+          "topicId": "a-gente-agente",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 16.88
+        },
+        {
+          "topicId": "mal-mau",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 20.71
+        },
+        {
+          "topicId": "tras-traz",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 8.05
+        },
+        {
+          "topicId": "senao-se-nao",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 21.72
+        },
+        {
+          "topicId": "acerca-cerca",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 8.14
+        },
+        {
+          "topicId": "afim-a-fim",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 14.19
+        },
+        {
+          "topicId": "ao-encontro-de-encontro",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 20.36
+        }
+      ]
+    },
+    "felipe.nunes@exemplo.com": {
+      "history": [
+        {
+          "topicId": "porques",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 14.02
+        },
+        {
+          "topicId": "mas-mais",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 13.11
+        },
+        {
+          "topicId": "a-gente-agente",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 11.49
+        },
+        {
+          "topicId": "mal-mau",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 20.58
+        }
+      ]
+    },
+    "gabi.torres@exemplo.com": {
+      "ownedItems": [
+        "avatar:cecilia"
+      ],
+      "history": [
+        {
+          "topicId": "porques",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 12,
+          "hour": 11.74
+        },
+        {
+          "topicId": "mas-mais",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 12,
+          "hour": 13.36
+        },
+        {
+          "topicId": "mal-mau",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 11,
+          "hour": 14.59
+        },
+        {
+          "topicId": "a-gente-agente",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 10,
+          "hour": 20.86
+        },
+        {
+          "topicId": "tras-traz",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 9,
+          "hour": 19.49
+        },
+        {
+          "topicId": "senao-se-nao",
+          "score": 3,
+          "total": 5,
+          "daysAgo": 7,
+          "hour": 8.33
+        },
+        {
+          "topicId": "afim-a-fim",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 7,
+          "hour": 12.6
+        },
+        {
+          "topicId": "acerca-cerca",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 7,
+          "hour": 12.92
+        },
+        {
+          "topicId": "ao-encontro-de-encontro",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 6,
+          "hour": 17.51
+        },
+        {
+          "topicId": "demais-de-mais",
+          "score": 4,
+          "total": 5,
+          "daysAgo": 6,
+          "hour": 21.15
+        },
+        {
+          "topicId": "tampouco-tao-pouco",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 4,
+          "hour": 21.59
+        },
+        {
+          "topicId": "a-par-ao-par",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 9.52
+        },
+        {
+          "topicId": "conserto-concerto",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 16.49
+        },
+        {
+          "topicId": "sessao-secao-cessao",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 18.2
+        },
+        {
+          "topicId": "em-vez-ao-inves",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 3,
+          "hour": 21.48
+        },
+        {
+          "topicId": "cumprimento-comprimento",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 2,
+          "hour": 13.39
+        },
+        {
+          "topicId": "descricao-discricao",
+          "score": 5,
+          "total": 5,
+          "daysAgo": 1,
+          "hour": 11.57
+        },
+        {
+          "topicId": "chefao:palavras-parecidas",
+          "score": 10,
+          "total": 10,
+          "daysAgo": 1,
+          "hour": 23
+        }
+      ]
+    }
+  }
+}

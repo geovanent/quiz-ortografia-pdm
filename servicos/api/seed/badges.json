@@ -1,0 +1,44 @@
+[
+  {
+    "category": "Palavras parecidas",
+    "title": "Insígnia dos Gêmeos",
+    "symbol": "≈",
+    "color": "#7C3AED"
+  },
+  {
+    "category": "Sentidos diferentes",
+    "title": "Insígnia dos Sentidos",
+    "symbol": "↔",
+    "color": "#0D9488"
+  },
+  {
+    "category": "Acentuação",
+    "title": "Insígnia do Acento",
+    "symbol": "á",
+    "color": "#EA580C"
+  },
+  {
+    "category": "Ortografia",
+    "title": "Insígnia da Escrita",
+    "symbol": "Aa",
+    "color": "#2563EB"
+  },
+  {
+    "category": "Verbos e concordância",
+    "title": "Insígnia da Concordância",
+    "symbol": "nós",
+    "color": "#DB2777"
+  },
+  {
+    "category": "Tempo e lugar",
+    "title": "Insígnia do Tempo",
+    "symbol": "há",
+    "color": "#CA8A04"
+  },
+  {
+    "category": "Pronomes",
+    "title": "Insígnia dos Pronomes",
+    "symbol": "eu",
+    "color": "#16A34A"
+  }
+]

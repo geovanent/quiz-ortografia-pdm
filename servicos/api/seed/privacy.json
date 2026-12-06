@@ -1,0 +1,97 @@
+{
+  "version": "2026-10-13",
+  "updatedAt": "2026-10-13",
+  "controller": {
+    "name": "Equipe QuizOrtografia (projeto acadêmico do IFBA)",
+    "contact": "privacidade@quizortografia.example"
+  },
+  "deletion": {
+    "graceDays": 30,
+    "confirmation": "APAGAR MINHA CONTA"
+  },
+  "sections": [
+    {
+      "title": "Quem cuida dos seus dados",
+      "paragraphs": [
+        "O QuizOrtografia é um jogo educativo para praticar a ortografia da língua portuguesa. Esta política explica, de acordo com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, a LGPD), quais dados pessoais o jogo guarda, para que servem e como você controla cada um deles.",
+        "O responsável pelo tratamento (controlador) e o canal de contato para assuntos de privacidade estão indicados no fim desta página."
+      ]
+    },
+    {
+      "title": "Quais dados guardamos",
+      "paragraphs": [
+        "Dados de cadastro: o nome que você escolhe, seu e-mail e sua senha. A senha nunca é guardada como foi digitada: fica apenas um código embaralhado (hash) que não permite descobri-la.",
+        "Dados de jogo: personagem escolhido, lições feitas com data e pontuação, XP, nível, estrelas, ofensiva, conquistas, insígnias, cristais, compras na loja, favoritos e a turma em que você entrou, se entrou em alguma.",
+        "Registro de consentimento: a data em que você aceitou esta política e a versão aceita.",
+        "Não pedimos nem guardamos documentos, endereço, telefone, data de nascimento, localização, fotos ou contatos. Não usamos publicidade, rastreadores nem ferramentas de análise de terceiros."
+      ]
+    },
+    {
+      "title": "Para que usamos",
+      "paragraphs": [
+        "Usamos seus dados somente para o jogo funcionar: identificar sua conta, guardar seu progresso entre um acesso e outro, calcular recompensas e montar o ranking.",
+        "Não usamos seus dados para tomar decisões automatizadas que afetem você fora do jogo, nem para traçar perfil de consumo."
+      ]
+    },
+    {
+      "title": "Base legal",
+      "paragraphs": [
+        "O tratamento é feito com base no seu consentimento (art. 7º, I, da LGPD), dado ao criar a conta. Você pode retirar o consentimento quando quiser, apagando a conta no seu perfil."
+      ]
+    },
+    {
+      "title": "O que os outros jogadores veem",
+      "paragraphs": [
+        "No ranking e no seu perfil público aparecem: nome, personagem, moldura, nível, título, XP, estrelas, ofensiva, insígnias e conquistas.",
+        "Seu e-mail nunca é mostrado a outros jogadores. Por isso, escolha um nome que não exponha informações que você não queira tornar públicas."
+      ]
+    },
+    {
+      "title": "Com quem compartilhamos",
+      "paragraphs": [
+        "Com ninguém. Seus dados não são vendidos, cedidos nem enviados a outras empresas ou a outros países. Só seriam fornecidos a uma autoridade diante de obrigação legal."
+      ]
+    },
+    {
+      "title": "Onde ficam e por quanto tempo",
+      "paragraphs": [
+        "Os dados ficam no servidor do jogo enquanto a sua conta existir. No seu aparelho ou navegador fica guardada apenas a sua sessão (para você não precisar entrar toda vez), e ela é apagada quando você sai da conta. Não usamos cookies de rastreamento.",
+        "Quando a conta é apagada, todos os dados de cadastro e de jogo são eliminados de forma definitiva."
+      ]
+    },
+    {
+      "title": "Seus direitos",
+      "paragraphs": [
+        "A LGPD (art. 18) garante a você, entre outros, os direitos de confirmar que tratamos seus dados, acessá-los, corrigi-los, levá-los com você (portabilidade), pedir a eliminação e retirar o consentimento.",
+        "Você exerce esses direitos direto no seu perfil, sem precisar pedir a ninguém: \"Baixar meus dados\" entrega uma cópia completa do que guardamos; \"Editar nome\" corrige seu nome; \"Apagar conta e dados\" elimina tudo.",
+        "Para qualquer outro pedido, inclusive correção do e-mail, use o contato no fim desta página. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD)."
+      ]
+    },
+    {
+      "title": "Como funciona a exclusão da conta",
+      "paragraphs": [
+        "Ao pedir a exclusão, sua conta sai imediatamente do ranking e deixa de aparecer para os outros jogadores, mas só é apagada de fato depois de 30 dias. Esse prazo existe para proteger você de uma exclusão acidental ou feita por outra pessoa.",
+        "Durante os 30 dias, basta entrar na conta e escolher \"Cancelar exclusão\" para tudo voltar ao normal. Passado o prazo, os dados são eliminados e não podem ser recuperados."
+      ]
+    },
+    {
+      "title": "Crianças e adolescentes",
+      "paragraphs": [
+        "O jogo é voltado a estudantes. O tratamento de dados de crianças e adolescentes é feito no melhor interesse deles (art. 14 da LGPD) e limitado ao mínimo necessário para o jogo funcionar.",
+        "Se você tem menos de 12 anos, só crie a conta com a autorização de pai, mãe ou responsável legal. Pais e responsáveis podem pedir, pelo contato abaixo, o acesso aos dados ou a exclusão da conta de quem está sob sua responsabilidade."
+      ]
+    },
+    {
+      "title": "Segurança",
+      "paragraphs": [
+        "As senhas são protegidas por hash com sal, e os dados só são acessados pela própria conta. Nenhum sistema é totalmente imune a falhas: se ocorrer um incidente que possa causar risco ou dano relevante, avisaremos os jogadores afetados e a ANPD."
+      ]
+    },
+    {
+      "title": "Mudanças nesta política",
+      "paragraphs": [
+        "Se esta política mudar de forma relevante, o jogo pedirá que você leia e aceite a nova versão antes de continuar jogando."
+      ]
+    }
+  ]
+}
